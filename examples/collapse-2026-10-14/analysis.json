@@ -1,0 +1,211 @@
+{
+ "posts": [
+  {
+   "n": 1,
+   "key": "other",
+   "kind": "meme",
+   "sg_relevance": 0,
+   "in_daily_briefs": false,
+   "note": "Image meme, no source."
+  },
+  {
+   "n": 2,
+   "key": "other",
+   "kind": "meme",
+   "sg_relevance": 0,
+   "in_daily_briefs": false,
+   "note": "Image meme, no source."
+  },
+  {
+   "n": 3,
+   "key": "food",
+   "kind": "research",
+   "sg_relevance": 1,
+   "in_daily_briefs": false,
+   "note": "Independent reporting research on falling nutrient density in vegetables. A slow, long-term nutrition issue, not a supply shock."
+  },
+  {
+   "n": 4,
+   "key": "environment",
+   "kind": "news",
+   "sg_relevance": 3,
+   "in_daily_briefs": false,
+   "note": "Guardian report on forecasts of an unusually strong ('super') El Niño. The 'biggest upheaval in a millennium' wording is headline framing."
+  },
+  {
+   "n": 5,
+   "key": "environment",
+   "kind": "data",
+   "sg_relevance": 3,
+   "in_daily_briefs": false,
+   "note": "Chart image of an El Niño-region sea temperature (29.82°C, 25 Sep); the source data isn't linked, so treat it as indicative."
+  },
+  {
+   "n": 6,
+   "key": "environment",
+   "kind": "research",
+   "sg_relevance": 1,
+   "in_daily_briefs": false,
+   "note": "Live Science on the planetary-boundaries assessment (7 of 9 boundaries breached). Long-horizon, no near-term Singapore channel."
+  },
+  {
+   "n": 7,
+   "key": "other",
+   "kind": "commentary",
+   "sg_relevance": 0,
+   "in_daily_briefs": false,
+   "note": "Opinion piece on US politics."
+  },
+  {
+   "n": 8,
+   "key": "oil_energy",
+   "kind": "commentary",
+   "sg_relevance": 1,
+   "in_daily_briefs": false,
+   "note": "Self-post opinion on oil dependence. No new information."
+  },
+  {
+   "n": 9,
+   "key": "financial",
+   "kind": "commentary",
+   "sg_relevance": 1,
+   "in_daily_briefs": false,
+   "note": "Self-post predicting a 1970s/80s-style recession from fuel prices. Speculation."
+  },
+  {
+   "n": 10,
+   "key": "environment",
+   "kind": "commentary",
+   "sg_relevance": 1,
+   "in_daily_briefs": false,
+   "note": "Substack climate commentary."
+  },
+  {
+   "n": 11,
+   "key": "environment",
+   "kind": "data",
+   "sg_relevance": 1,
+   "in_daily_briefs": false,
+   "note": "Chart image, source not linked. Likely a record-temperature or El Niño series; unverified."
+  },
+  {
+   "n": 12,
+   "key": "environment",
+   "kind": "data",
+   "sg_relevance": 1,
+   "in_daily_briefs": false,
+   "note": "Follow-up chart image, source not linked; unverified."
+  },
+  {
+   "n": 13,
+   "key": "environment",
+   "kind": "research",
+   "sg_relevance": 3,
+   "in_daily_briefs": false,
+   "note": "Guardian on a modelled estimate of El Niño-related deaths over six months. It's a projection, so read the study's assumptions before quoting the number."
+  },
+  {
+   "n": 14,
+   "key": "oil_energy",
+   "kind": "news",
+   "sg_relevance": 2,
+   "in_daily_briefs": false,
+   "note": "Newsweek: some US stations reporting no diesel as prices surge. A localized shortage signal in middle distillates."
+  },
+  {
+   "n": 15,
+   "key": "other",
+   "kind": "commentary",
+   "sg_relevance": 0,
+   "in_daily_briefs": false,
+   "note": "Substack essay, speculative."
+  },
+  {
+   "n": 16,
+   "key": "war",
+   "kind": "news",
+   "sg_relevance": 1,
+   "in_daily_briefs": false,
+   "note": "New Republic on US military preparations regarding Cuba. Caribbean, no Singapore channel beyond markets."
+  },
+  {
+   "n": 17,
+   "key": "pandemic",
+   "kind": "news",
+   "sg_relevance": 1,
+   "in_daily_briefs": false,
+   "note": "Niche outbreak blog on a possible pneumonic plague death at a Russian lab with 189 under observation. Check WHO or official updates before treating it as real risk."
+  },
+  {
+   "n": 18,
+   "key": "oil_energy",
+   "kind": "news",
+   "sg_relevance": 2,
+   "in_daily_briefs": false,
+   "note": "Financial Post: Saudi Arabia telling European refiners they'll get no crude next month, a sign of export rationing amid the Gulf war."
+  },
+  {
+   "n": 19,
+   "key": "environment",
+   "kind": "news",
+   "sg_relevance": 2,
+   "in_daily_briefs": false,
+   "note": "Guardian on an ocean Kelvin wave, a mechanism that strengthens El Niño. Framed around California, but it feeds the same El Niño signal."
+  },
+  {
+   "n": 20,
+   "key": "other",
+   "kind": "commentary",
+   "sg_relevance": 0,
+   "in_daily_briefs": false,
+   "note": "Substack essay with an apocalyptic headline. Commentary."
+  },
+  {
+   "n": 21,
+   "key": "oil_energy",
+   "kind": "news",
+   "sg_relevance": 2,
+   "in_daily_briefs": false,
+   "note": "CNBC on record diesel prices feeding into trucking, rail and wider US costs."
+  },
+  {
+   "n": 22,
+   "key": "environment",
+   "kind": "commentary",
+   "sg_relevance": 1,
+   "in_daily_briefs": false,
+   "note": "NYT opinion (Wallace-Wells) on 4°C warming still being possible."
+  },
+  {
+   "n": 23,
+   "key": "environment",
+   "kind": "news",
+   "sg_relevance": 3,
+   "in_daily_briefs": false,
+   "note": "Inside Climate News on how extreme the incoming El Niño is. Headline framing is dramatic; the event itself is mainstream science coverage."
+  },
+  {
+   "n": 24,
+   "key": "environment",
+   "kind": "news",
+   "sg_relevance": 0,
+   "in_daily_briefs": false,
+   "note": "Ars Technica on an unusual Atlantic hurricane season. No Singapore channel."
+  },
+  {
+   "n": 25,
+   "key": "other",
+   "kind": "meme",
+   "sg_relevance": 0,
+   "in_daily_briefs": false,
+   "note": "Image meme."
+  }
+ ],
+ "theme_summary": "Once memes and commentary are removed, the month is dominated by one story: an exceptionally strong El Niño (posts 4, 5, 13, 19 and 23, plus unverified chart images). Second is a fuel crunch, with US diesel shortages, record diesel prices and Saudi Arabia rationing crude to Europe. That echoes the daily brief's oil and energy proximity of 4. The daily brief rates environment 4 because of haze but has not tied it to El Niño. Only one day of daily briefs exists so far, so the corroboration check is thin this month.",
+ "leads": [
+  "Strong El Niño, the biggest lead the daily brief is missing. El Niño usually brings drier, hotter months to Singapore and the region, which worsens Indonesian peat fires (and so the haze) and pressures rice crops in Thailand, Vietnam and Indonesia. That raises both haze and food risk into 2027. Consider adding \"El Niño\" to the environment and food queries in config.py.",
+  "Diesel / middle-distillate crunch: US shortages and record prices plus Saudi crude rationing to Europe. Diesel drives freight and food costs; watch Singapore diesel pump prices and shipping surcharges, since Singapore is a refining and bunkering hub.",
+  "Saudi export rationing: if allocations to Asian refiners get cut the way Europe's were, it would hit Singapore's refineries and energy prices directly. It's worth a theme query of its own while the Gulf war lasts."
+ ],
+ "bottom_line": "Yes: the sub surfaced one thing the daily brief hasn't connected, an exceptionally strong El Niño, which for Singapore means a higher chance of prolonged haze, heat and regional rice-price pressure into 2027. Its fuel-crunch posts mostly echo what the daily brief already tracks. Everything else is commentary, memes or distant from Singapore."
+}

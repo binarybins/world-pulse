@@ -95,7 +95,7 @@ def daily_context(today):
 def write_prompt(out_dir, posts, today):
     ctx = daily_context(today)
     body = [f"# r/collapse monthly review - 30 days to {today}",
-            f"\nWrite ONLY a JSON object matching the schema to:\n`{out_dir / 'analysis.json'}`",
+            f"\nWrite ONLY a JSON object matching the schema to:\n`{(out_dir / 'analysis.json').relative_to(ROOT).as_posix()}`",
             "Then run: `python collapse_month.py --use-analysis`",
             f"\n## Instructions\n{INSTRUCTIONS}",
             f"\n## JSON schema\n```json\n{json.dumps(schema(), indent=1)}\n```",

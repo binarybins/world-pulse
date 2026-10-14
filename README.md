@@ -2,10 +2,10 @@
 
 Daily sentiment + collapse-risk brief for a reader in Singapore. Run it by hand once a day.
 
-**Daily routine (no API key, uses Claude Code):**
+**Daily routine (no API key; the analyst step is done in a coding agent):**
 ```
 python run.py --prompt-only     # ~1 min: fetch everything, write data/<day>/prompt.md
-# in Claude Code: "write today's World Pulse analysis"  -> writes data/<day>/analysis.json
+# in Claude Code or DeepSeek harness: "write today's World Pulse analysis"
 python run.py --use-analysis    # no re-fetch: validate the analysis, render the report
 ```
 
@@ -15,9 +15,45 @@ python run.py              # fetch + Claude API in one go (needs ANTHROPIC_API_K
 python run.py --no-llm     # data-only report, no AI
 ```
 
-Output: `reports/YYYY-MM-DD.md`. Raw inputs and Claude's JSON go to `data/YYYY-MM-DD/`;
-scores accumulate in `data/history.jsonl`. Both folders are git-ignored, so back up
-`data/history.jsonl` because it's your baseline.
+Agents doing the analyst step: read [AGENTS.md](AGENTS.md).
+A complete real run is frozen in [`examples/`](examples/): read it before changing anything.
+
+## How a report is produced
+
+```
+ config.py ─┐
+            ▼
+ run.py --prompt-only ── sources.py fetches ──► data/<day>/raw.json      (every headline, list, price)
+            │                                   data/<day>/status.json   (per-source ok / FAILED)
+            ├─ report.indicator_stats ────────► z-scores (computed, not judged)
+            └─ analyse.prompt_document ───────► data/<day>/prompt.md     (instructions + JSON schema
+                                                                          + all inputs, one file)
+ analyst (agent or API) reads prompt.md ──────► data/<day>/analysis.json (mood, top stories,
+                                                                          theme scores - JSON only)
+ run.py --use-analysis
+            ├─ analyse.normalise ─────────────► rejects missing regions or themes, clamps scores
+            ├─ run.history_row ───────────────► data/history.jsonl       (one line per day)
+            └─ report.render ─────────────────► reports/<day>.md
+```
+
+**Measured vs judged.** Indicator values, z-scores, PSI, SG-linked article counts and
+control-chart flags are computed in Python from `raw.json` and `history.jsonl`. Mood, top
+stories, intensity, proximity and every piece of explanatory text come from `analysis.json`,
+so they're the analyst's judgment, constrained by the schema in `analyse._schema()` and the
+rules in `analyse.SYSTEM`.
+
+**The analyst contract.** `prompt.md` is the *only* input the analyst gets, and
+`analysis.json` is its *only* output. The same `SYSTEM` text and schema drive the API path
+(`analyse.analyse`) and the agent path, so either analyst produces comparable history.
+
+| File | Written by | In git? |
+|---|---|---|
+| `data/<day>/raw.json`, `status.json`, `prompt.md` | `run.py` | no (about 250 KB a day) |
+| `data/<day>/analysis.json` | the analyst | no |
+| `data/history.jsonl` | `run.py --use-analysis` | **yes**: the control-chart baseline; can't be regenerated |
+| `reports/<day>.md` | `run.py` | no |
+| `data/collapse/<date>/…`, `reports/collapse-<date>.md` | `collapse_month.py` + analyst | no |
+| `examples/…` | frozen copy of 2026-10-14 | yes |
 
 ## What's in the report
 

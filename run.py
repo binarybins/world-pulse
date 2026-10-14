@@ -139,7 +139,7 @@ def main():
     analysis, usage = None, None
     if "--prompt-only" in args:
         prompt_path = out_dir / "prompt.md"
-        prompt_path.write_text(prompt_document(build_payload(raw, stats, history), analysis_path, day),
+        prompt_path.write_text(prompt_document(build_payload(raw, stats, history), analysis_path.relative_to(ROOT).as_posix(), day),
                                encoding="utf-8")
         failed = [s for s in status if s[1] != "ok"]
         print(f"Sources: {len(status) - len(failed)}/{len(status)} ok")
