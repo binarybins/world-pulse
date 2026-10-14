@@ -33,6 +33,22 @@ scores accumulate in `data/history.jsonl`. Both folders are git-ignored, so back
 - **Control-chart flags** on your own score history (2σ, or 7 days above the mean). These start
   after 20 days of runs.
 
+## Monthly: r/collapse review
+
+r/collapse is a doom-selected community, so it's kept out of the daily scores entirely and
+reviewed once a month for leads:
+
+```
+python collapse_month.py                  # one RSS call: top 25 posts of the last 30 days
+# in Claude Code: "write this month's r/collapse review"
+python collapse_month.py --use-analysis   # -> reports/collapse-<date>.md
+```
+
+Each post is tagged with a theme, a kind (news / research / data / commentary / meme), its
+relevance to Singapore (0–3), and whether the month's daily briefs already covered it. The
+report lists the leads the daily brief missed. Reddit's JSON API returns 403 and quick
+repeat calls get 429, so this makes a single RSS request.
+
 ## Sources
 
 | Lens | Source | Notes |

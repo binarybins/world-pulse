@@ -35,10 +35,12 @@ THEMES = [
      "query": '"oil price" OR OPEC OR "LNG supply" OR "energy crisis" OR "Strait of Hormuz"',
      "indicators": ["brent"]},
     {"key": "food", "label": "Food security",
-     "query": '"food prices" OR "rice export" OR "food shortage" OR famine OR "crop failure"',
+     "query": '"food prices" OR "rice export" OR "food shortage" OR famine OR "crop failure" '
+              'OR "El Niño rice" OR "El Nino rice"',
      "indicators": ["rice"]},
     {"key": "environment", "label": "Climate & environment (haze, heat, floods)",
-     "query": 'haze OR heatwave OR "extreme rainfall" OR drought OR "sea level rise" OR wildfire',
+     "query": 'haze OR heatwave OR "extreme rainfall" OR drought OR "sea level rise" OR wildfire '
+              'OR "El Niño" OR "El Nino"',
      "indicators": ["psi"]},
     {"key": "migration", "label": "Mass migration & displacement",
      "query": 'refugees OR "migrant crisis" OR asylum OR "displaced people" OR Rohingya',
