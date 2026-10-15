@@ -182,6 +182,9 @@ def main():
 
     failed = [s for s in status if s[1] != "ok"]
     print(f"Report: {path}")
+    if analysis:
+        import chart
+        print(f"Trend chart: {chart.write(load_history('9999'))}")
     print(f"Sources: {len(status) - len(failed)}/{len(status)} ok")
     for name, state, err in failed:
         print(f"  {state:8} {name}  {err}")

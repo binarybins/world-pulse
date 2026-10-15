@@ -6,8 +6,12 @@ Daily sentiment + collapse-risk brief for a reader in Singapore. Run it by hand 
 ```
 python run.py --prompt-only     # ~1 min: fetch everything, write data/<day>/prompt.md
 # in Claude Code or DeepSeek harness: "write today's World Pulse analysis"
-python run.py --use-analysis    # no re-fetch: validate the analysis, render the report
+python run.py --use-analysis    # no re-fetch: validate the analysis, render the report + trend chart
 ```
+
+Trends: open `reports/trend.html` in a browser for mood, proximity and intensity over time,
+switchable Daily / Weekly / Monthly (weekly and monthly are means of the days). It is rebuilt on
+every `--use-analysis` run; `python chart.py` rebuilds it on its own from `data/history.jsonl`.
 
 Other modes:
 ```
@@ -33,7 +37,8 @@ A complete real run is frozen in [`examples/`](examples/): read it before changi
  run.py --use-analysis
             ├─ analyse.normalise ─────────────► rejects missing regions or themes, clamps scores
             ├─ run.history_row ───────────────► data/history.jsonl       (one line per day)
-            └─ report.render ─────────────────► reports/<day>.md
+            ├─ report.render ─────────────────► reports/<day>.md
+            └─ chart.write ───────────────────► reports/trend.html       (all of history.jsonl)
 ```
 
 **Measured vs judged.** Indicator values, z-scores, PSI, SG-linked article counts and
@@ -52,6 +57,7 @@ rules in `analyse.SYSTEM`.
 | `data/<day>/analysis.json` | the analyst | no |
 | `data/history.jsonl` | `run.py --use-analysis` | **yes**: the control-chart baseline; can't be regenerated |
 | `reports/<day>.md` | `run.py` | no |
+| `reports/trend.html` | `run.py --use-analysis`, `chart.py` | no (rebuilt from history) |
 | `data/collapse/<date>/…`, `reports/collapse-<date>.md` | `collapse_month.py` + analyst | no |
 | `examples/…` | frozen copy of 2026-10-14 | yes |
 
