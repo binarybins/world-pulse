@@ -8,10 +8,13 @@ import os
 import sys
 import time
 from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 import sources
-from config import INDICATORS, THEMES, TOP_NEWS, TRENDS_GEOS, news_search
+from config import (CATCHUP_DAYS_MAX, CATCHUP_QUERIES, INDICATORS, MARKET_NEWS, THEMES, TOP_NEWS,
+                    TRENDS_GEOS,
+                    news_search, news_search_between)
 from report import indicator_stats, render
 
 SGT = timezone(timedelta(hours=8))
@@ -19,8 +22,8 @@ ROOT = Path(__file__).parent
 HISTORY = ROOT / "data" / "history.jsonl"
 
 
-def collect():
-    raw, status = {"news": {}, "trends": {}, "china": {}, "themes": {}, "indicators": {}}, []
+def collect(missed=()):
+    raw, status = {"news": {}, "trends": {}, "china": {}, "themes": {}, "markets": {}, "indicators": {}}, []
 
     def grab(name, fn, *args, pause=0.0):
         try:
@@ -50,10 +53,39 @@ def collect():
             "sg_headlines": sg[0] if sg else [],
             "sg_count_24h": sg[1] if sg else None,  # 100 = feed cap, read as ">=100"
         }
+    for key, q in MARKET_NEWS.items():
+        got = grab(f"markets:{key}", sources.google_news, news_search(q), 15, pause=1)
+        raw["markets"][key] = got[0] if got else []
     for key, ind in INDICATORS.items():
         raw["indicators"][key] = grab(f"ind:{key}", sources.yahoo_daily, ind["symbol"])
     raw["psi"] = grab("nea:psi", sources.nea_psi)
+    raw["catchup"] = {}
+    for day in missed:
+        queries = [(name, q, 15) for name, q in CATCHUP_QUERIES.items()] + [(t["key"], t["query"], 8) for t in THEMES]
+        raw["catchup"][day] = {name: grab(f"catchup:{day}:{name}", catchup_search, q, day, n, pause=1)
+                               for name, q, n in queries}
     return raw, status
+
+
+def catchup_search(query, day, limit):
+    """Headlines published on `day` (SGT) - a 2-day search window, filtered on pubDate."""
+    d = datetime.fromisoformat(day)
+    url = news_search_between(query, (d - timedelta(days=1)).date().isoformat(),
+                              (d + timedelta(days=1)).date().isoformat())
+    items, _ = sources.google_news(url, 100)
+    return [h for h in items if h["published"]
+            and parsedate_to_datetime(h["published"]).astimezone(SGT).date().isoformat() == day][:limit]
+
+
+def missed_days(day, history):
+    """Calendar days between the last scored run and today that have no run (newest CATCHUP_DAYS_MAX)."""
+    if not history:
+        return []
+    d, today, out = datetime.fromisoformat(history[-1]["date"]) + timedelta(days=1), datetime.fromisoformat(day), []
+    while d < today:
+        out.append(d.date().isoformat())
+        d += timedelta(days=1)
+    return out[-CATCHUP_DAYS_MAX:]
 
 
 def load_history(before_date):
@@ -92,12 +124,17 @@ def build_payload(raw, stats, history):
         heads(f"Theme {t['key']} - global headlines, last 24h", th["headlines"])
         heads(f"Theme {t['key']} - Singapore-linked headlines (count {th['sg_count_24h']}, "
               f"100 = feed cap)", th["sg_headlines"])
+    for key, items in raw.get("markets", {}).items():
+        heads(f"Markets - {key} headlines, last 24h", items)
     lines.append("\n## Indicators (z = vs prior 60 trading days)")
     for key, s in stats.items():
         lines.append(f"- {INDICATORS[key]['label']}: {s['last']:.2f} on {s['date']}, "
                      f"1d {s['chg_1d']:+.1f}%, 5d {s['chg_5d']:+.1f}%, z {s['z']:+.1f}")
     if raw.get("psi"):
         lines.append(f"- Singapore PSI 24h by region: {raw['psi']['psi_24h_by_region']}")
+    for day, groups in raw.get("catchup", {}).items():
+        for name, items in groups.items():
+            heads(f"Catch-up {day} (no run that day) - {name}", items)
     if history:
         lines.append("\n## Your scores, last 7 days")
         for h in history[-7:]:
@@ -111,6 +148,8 @@ def history_row(day, analysis, raw):
         row[f"{t['key']}_intensity"] = t["intensity"]
         row[f"{t['key']}_proximity"] = t["proximity"]
         row[f"{t['key']}_sg_count"] = raw["themes"][t["key"]]["sg_count_24h"]
+    if analysis.get("markets"):
+        row["mood_markets"] = analysis["markets"]["mood"]
     return row
 
 
@@ -128,8 +167,9 @@ def main():
         status = [tuple(s) for s in json.loads(status_path.read_text(encoding="utf-8"))]
     else:
         out_dir.mkdir(parents=True, exist_ok=True)
-        print("Fetching sources ...")
-        raw, status = collect()
+        missed = missed_days(day, load_history(day))
+        print("Fetching sources ..." + (f" (+ catch-up for {', '.join(missed)})" if missed else ""))
+        raw, status = collect(missed)
         raw_path.write_text(json.dumps(raw, ensure_ascii=False, indent=1), encoding="utf-8")
         status_path.write_text(json.dumps(status), encoding="utf-8")
     stats = {k: indicator_stats(v) for k, v in raw["indicators"].items() if v}

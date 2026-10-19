@@ -70,6 +70,12 @@ rules in `analyse.SYSTEM`.
   - *proximity* 1–5: how close it is to an ordinary Singaporean (1 distant → 5 acute)
   - the channel by which it reaches Singapore, and the evidence behind the score
   - *SG-linked articles 24h*: Google News hits for the theme AND "Singapore" (100 = feed cap)
+- **Markets & investing** (from 2026-10-19): market mood (−5..+5), top 5 finance stories and
+  a note on what they mean for a Singapore investor's exposures (never buy/sell advice). Inputs
+  are 3 Google News searches (`MARKET_NEWS`: global, Asia, Singapore) plus S&P 500, Nasdaq,
+  semiconductors, US 10-year yield, STI, Hang Seng and Jakarta (z-scored like the others).
+  `mood_markets` goes into `history.jsonl`, so its control chart starts 20 days after 2026-10-19.
+- **Catch-up**: for days with no run, dated Google News headlines (not scored, no history row).
 - **Hard indicators**: Brent, VIX, gold, USD/SGD, rice futures (z vs prior 60 trading days)
   and NEA's 24h PSI. These are measured, not judged by the model.
 - **Control-chart flags** on your own score history (2σ, or 7 days above the mean). These start

@@ -1,5 +1,6 @@
 """Stats (indicator z-scores, control-chart flags on your own score history) + Markdown."""
 import statistics
+from datetime import datetime
 
 from config import INDICATORS, THEMES
 
@@ -14,6 +15,16 @@ def indicator_stats(series):
             "chg_1d": (last / closes[-2] - 1) * 100,
             "chg_5d": (last / closes[-6] - 1) * 100,
             "z": (last - statistics.mean(prior)) / sd if sd else 0.0}
+
+
+def _indicator_table(stats, keys):
+    rows = ["| Indicator | Latest | 1d | 5d | z | |", "|---|---|---|---|---|---|"]
+    for key in keys:
+        s = stats[key]
+        flag = "⚠️" if abs(s["z"]) >= 2 else ""
+        rows.append(f"| {INDICATORS[key]['label']} | {s['last']:.2f} ({s['date']}) | {s['chg_1d']:+.1f}% "
+                    f"| {s['chg_5d']:+.1f}% | {s['z']:+.1f} | {flag} |")
+    return rows
 
 
 def psi_band(v):
@@ -54,6 +65,8 @@ def render(now, raw, stats, analysis, usage, status, history):
     md = [f"# World Pulse - {now:%A %d %b %Y}",
           f"_Generated {now:%H:%M} SGT · sources {sum(s[1] == 'ok' for s in status)}/{len(status)} ok_\n"]
     themes = {t["key"]: t for t in THEMES}
+    market_keys = [k for k in stats if INDICATORS[k].get("group") == "markets"]
+    z_note = "z = distance from the prior 60 trading days, in σ. |z| ≥ 2 is flagged."
 
     if analysis:
         md += ["## Bottom line", analysis["bottom_line"], ""]
@@ -80,6 +93,13 @@ def render(now, raw, stats, analysis, usage, status, history):
         for t in sorted(analysis["themes"], key=lambda t: -t["proximity"]):
             md += [f"**{themes[t['key']]['label']}**: {t['how_it_reaches_sg']}",
                    f"  _Evidence:_ {t['evidence']}", ""]
+        if analysis.get("markets"):
+            m = analysis["markets"]
+            md += ["## Markets & investing", f"**Mood {m['mood']:+d}** {m['mood_word']}: {m['summary']}", ""]
+            for i, s in enumerate(m["top_stories"][:5], 1):
+                md.append(f"{i}. **{s['headline']}** ({s['sentiment']:+d}): {s['why']}")
+            md += ["", f"_For a Singapore investor:_ {m['sg_investor_note']}", "", z_note, ""]
+            md += _indicator_table(stats, market_keys) + [""]
     else:
         md += ["_No Claude analysis this run (see Source status). Headlines below are raw._", ""]
         for region, items in raw["news"].items():
@@ -90,12 +110,18 @@ def render(now, raw, stats, analysis, usage, status, history):
             md.append(f"| {t['label']} | {'≥100' if n == 100 else n} |")
         md.append("")
 
-    md += ["## Hard indicators", "z = distance from the prior 60 trading days, in σ. |z| ≥ 2 is flagged.", "",
-           "| Indicator | Latest | 1d | 5d | z | |", "|---|---|---|---|---|---|"]
-    for key, s in stats.items():
-        flag = "⚠️" if abs(s["z"]) >= 2 else ""
-        md.append(f"| {INDICATORS[key]['label']} | {s['last']:.2f} ({s['date']}) | {s['chg_1d']:+.1f}% "
-                  f"| {s['chg_5d']:+.1f}% | {s['z']:+.1f} | {flag} |")
+    for day, groups in raw.get("catchup", {}).items():
+        md += [f"## Catch-up: {datetime.fromisoformat(day):%A %d %b} (no run that day)",
+               "_Dated Google News searches, not judged. No scores were recorded for this day._", ""]
+        for name, items in groups.items():
+            label = themes[name]["label"] if name in themes else name.title()
+            if items:
+                md.append(f"**{label}**: " + " · ".join(h["title"] for h in items[:3 if name in themes else 8]))
+        md.append("")
+
+    market_shown = bool(analysis and analysis.get("markets"))
+    md += ["## Hard indicators", z_note, ""]
+    md += _indicator_table(stats, [k for k in stats if not (market_shown and k in market_keys)])
     if raw.get("psi"):
         p = raw["psi"]
         md.append(f"\n**Singapore haze**: 24h PSI max {p['psi_24h_max']} ({psi_band(p['psi_24h_max'])}) · "

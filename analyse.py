@@ -40,7 +40,18 @@ Collapse-watch themes. For each theme:
 - evidence: the headlines or indicator moves behind the score.
 
 bottom_line: 2-3 sentences - how close is a Singaporean to being affected, today.
-watch_next: up to 5 concrete things that would move a proximity score."""
+watch_next: up to 5 concrete things that would move a proximity score.
+
+Markets: from the market headlines and the market indicators (S&P 500, Nasdaq, semiconductors,
+US 10-year yield, STI, Hang Seng, Jakarta), give the market mood (-5..+5), a summary, the top 5
+finance and investment stories (what moved, and why, per the headlines), and sg_investor_note:
+1-2 sentences on what it means for an ordinary Singapore investor's exposures (STI and REITs,
+regional equities, US tech; CPF and SSB balances don't move with prices). Describe exposures;
+never give buy/sell advice.
+
+Catch-up: "Catch-up <date>" sections are dated searches for days with no run. Use them as
+context for trend and evidence, and for today's top stories when a story from those days still
+matters (say so). Mood and theme scores are for today only."""
 
 
 def _schema():
@@ -64,10 +75,18 @@ def _schema():
                             "trend": {"type": "string", "enum": ["rising", "steady", "easing"]},
                             "how_it_reaches_sg": {"type": "string"},
                             "evidence": {"type": "string"}}}
+    markets = {"type": "object", "additionalProperties": False,
+               "required": ["mood", "mood_word", "summary", "top_stories", "sg_investor_note"],
+               "properties": {"mood": {"type": "integer", "description": "-5..+5"},
+                              "mood_word": {"type": "string", "description": "one word"},
+                              "summary": {"type": "string", "description": "2-3 sentences"},
+                              "top_stories": {"type": "array", "items": story},
+                              "sg_investor_note": {"type": "string", "description": "1-2 sentences"}}}
     return {"type": "object", "additionalProperties": False,
-            "required": ["regions", "themes", "bottom_line", "watch_next"],
+            "required": ["regions", "themes", "markets", "bottom_line", "watch_next"],
             "properties": {"regions": {"type": "array", "items": region},
                            "themes": {"type": "array", "items": theme},
+                           "markets": markets,
                            "bottom_line": {"type": "string"},
                            "watch_next": {"type": "array", "items": {"type": "string"}}}}
 
@@ -92,6 +111,8 @@ def normalise(data):
         r["mood"] = _clamp(r["mood"], -5, 5)
     for t in data["themes"]:
         t["intensity"], t["proximity"] = _clamp(t["intensity"], 0, 10), _clamp(t["proximity"], 1, 5)
+    if data.get("markets"):  # optional, so analyses written before 2026-10-19 still render
+        data["markets"]["mood"] = _clamp(data["markets"]["mood"], -5, 5)
     data.setdefault("watch_next", [])
     return data
 

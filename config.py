@@ -21,6 +21,29 @@ def news_search(query: str, when: str = "1d") -> str:
     return f"{GN}/search?q={quote(f'{query} when:{when}')}&{SG_EDITION}"
 
 
+def news_search_between(query: str, after: str, before: str) -> str:
+    """Same feed between two dates. Google's after/before window is fuzzy by about a day, so
+    callers search wider than they need and filter on each item's pubDate."""
+    return f"{GN}/search?q={quote(f'{query} after:{after} before:{before}')}&{SG_EDITION}"
+
+
+# Catch-up searches per missed day (no run that day). Live lists (China hot lists, Trends,
+# top-news editions) can't be replayed, so these are dated searches only.
+CATCHUP_QUERIES = {"singapore": "Singapore", "china": "China"}
+CATCHUP_DAYS_MAX = 7
+
+
+# Markets & investing: Google News searches (Singapore edition, last 24h). Separate from the
+# "financial" collapse theme, which only looks for crisis words.
+MARKET_NEWS = {
+    "global": '"stock market" OR stocks OR "bond yields" OR selloff OR "sell-off" OR "rate hike" '
+              'OR "Federal Reserve" OR "earnings"',
+    "asia": '"Asian markets" OR "Asian stocks" OR "Hang Seng" OR Nikkei OR IHSG OR "Jakarta Composite" '
+            'OR KOSPI',
+    "singapore": 'SGX OR "Straits Times Index" OR "Singapore shares" OR "Singapore stocks" OR REIT '
+                 'OR "Singapore Savings Bonds" OR MAS',
+}
+
 # Collapse-risk themes. `query` drives the global headline pull; the same query
 # AND "Singapore" gives the SG-linked article count. `indicators` are keys of
 # INDICATORS below (plus "psi" for NEA haze readings).
@@ -63,6 +86,14 @@ INDICATORS = {
     "gold": {"symbol": "GC=F", "label": "Gold (USD/oz)"},
     "usdsgd": {"symbol": "SGD=X", "label": "USD/SGD"},
     "rice": {"symbol": "ZR=F", "label": "Rough rice (USD/cwt)"},
+    # group "markets": shown in the Markets & investing section, not Hard indicators
+    "spx": {"symbol": "^GSPC", "label": "S&P 500", "group": "markets"},
+    "nasdaq": {"symbol": "^IXIC", "label": "Nasdaq Composite", "group": "markets"},
+    "sox": {"symbol": "^SOX", "label": "Philadelphia Semiconductor (AI chips)", "group": "markets"},
+    "us10y": {"symbol": "^TNX", "label": "US 10-year yield (%)", "group": "markets"},
+    "sti": {"symbol": "^STI", "label": "Straits Times Index", "group": "markets"},
+    "hsi": {"symbol": "^HSI", "label": "Hang Seng", "group": "markets"},
+    "jkse": {"symbol": "^JKSE", "label": "Jakarta Composite", "group": "markets"},
 }
 
 MODEL = "claude-opus-5-5"
