@@ -60,6 +60,9 @@ THEMES = [
     {"key": "food", "label": "Food security",
      "query": '"food prices" OR "rice export" OR "food shortage" OR famine OR "crop failure" '
               'OR "El Niño rice" OR "El Nino rice"',
+     # extra headlines for the analyst only; kept out of `query` so sg_count stays comparable
+     # (long OR chains make Google's result counts unstable)
+     "extra_query": '"El Nino" crops OR "El Nino" harvest',
      "indicators": ["rice"]},
     {"key": "environment", "label": "Climate & environment (haze, heat, floods)",
      "query": 'haze OR heatwave OR "extreme rainfall" OR drought OR "sea level rise" OR wildfire '

@@ -53,6 +53,9 @@ def collect(missed=()):
             "sg_headlines": sg[0] if sg else [],
             "sg_count_24h": sg[1] if sg else None,  # 100 = feed cap, read as ">=100"
         }
+        if t.get("extra_query"):
+            extra = grab(f"theme:{t['key']}+extra", sources.google_news, news_search(t["extra_query"]), 10, pause=1)
+            raw["themes"][t["key"]]["extra_headlines"] = extra[0] if extra else []
     for key, q in MARKET_NEWS.items():
         got = grab(f"markets:{key}", sources.google_news, news_search(q), 15, pause=1)
         raw["markets"][key] = got[0] if got else []
@@ -124,6 +127,8 @@ def build_payload(raw, stats, history):
         heads(f"Theme {t['key']} - global headlines, last 24h", th["headlines"])
         heads(f"Theme {t['key']} - Singapore-linked headlines (count {th['sg_count_24h']}, "
               f"100 = feed cap)", th["sg_headlines"])
+        if th.get("extra_headlines"):
+            heads(f"Theme {t['key']} - extra: {t['extra_query']}", th["extra_headlines"])
     for key, items in raw.get("markets", {}).items():
         heads(f"Markets - {key} headlines, last 24h", items)
     lines.append("\n## Indicators (z = vs prior 60 trading days)")
