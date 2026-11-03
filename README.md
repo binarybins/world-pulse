@@ -1,7 +1,7 @@
 # World Pulse
 
 Daily sentiment + collapse-risk brief for a reader in Singapore. Run it by hand once a day
-(a daily cloud routine is planned: see [Planned: daily Claude cloud routine](#planned-daily-claude-cloud-routine-not-set-up-yet)).
+(or let the [daily Claude cloud routine](#daily-claude-cloud-routine) run it at 07:00 SGT).
 
 **Daily routine (no API key; the analyst step is done in a coding agent):**
 ```
@@ -117,17 +117,22 @@ repeat calls get 429, so this makes a single RSS request.
 GDELT was tested and dropped. It throttled this IP to about one request a minute, and its
 daily tone series had gaps.
 
-## Planned: daily Claude cloud routine (not set up yet)
+## Daily Claude cloud routine
 
-Plan agreed 2026-11-03. Nothing below is live; until it is, runs stay manual.
+Plan agreed 2026-11-03; live from 2026-11-04 (see status below). Manual runs still work: the
+routine skips any day that already has a history row.
 
 **Status (2026-11-03):**
 - Step 1 done: GitHub is connected to the personal Claude account (`binarybins`).
 - A fetch-only cloud test passed on the `world-pulse-env` environment, which has network
   access. The Default environment blocks outbound hosts. 50/50 sources worked from the cloud,
   including The Straits Times and the China lists. A push dry run was accepted.
-- Step 2 written: `ROUTINE.md`, the `.gitignore` change and the `AGENTS.md` exception.
-- Next is step 3.
+- Step 2 done: `ROUTINE.md`, the `.gitignore` change and the `AGENTS.md` exception.
+- Step 3 done: an Opus 5.5 test scored 11-03 on branch `routine-test`. All 9 proximities and
+  the China and markets moods matched the manual run; four scores were 1 point more negative
+  (it fetched 8 hours later). Pushing a new branch needed `HEAD:refs/heads/<branch>`; fixed.
+- Step 5 done: the daily routine is live from 2026-11-04, and ends with a Claude app push
+  notification (tested, arrives on the phone), so Telegram (step 6) is optional.
 
 **Design**
 - **When:** daily at 07:00 SGT, cron `0 23 * * *` (UTC, previous day).

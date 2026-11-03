@@ -19,7 +19,7 @@ Python.
    grep -q "\"date\": \"$DAY\"" data/history.jsonl && echo "already scored"
    ```
 
-2. **Install.** This takes 2 minutes or more; wait for it.
+2. **Install.** Usually about 10 seconds, but it has taken over 2 minutes; wait for it.
    ```
    python -m pip install -q -r requirements.txt
    ```
@@ -53,10 +53,18 @@ Python.
    git add data/history.jsonl data/$DAY/analysis.json data/$DAY/status.json reports/$DAY.md reports/trend.html
    git commit -m "World Pulse $DAY"
    git pull --rebase origin <branch>
-   git push origin HEAD:<branch>
+   git push origin HEAD:refs/heads/<branch>
    ```
+   HEAD is detached in the routine's checkout, so the full `refs/heads/` form is needed. If
+   the pull fails only because the branch doesn't exist on the remote yet, skip it and push.
    If the rebase conflicts on `data/history.jsonl`, the owner pushed a manual run for the same
    day in the meantime. Run `git rebase --abort` and stop without pushing; the manual run wins.
+
+## Phone notification
+
+At the very end, send exactly one push notification (under 200 characters, one line). On a
+normal day: "World Pulse <day>: SG <n>, World <n>, China <n>, Mkts <n>", plus the highest
+proximity theme and its score. On a skipped or unscored day, say so and why.
 
 ## Final message
 
