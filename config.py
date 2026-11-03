@@ -12,6 +12,13 @@ TOP_NEWS = {
     "china_official": f"{GN}?hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
 }
 
+# The Straits Times public RSS feeds (free, no login): headline + one-line summary. Added
+# 2026-11-03 for local depth; Google News SG above stays unchanged for comparability.
+STRAITS_TIMES = {
+    "singapore": "https://www.straitstimes.com/news/singapore/rss.xml",
+    "business": "https://www.straitstimes.com/news/business/rss.xml",
+}
+
 # Google Trends daily RSS - what people are searching for (not how they feel).
 TRENDS_GEOS = ["SG", "MY", "ID", "US", "GB", "IN"]
 

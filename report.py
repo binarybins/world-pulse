@@ -104,6 +104,8 @@ def render(now, raw, stats, analysis, usage, status, history):
         md += ["_No Claude analysis this run (see Source status). Headlines below are raw._", ""]
         for region, items in raw["news"].items():
             md += [f"### {region.replace('_', ' ').title()}"] + [f"- {h['title']}" for h in items[:10]] + [""]
+        for key, items in (raw.get("st") or {}).items():
+            md += [f"### The Straits Times: {key}"] + [f"- {h['title']}" for h in (items or [])[:10]] + [""]
         md += ["### Theme coverage, last 24h", "| Theme | SG-linked articles |", "|---|---|"]
         for t in THEMES:
             n = raw["themes"][t["key"]]["sg_count_24h"]

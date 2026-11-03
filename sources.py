@@ -1,4 +1,6 @@
 """Fetchers. Each returns plain data or raises - run.py records failures loudly."""
+import html
+import re
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 
@@ -25,6 +27,19 @@ def google_news(url, limit=30):
             title = title[: -len(src) - 3]
         out.append({"title": title, "source": src, "published": it.findtext("pubDate")})
     return out, len(items)
+
+
+def straits_times(url, limit=25):
+    """The Straits Times section feed: title, one-line summary (HTML stripped), pubDate."""
+    out = []
+    for it in ET.fromstring(_get(url).content).findall(".//item")[:limit]:
+        summary = re.sub(r"<[^>]+>", "", html.unescape(it.findtext("description") or ""))
+        out.append({"title": (it.findtext("title") or "").replace("\xa0", " ").strip(),
+                    "summary": summary.replace("\xa0", " ").strip(),
+                    "published": it.findtext("pubDate")})
+    if not out:
+        raise ValueError("feed returned no items")
+    return out
 
 
 TRENDS_NS = {"ht": "https://trends.google.com/trending/rss"}

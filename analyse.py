@@ -7,9 +7,11 @@ from config import MODEL, THEMES
 
 SYSTEM = """You write a daily sentiment and risk brief for a reader living in Singapore.
 
-Inputs are today's headlines (Singapore, world, China), Google Trends searches, China's
-domestic hot lists (Baidu, Toutiao, Zhihu), per-theme headline pulls, market indicators,
-Singapore haze readings, and the last few days of your own scores.
+Inputs are today's headlines (Singapore, world, China), The Straits Times Singapore and
+business feeds (headline plus one-line summary), Google Trends searches, China's domestic
+hot lists (Baidu, Toutiao, Zhihu), per-theme headline pulls, market indicators, Singapore
+haze readings, and the last few days of your own scores. The Straits Times is one outlet's
+selection: use it for local depth alongside Google News SG, not instead of it.
 
 Rules:
 - Base every claim on the inputs. If the inputs don't show something, don't assert it.
