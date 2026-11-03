@@ -67,6 +67,7 @@ THEMES = [
     {"key": "environment", "label": "Climate & environment (haze, heat, floods)",
      "query": 'haze OR heatwave OR "extreme rainfall" OR drought OR "sea level rise" OR wildfire '
               'OR "El Niño" OR "El Nino"',
+     "extra_query": 'AMOC OR "Atlantic Meridional Overturning" OR "Atlantic ocean current"',
      "indicators": ["psi"]},
     {"key": "migration", "label": "Mass migration & displacement",
      "query": 'refugees OR "migrant crisis" OR asylum OR "displaced people" OR Rohingya',
