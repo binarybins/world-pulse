@@ -1,6 +1,7 @@
 # World Pulse
 
-Daily sentiment + collapse-risk brief for a reader in Singapore. Run it by hand once a day.
+Daily sentiment + collapse-risk brief for a reader in Singapore. Run it by hand once a day
+(a daily cloud routine is planned: see [Planned: daily Claude cloud routine](#planned-daily-claude-cloud-routine-not-set-up-yet)).
 
 **Daily routine (no API key; the analyst step is done in a coding agent):**
 ```
@@ -102,6 +103,7 @@ repeat calls get 429, so this makes a single RSS request.
 | Lens | Source | Notes |
 |---|---|---|
 | SG / world headlines | Google News RSS (SG and US editions) | free, no key |
+| SG depth | The Straits Times public RSS: Singapore and business sections (`STRAITS_TIMES`) | from 2026-11-04; headline + one-line summary, no login; one outlet's selection, so used alongside Google News SG |
 | China official narrative | Google News China edition | mostly state and party media |
 | China domestic | Baidu, Toutiao, Zhihu hot lists | unofficial endpoints; **Weibo blocks anonymous calls (403)** |
 | Searches | Google Trends daily RSS (SG MY ID US GB IN) | what people search for, not how they feel |
@@ -110,6 +112,55 @@ repeat calls get 429, so this makes a single RSS request.
 
 GDELT was tested and dropped. It throttled this IP to about one request a minute, and its
 daily tone series had gaps.
+
+## Planned: daily Claude cloud routine (not set up yet)
+
+Plan agreed 2026-11-03. Nothing below is live; until it is, runs stay manual.
+
+**Design**
+- **When:** daily at 07:00 SGT, cron `0 23 * * *` (UTC, previous day).
+- **Where:** a Claude Code cloud routine on the owner's personal Claude account (claude.ai/code/routines).
+- **Model:** `claude-opus-5-5`, the analyst behind the recent history, so scores stay comparable.
+  Switching model (e.g. Sonnet to save plan usage) may cause a level shift in the control charts.
+- **Output:** commits to `main` in this repo. A routine's machine is discarded after each run,
+  so anything not pushed is lost. Read reports on GitHub, or `git pull` for `trend.html`.
+- **Instructions:** kept in `ROUTINE.md` (to be written), so changes are normal commits. The
+  routine's own prompt just says to follow it.
+
+**Steps**
+
+| # | Step | Who |
+|---|---|---|
+| 1 | Connect GitHub to the Claude account (`/web-setup` or claude.ai/connect-github) | owner |
+| 2 | Repo changes (below), reviewed before merge | agent |
+| 3 | One-off test run, pushing to a `routine-test` branch, not `main` | agent |
+| 4 | Check source failures (China and Yahoo endpoints from a cloud IP), analysis quality, report formatting | owner + agent |
+| 5 | Create the daily routine | agent |
+| 6 | Optional: Telegram message with the bottom line, moods and a link to the report | owner creates bot, agent adds |
+| 7 | Watch the first week for source failures and score shifts | agent, on request |
+
+**Repo changes for step 2**
+- `.gitignore`: track `reports/` and each day's `analysis.json` and `status.json` (about 45 KB a
+  day). `raw.json` and `prompt.md` stay local (about 300 KB a day).
+- `AGENTS.md`: let the routine commit and push only those files plus `data/history.jsonl`; no code changes.
+- `ROUTINE.md`:
+  1. Install requirements, then run `run.py --prompt-only`.
+  2. Write the analysis under the rules in `AGENTS.md`.
+  3. Run `--use-analysis`, then commit and push.
+  4. Skip the day if today's row is already in `history.jsonl`, so manual runs never duplicate a row.
+  5. If fewer than half the sources work, stop without scoring the day and record the failure
+     in a file, so the gap is visible rather than a misleading score.
+
+**Test-run check:** score a day already scored locally, with its history row withheld from the
+test, and compare the two analyses.
+
+**Operating notes**
+- `git pull` before working locally, since the routine pushes daily.
+- The monthly r/collapse review stays manual.
+- Pause or delete the routine at claude.ai/code/routines.
+- Telegram bot tokens never go in the repo or the routine prompt. Check how routines hold secrets first.
+- Telegram's Bot API has no fee for this use. WhatsApp Business costs about SGD 0.50 a month
+  for one message a day and needs a separate business number, so it isn't planned.
 
 ## Caveats
 
