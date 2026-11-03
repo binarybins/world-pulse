@@ -30,7 +30,10 @@ what a good answer looks like.
 - Reddit notes come from headline and outlet only. You haven't read the articles, so don't
   invent details.
 - Never edit `raw.json`, `status.json`, `prompt.md` or `history.jsonl` by hand.
-- Don't commit or push. The user does that.
+- Don't commit or push. The user does that. **One exception:** the daily cloud routine, following
+  `ROUTINE.md`, commits and pushes that day's `data/history.jsonl`, `data/<day>/analysis.json`,
+  `data/<day>/status.json`, `reports/<day>.md` and `reports/trend.html`, and nothing else. It
+  never changes code.
 
 ## Changing the code
 

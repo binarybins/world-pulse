@@ -1,0 +1,185 @@
+{
+ "regions": [
+  {
+   "region": "singapore",
+   "mood": -3,
+   "mood_word": "choking",
+   "summary": "The haze is worse again: 24h PSI is 227 central, 205 west and 203 east, and ST calls it the 12th straight day of unhealthy air, the longest run since the 2015 crisis. All outdoor ActiveSG facilities are shut, retailers are capping N95 sales, the Purple Parade has been postponed to 2027, and PM Wong says Singapore may pursue the firms behind the fires. The sunk Singapore-flagged ship in the Strait of Hormuz is still in the news, and SGS yields are climbing.",
+   "top_stories": [
+    {
+     "headline": "Haze: 12th consecutive day of unhealthy air, PSI very unhealthy in three regions; all outdoor ActiveSG facilities closed",
+     "sentiment": -2,
+     "why": "It is the longest unhealthy stretch since 2015, and it is now closing facilities, cancelling coaches' income and emptying N95 shelves."
+    },
+    {
+     "headline": "Singapore may pursue companies responsible for transboundary haze; palm oil stocks slide, First Resources blames El Niño",
+     "sentiment": -1,
+     "why": "The haze is becoming a legal and diplomatic fight, with Malaysia declining to act and protests spreading in Indonesia."
+    },
+    {
+     "headline": "Singapore-flagged container ship sunk near the Strait of Hormuz; a second Singapore-registered vessel struck",
+     "sentiment": -2,
+     "why": "It makes the Iran war a direct matter for Singapore shipping, insurance and the bunkering trade."
+    },
+    {
+     "headline": "Yields on Singapore government securities climb higher",
+     "sentiment": -1,
+     "why": "Rising local rates reflect the global inflation and energy pressures reaching Singapore savers and borrowers."
+    },
+    {
+     "headline": "Singapore launches a toolkit for firms to test AI agents for safety and reliability",
+     "sentiment": 1,
+     "why": "It's a small positive: Singapore keeps positioning itself on AI governance."
+    }
+   ]
+  },
+  {
+   "region": "world",
+   "mood": -3,
+   "mood_word": "fraying",
+   "summary": "The Iran war is still escalating at sea: Iranian strikes sank two cargo ships near Hormuz and another tanker caught fire, while Chinese media report the US is considering using the 'Mother of All Bombs' on Iran. In Ukraine, Reuters reports that the order to limit Starshield for Ukraine came from inside the White House; the UK says Starlink access has been restored after a meeting with Hegseth, and Zelensky says Ukraine will resume strikes on Russian refineries, defying Trump. Markets are uneasy about AI debt: CoreWeave's default insurance prices roughly 60% odds of default, and Oracle's has hit a record.",
+   "top_stories": [
+    {
+     "headline": "Iranian strikes sink two cargo ships in the Strait of Hormuz; another tanker on fire",
+     "sentiment": -2,
+     "why": "Attacks on merchant shipping in the world's key oil chokepoint keep escalating."
+    },
+    {
+     "headline": "Order to limit Starshield for Ukraine came from inside the White House; UK says Starlink access restored after Hegseth meeting",
+     "sentiment": -1,
+     "why": "Ukraine's battlefield communications depend on a US company and US politics, and the cut-off shows how quickly that can be used as leverage."
+    },
+    {
+     "headline": "Zelensky says Ukraine will resume Russian refinery strikes, defying Trump",
+     "sentiment": -1,
+     "why": "Ukraine is choosing its own course even under pressure from Washington, and refinery strikes also touch global fuel supply."
+    },
+    {
+     "headline": "CoreWeave credit risk hits record, pricing 60% odds of default; Oracle default insurance at record",
+     "sentiment": -2,
+     "why": "Stress in AI financing is spreading from one company to the wider tech debt market."
+    },
+    {
+     "headline": "US producer prices up most since 2022 as energy pain worsens",
+     "sentiment": -1,
+     "why": "The energy shock is feeding into inflation, which limits room for rate cuts."
+    }
+   ]
+  },
+  {
+   "region": "china",
+   "mood": -1,
+   "mood_word": "assertive",
+   "summary": "In the state-media lens (China edition of Google News), the tone is confident and martial: Qiushi on forging a world-class army in the Long March spirit, grain-security interviews, the import expo, and Middle East coverage framed around US escalation and a Yicai piece on Trump calling Zelensky 'king of the circus'. On the domestic hot lists, users clicked on Japan's false 9.9-magnitude quake alert, a deadly Shantou fire, WuXi AppTec's crash and the flying Tesla Roadster, while Toutiao carried official lines that China's nuclear force is 'not in the same league' as the US and Russia and that the Philippines is 'the destroyer of peace' in the South China Sea. In foreign coverage, China's envoy saying China could 'easily win' a confrontation with the Philippines is the main story.",
+   "top_stories": [
+    {
+     "headline": "China says it could 'easily win' a confrontation with the Philippines; Manila calls it a 'thinly veiled threat'",
+     "sentiment": -2,
+     "why": "Foreign coverage: the South China Sea rhetoric is sharpening, and it sits on Singapore's doorstep."
+    },
+    {
+     "headline": "Defence ministry: the Philippines is the destroyer of peace in the South China Sea (Toutiao)",
+     "sentiment": -1,
+     "why": "Domestic hot list carrying official messaging that matches the envoy's line."
+    },
+    {
+     "headline": "China: its nuclear force is not in the same league as the US and Russia (Toutiao)",
+     "sentiment": 0,
+     "why": "Domestic hot list: Beijing is framing itself as restrained on nuclear arms."
+    },
+    {
+     "headline": "Japan mistakenly reports a 9.9-magnitude earthquake (Baidu, Toutiao)",
+     "sentiment": -1,
+     "why": "Domestic hot lists: the false alarm was one of the most-clicked items on two platforms."
+    },
+    {
+     "headline": "Forging a world-class army in the spirit of the Long March (Qiushi)",
+     "sentiment": 0,
+     "why": "State-media lens: the anniversary messaging is about military strength and resolve."
+    }
+   ]
+  }
+ ],
+ "themes": [
+  {
+   "key": "environment",
+   "intensity": 8,
+   "proximity": 4,
+   "trend": "rising",
+   "how_it_reaches_sg": "Transboundary haze from Sumatra and Kalimantan fires is in Singapore's air now, worsened by El Niño, and is shutting outdoor activity.",
+   "evidence": "24h PSI: central 227, west 205, east 203, south 183, north 160, up from yesterday's peak of 196. ST: 12th consecutive unhealthy day, the longest since 2015. ActiveSG outdoor facilities closed, N95 purchase caps, Purple Parade postponed, Sumatra schools moved online until 21 Oct, protests in Indonesia."
+  },
+  {
+   "key": "war",
+   "intensity": 9,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "Through Singapore-flagged shipping and marine insurance, bunker demand at Singapore's port, and oil prices.",
+   "evidence": "Iranian strikes sank two cargo ships near Hormuz, one Singapore-flagged (MPA, CNBC, NHK). Chinese media report the US is considering the 'Mother of All Bombs' on Iran. Houthis attacked the Yemeni presidential palace. Starshield for Ukraine was limited on a White House order, and the UK says Starlink access is restored. Zelensky says Ukraine will resume Russian refinery strikes."
+  },
+  {
+   "key": "oil_energy",
+   "intensity": 8,
+   "proximity": 4,
+   "trend": "steady",
+   "how_it_reaches_sg": "About 95% of Singapore's electricity comes from imported gas, and fuel and electricity prices follow oil.",
+   "evidence": "Brent 102.44 (1d -3.3%, z +0.8), so the price eased even as another tanker caught fire in the eastern Strait. US producer prices are up the most since 2022 on energy. German power supplier exits raise fears of a 2022-style crisis. The Middle East war is shifting bunker buying patterns in Singapore."
+  },
+  {
+   "key": "shipping",
+   "intensity": 7,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "Singapore is a top transshipment and bunkering port, so rerouting, war-risk premiums and new zones near the Strait show up in its trade.",
+   "evidence": "Two ships sunk near Hormuz (war-risk underwriters involved). The UN says the Hormuz disruption is starting to hit harvests. Asia–Europe rates are climbing on delays, while capesize rates fell 20% this week. Malaysia bars ULCVs from a new protected zone on the South China Sea approach to the Singapore Strait. A French frigate downed a drone near a CMA CGM ship in the Red Sea."
+  },
+  {
+   "key": "food",
+   "intensity": 6,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "Singapore imports over 90% of its food, so rice and grain prices and freight costs pass straight through.",
+   "evidence": "Rough rice 17.25 (5d +2.4%, z +1.9). Indian rice export prices are at a one-year high on crop concerns. The Hormuz disruption is starting to hit harvests (UN agency). El Niño risk is flagged for Madagascar and South Africa."
+  },
+  {
+   "key": "financial",
+   "intensity": 6,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "Through global markets, AI-linked tech stocks, and rising interest rates on Singapore savings and loans.",
+   "evidence": "CoreWeave CDS imply about 60% default odds, and Oracle's default insurance is at a record. The chipmaker sell-off continues, and BlackRock's CEO warns a data-centre pause could cause a recession. France's political crisis is becoming a debt story. VIX 16 (z +0.2), so broad fear is still contained. SGS yields are climbing."
+  },
+  {
+   "key": "regional_flashpoint",
+   "intensity": 6,
+   "proximity": 2,
+   "trend": "rising",
+   "how_it_reaches_sg": "A South China Sea clash would hit the shipping lanes and trade Singapore depends on, and ASEAN unity.",
+   "evidence": "China's envoy says China could 'easily win' a confrontation with the Philippines, and Manila calls it a veiled threat and may summon him. China's defence ministry calls the Philippines 'the destroyer of peace'. Philippine vessels are back at Scarborough Shoal (Toutiao). An ASEAN caucus is urged for the code-of-conduct talks. A South China Sea incident spike is reported."
+  },
+  {
+   "key": "pandemic",
+   "intensity": 5,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "Through air travel and hub exposure if an outbreak spreads internationally.",
+   "evidence": "DRC Ebola has spread to an eighth province bordering the Central African Republic, and Kenya has recorded a second case. Russia is investigating a suspected mpox outbreak near Moscow and has closed schools over flu. US measles outbreaks continue (Minnesota 42, Pennsylvania)."
+  },
+  {
+   "key": "migration",
+   "intensity": 4,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "Through regional instability and sea routes, mainly Rohingya movements via Malaysia, not mass arrivals.",
+   "evidence": "Malaysia is debating refugee work rights, and police report 199 Rohingya-linked crimes since 2022. Myanmar's junta leader, now president, is winning back neighbours. The EU has launched a borders and asylum partnership with Ukraine."
+  }
+ ],
+ "bottom_line": "A Singaporean is affected right now through the haze: PSI reached 227 in central Singapore on the 12th straight unhealthy day, the longest run since 2015, and outdoor life is shutting down. The Iran war stays one step away, through a Singapore-flagged ship sunk near Hormuz and oil above 100, though Brent eased today. On Ukraine: Reuters reports the order to limit Starshield came from inside the White House, the UK says Starlink access has been restored after meeting Hegseth, and Zelensky says Ukraine will resume strikes on Russian refineries regardless. Ukraine keeps choosing its own course, even when allies waver. Here's hoping its people, and everyone holding the line there, are doing well and stay strong.",
+ "watch_next": [
+  "PSI staying above 200, or the government moving to school closures or a work-from-home advisory",
+  "Another Singapore-flagged or Singapore-bound vessel struck in or near Hormuz, or war-risk premiums jumping",
+  "Brent back above 105, or Singapore electricity tariff and pump price announcements",
+  "Rough rice holding a z-score near +2, or India restricting rice exports",
+  "Whether US support for Ukraine's Starlink and Starshield access holds, and Russia's response to the resumed refinery strikes"
+ ]
+}

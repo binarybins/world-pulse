@@ -1,5 +1,10 @@
-data/*
+# data/: only history, and each day's analysis + source status, are tracked.
+# raw.json and prompt.md (~300 KB a day) and data/collapse/ stay local.
+data/**
+!data/*/
 !data/history.jsonl
-reports/
+!data/*/analysis.json
+!data/*/status.json
+reports/collapse-*.md
 __pycache__/
 .env

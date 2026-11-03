@@ -1,0 +1,218 @@
+{
+  "regions": [
+    {
+      "region": "singapore",
+      "mood": -2,
+      "mood_word": "uneasy",
+      "summary": "Two stories dominate: Indonesia began trimming pipeline gas exports to Singapore from 24 Oct, and the haze, which turned unhealthy again on the weekend but is moderate today (PSI 67-74, PM2.5 normal). The government is calm on both. EMA says the gas cut is under 2% of daily demand and Tan See Leng says it is unlikely to move electricity prices much, while NEA has used the haze law on 10 Singapore-based firms for the first time. A planned Saudi crude store in Singapore caverns and a new five-year energy plan frame energy security as a long game.",
+      "top_stories": [
+        {
+          "headline": "Indonesia starts cutting pipeline gas exports to Singapore; PM Wong expects contracts honoured and Gas Supply may seek remedies",
+          "sentiment": -1,
+          "why": "Singapore makes ~95% of its electricity from imported gas, so 'resource nationalism' by a pipeline supplier matters even though EMA puts this cut at under 2% of daily demand (catch-up 24-25 Oct)."
+        },
+        {
+          "headline": "Haze eases to good-to-moderate PSI with normal PM2.5 after an unhealthy weekend",
+          "sentiment": 1,
+          "why": "Air quality hit the unhealthy range across the island on 24 Oct, and today's readings are a relief, but NEA's forecast only promises clearer skies until Wednesday."
+        },
+        {
+          "headline": "NEA serves first-ever haze-law notices on 10 Singapore-based firms including Wilmar and APP; expert panel and legal adviser appointed",
+          "sentiment": 1,
+          "why": "This is the first time Singapore has enforced the Transboundary Haze Pollution Act against companies based here (catch-up 23-24 Oct), and six firms say they will cooperate."
+        },
+        {
+          "headline": "Saudi Arabia to store crude in Singapore's underground caverns from 2027",
+          "sentiment": 1,
+          "why": "A Saudi strategic stock on Singapore's doorstep adds supply security for the region while Hormuz stays contested."
+        },
+        {
+          "headline": "Five-year energy infrastructure plan and new solar target; biomethane pilot from 2028",
+          "sentiment": 1,
+          "why": "This is the structural answer to import dependence, though it does nothing for this year's exposure."
+        }
+      ]
+    },
+    {
+      "region": "world",
+      "mood": -3,
+      "mood_word": "tense",
+      "summary": "The US-Iran confrontation still drives the world mood. Over the weekend the IRGC said two supertankers hit mines in Hormuz and a UK agency reported a tanker struck by a projectile. Bloomberg says Trump is preparing escalation after the US and Israeli elections, while CENTCOM insists the strait is mine-free. Elections are reshaping politics elsewhere (Lula re-elected, Vucic concedes in Serbia, Israel votes soon), and the Ebola outbreak in Congo is now the second largest on record and has spread to Kenya and Nigeria.",
+      "top_stories": [
+        {
+          "headline": "IRGC says two supertankers hit mines in Hormuz; Trump reportedly prepares Iran escalation after the US and Israeli elections",
+          "sentiment": -2,
+          "why": "Renewed war would hit the oil, LNG and shipping lanes Asia depends on, and Iran has said it has plans to attack Gulf undersea cables if fighting resumes (catch-up 24-25 Oct)."
+        },
+        {
+          "headline": "Brent eases 6% to about $109 from a six-month high above $116",
+          "sentiment": 1,
+          "why": "US claims that more than 95% of ships cross Hormuz safely cooled prices, but IEA's Birol does not expect energy markets to return to pre-war levels in 2027."
+        },
+        {
+          "headline": "Lula wins a fourth term in Brazil; the real plunges 11.5% and Flávio Bolsonaro refuses to concede",
+          "sentiment": -1,
+          "why": "A contested result and a currency rout in a major commodity exporter (the currency move and refusal come from Chinese hot lists)."
+        },
+        {
+          "headline": "Ebola outbreak in Congo reaches 9,735 cases, the second largest on record, with deaths in Kenya and spread to Nigeria",
+          "sentiment": -2,
+          "why": "WHO calls it a 'more complex' outbreak in three countries, and Uganda has imposed a 21-day quarantine on people returning from Congo."
+        },
+        {
+          "headline": "Russia says trilateral US-Russia-Ukraine talks can resume after 4 November",
+          "sentiment": 1,
+          "why": "This is one of the few signals pointing toward de-escalation, though the restart date is still open."
+        }
+      ]
+    },
+    {
+      "region": "china",
+      "mood": -1,
+      "mood_word": "guarded",
+      "summary": "The Fifth Plenum of the 20th Central Committee runs today to 29 Oct. State media (Google News CN) frame it with party-discipline messaging, led by a pinned item on Xi's 'four knows, refuse gold' story, and with Taiwan anniversary pieces. The domestic hot lists are about livelihoods: the housing provident fund is easier to use, crowds pack the Shuibei gold market as gold prices fall, kindergartens are being turned into elder-care homes, and iPhone Duo screens are cracking. In foreign coverage China's stocks have sunk deeper into a bear market despite state buying, Shimao has defaulted on US$9bn of offshore debt, and Kim Jong Un made a surprise visit.",
+      "top_stories": [
+        {
+          "headline": "20th Central Committee Fifth Plenum opens in Beijing (26-29 Oct)",
+          "sentiment": 0,
+          "why": "Every lens agrees it will focus on discipline and Xi's authority, and new provincial chiefs were named beforehand."
+        },
+        {
+          "headline": "China stocks sink deeper into a bear market despite state buying; A-shares open lower again",
+          "sentiment": -1,
+          "why": "AI-linked falls are hurting the self-reliance story (foreign lens), while CN-edition brokers say the 'sharp drop may be ending'."
+        },
+        {
+          "headline": "Shimao triggers default on US$9.07bn of offshore debt; older borrowers drive a spike in credit-card defaults",
+          "sentiment": -1,
+          "why": "The property-credit stress is not over (foreign lens: The Standard HK and SCMP)."
+        },
+        {
+          "headline": "Kindergartens converted into elder-care homes; housing support offered to encourage births",
+          "sentiment": -1,
+          "why": "The demographic shift shows up in what users click on (Baidu hot list), alongside Reuters reporting a policy goal to stabilise births."
+        },
+        {
+          "headline": "China builds a 3km runway on Antelope Reef in the Paracels; People's Daily rebuts 'Taiwan's status undetermined'",
+          "sentiment": -1,
+          "why": "This is steady militarisation and sovereignty messaging in the South China Sea (foreign lens for the runway, state lens for the Taiwan piece)."
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "key": "war",
+      "intensity": 9,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "Through oil and LNG prices (Singapore makes ~95% of its electricity from gas, and Asia is short of LNG), refining and bunkering margins, and the risk to Gulf undersea data cables.",
+      "evidence": "IRGC says two supertankers hit mines and UKMTO reports a projectile strike (24 Oct). Bloomberg says Trump is preparing escalation after the elections, and Iran has plans to hit Gulf undersea cables. Saudi Arabia and the Houthis are exchanging fire. On the other side, Russia says three-way talks can resume after 4 Nov."
+    },
+    {
+      "key": "regional_flashpoint",
+      "intensity": 6,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "Through risk to South China Sea sea lanes and ASEAN cohesion, and through the defence posture discussed at the ASEAN defence ministers' meetings.",
+      "evidence": "A 3km runway is being built on Antelope Reef in the Paracels, Filipinos are split over Marcos's handling of the sea row, the PLA is active around Taiwan, and UK ships sailed the SCS in the Bersama Lima exercise. Hegseth heads to the Philippines for ADMM, and Kim Jong Un visited China."
+    },
+    {
+      "key": "oil_energy",
+      "intensity": 9,
+      "proximity": 4,
+      "trend": "steady",
+      "how_it_reaches_sg": "Directly: pipeline gas from Indonesia is being cut, and LNG is priced against a tight Asian market that feeds electricity tariffs. Pump prices also follow Brent.",
+      "evidence": "Indonesia began trimming pipeline gas to Singapore from 24 Oct (EMA: <2% of demand). Brent is $109, -6.2% on the day but z +1.3 after a six-month high of $116-117. The Philippines has declared a national energy emergency, Asia is pivoting to coal as LNG tightens, and the US is drawing on its SPR again."
+    },
+    {
+      "key": "food",
+      "intensity": 7,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "Singapore imports over 90% of its food, so rice and regional crop prices pass through. El Niño drought in Southeast Asia and India squeezes the nearest suppliers.",
+      "evidence": "Rough rice is +5.0% over 5 days (z +2.1). A US forecaster expects El Niño to be the 'strongest on record'. Philippine and Indonesian farm losses and rice-stockpile calls are linked to El Niño, and drought is hitting Maharashtra. The UN and 31 partners warn of famine in Sudan, Gaza bakeries are shutting, and Germany says shipping disruption could cause famine."
+    },
+    {
+      "key": "environment",
+      "intensity": 7,
+      "proximity": 3,
+      "trend": "easing",
+      "how_it_reaches_sg": "Through transboundary haze from Sumatra and Kalimantan fires, and El Niño dry spells that raise next season's fire risk and water stress.",
+      "evidence": "Today PSI is 67-74 and PM2.5 is normal islandwide, after air quality turned unhealthy again on 24 Oct; skies are expected to stay clearer until Wednesday. NEA has served haze-law notices on 10 firms. The Star says 'Haze relief soon but El Nino looms', and warming is on track for up to 2.8°C. Proximity is down from 4 to 3 because daily life is no longer disrupted today."
+    },
+    {
+      "key": "migration",
+      "intensity": 4,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "Through regional instability rather than arrivals: Rohingya and Myanmar displacement strains Malaysia and Thailand, and sea routes carry people through the region.",
+      "evidence": "The UN says up to 4M are displaced across Burkina Faso, Mali and Niger. Myanmar's junta has detained Rohingya deported by Malaysia, online hate campaigns target Malaysia's Rohingya, aid cuts hit Thai-Myanmar border camps, and EU asylum curbs are being challenged in court."
+    },
+    {
+      "key": "financial",
+      "intensity": 7,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "Through markets: the STI, REITs and regional equities, plus credit stress in AI and China property that can tighten global funding.",
+      "evidence": "The STI is at a three-month low (z -2.0) and the Hang Seng is down 4.5% over 5 days. Investors are buying CDS against AI-related debt, CoreWeave bonds are under pressure, and Meta's credit-risk gauge is at a record. France's debt is raising eurozone fears. Shimao has defaulted on US$9bn, the IMF sees Saudi and UAE recession risk, and the Brazilian real fell 11.5%."
+    },
+    {
+      "key": "pandemic",
+      "intensity": 6,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "Through air hub exposure at Changi and border screening if Ebola spreads beyond Africa. Bird flu reaches Singapore through egg and poultry import supply.",
+      "evidence": "The Congo Ebola outbreak has 9,735 cases (second largest), with deaths in Kenya, spread to Nigeria and a vaccine trial under way. Nearly 1M chickens were culled at the second-largest US egg farm, there is bird flu on a Utah mink farm, and US measles cases have reached 4,588."
+    },
+    {
+      "key": "shipping",
+      "intensity": 8,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "As a top transshipment and bunkering port, Singapore feels Hormuz and Red Sea disruption in freight rates, rerouting and fuel costs that pass into import prices.",
+      "evidence": "Ship attacks in Hormuz hit a record high in October (ST, 23 Oct), and Goldman says oil freight rates are up >$20/bbl on the year. The Saudi-Houthi fighting continues, and the EU Parliament is pushing for more ships in the Red Sea. Carriers are blanking sailings. Counter-signal: CENTCOM says >95% of ships transit Hormuz safely."
+    }
+  ],
+  "markets": {
+    "mood": -2,
+    "mood_word": "skittish",
+    "summary": "The AI sell-off is still spreading through Asia. The semiconductor index is down 3.2% over 5 days (z -2.0), Goldman cut its Kospi target by 25%, and the Nikkei is falling on chip stocks, all ahead of Asia's busiest earnings week and results from MSFT, GOOGL and AMZN. The STI is at a three-month low and the Hang Seng is down 4.5% over the week. The VIX is elevated relative to its 60-day range (z +3.2), but Brent's 6% drop gave US futures a lift.",
+    "top_stories": [
+      {
+        "headline": "Goldman cuts its Kospi 12-month target by 25% as the AI trade unravels",
+        "sentiment": -2,
+        "why": "A big-name downgrade of the market most exposed to memory and AI chips shows the sell-off is now hitting estimates, not only sentiment."
+      },
+      {
+        "headline": "Big Tech earnings week: AI spending fears threaten to swamp strong results",
+        "sentiment": -1,
+        "why": "Investors are questioning the payoff from AI capex (an Apollo economist says 'zero financial payoff' for most firms), so guidance from MSFT, GOOGL and AMZN will set direction."
+      },
+      {
+        "headline": "Credit stress around the AI buildout: CDS hedging on AI debt, CoreWeave bonds slide, Meta credit risk at a record",
+        "sentiment": -1,
+        "why": "The worry is moving from equity into credit markets, which is how a sector correction can become a funding problem."
+      },
+      {
+        "headline": "Singapore stocks fall to a more-than-3-month low; SGX chief to step down in 2027",
+        "sentiment": -1,
+        "why": "The STI is at 5,401 (z -2.0) as the yen gains on safe-haven flows, though Keppel DC REIT and Suntec REIT posted strong reversions."
+      },
+      {
+        "headline": "Brent eases from a six-month high and US equity futures climb",
+        "sentiment": 1,
+        "why": "Lower oil takes some pressure off inflation and the US 10-year (4.99%), but the Iran risk keeps prices well above pre-war levels."
+      }
+    ],
+    "sg_investor_note": "Exposure to the STI and REITs has drifted lower with the region, though REIT results on rental reversions have been solid. Holdings in US tech or semiconductor funds carry the most direct exposure to this week's AI earnings test. CPF and SSB balances do not move with these prices."
+  },
+  "bottom_line": "A Singaporean is about as close as last week: energy is the live channel, now with a small direct hit as Indonesia cuts pipeline gas, though officials say tariffs should barely move. Haze has eased for now, so environment drops to measurable. The biggest swing factor remains whether the US resumes strikes on Iran after the elections, which would push oil, LNG and shipping costs straight into Singapore prices.",
+  "watch_next": [
+    "Any US or Israeli strike on Iran after the US midterms and Israel's election, or confirmed mine or projectile hits on Hormuz tankers",
+    "Whether Indonesia deepens its gas export cuts beyond 2% of Singapore's demand, or Gas Supply starts formal contract remedies",
+    "NEA PSI after Wednesday: a return to unhealthy readings would put environment back to proximity 4",
+    "MSFT, GOOGL and AMZN earnings and AI-capex guidance this week, plus the Fed decision, for the STI and US tech exposure",
+    "Rice prices and Southeast Asian crop reports as the forecast record El Niño builds"
+  ]
+}

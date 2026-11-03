@@ -1,0 +1,218 @@
+{
+  "regions": [
+    {
+      "region": "singapore",
+      "mood": -2,
+      "mood_word": "relieved",
+      "summary": "Haze relief dominates: PM2.5 is back to 'normal' islandwide per ST and CNA, though AsiaOne warned it could worsen from Thursday and the 24h PSI in the west is still 107. The darker threads are a diplomatic one (GIC and Temasek denying they pressured MSCI to downgrade Indonesia) and a social one (retrenched workers in their 50s, ageism in a super-aged society), while trade diplomacy with the UAE and President Tharman's 'bridge-builder' message add a steadier note.",
+      "top_stories": [
+        {
+          "headline": "Haze eases: PM2.5 readings return to normal across Singapore, but NEA-linked reports warn it could worsen from Thursday",
+          "sentiment": 1,
+          "why": "Direct daily-life relief, but the west region's 24h PSI of 107 and the forecast mean it is a pause, not an end."
+        },
+        {
+          "headline": "GIC and Temasek deny pressuring MSCI to downgrade Indonesia; Singapore hits back over claims it rigged Indonesia's stock market crash",
+          "sentiment": -1,
+          "why": "Puts Singapore's sovereign funds inside an Indonesian political story at the same time as a haze row with Jakarta (Prabowo berating countries that 'insult' Indonesia)."
+        },
+        {
+          "headline": "'Nobody will call you': the long road back after retrenchment for workers in their 50s; experts say workplace ageism must be tackled",
+          "sentiment": -1,
+          "why": "Two outlets on the same day frame older-worker job loss as a structural Singapore problem rather than individual bad luck."
+        },
+        {
+          "headline": "Singapore and the UAE to launch economic partnership negotiations",
+          "sentiment": 1,
+          "why": "Adds a trade link with a Gulf economy while Middle East supply routes are disrupted."
+        },
+        {
+          "headline": "IRAS warns over 3,000 taxpayers made false employment-expense claims after misleading tax advice",
+          "sentiment": -1,
+          "why": "Trending in SG Google searches; a practical warning to ordinary filers alongside a $15k rental-scam story."
+        }
+      ]
+    },
+    {
+      "region": "world",
+      "mood": -3,
+      "mood_word": "volatile",
+      "summary": "Diplomacy and violence ran side by side: Putin agreed to resume three-way talks and Zelenskyy backed freezing the front line, yet missiles hit Kyiv the same day. In the Middle East, indirect US-Iran ceasefire talks and a reduced US troop footprint compete with NYT/BT reports of renewed US-Israeli strike plans after the midterms, a deadly attack on Saudi Arabia's King Fahd airport and a US embassy drawdown in Saudi Arabia over the Houthi threat. Ebola reaching Nigeria, a 150-dead drone strike in Sudan and French riots darken the rest.",
+      "top_stories": [
+        {
+          "headline": "Putin and Zelenskyy back three-way US peace talks; Zelenskyy backs freezing the front line, but missiles hit Kyiv",
+          "sentiment": 1,
+          "why": "The clearest movement toward a Ukraine ceasefire in this record, tempered by continued strikes."
+        },
+        {
+          "headline": "US and Israel draw up plans for renewed strikes on Iran after the midterms, while indirect ceasefire talks continue",
+          "sentiment": -2,
+          "why": "Signals that the eight-month war's pause may be temporary, which is what drives oil and freight risk."
+        },
+        {
+          "headline": "One killed, eight injured in attack on Saudi Arabia's King Fahd airport; US orders some embassy staff out of Saudi Arabia amid Houthi threat",
+          "sentiment": -2,
+          "why": "Extends the conflict to Gulf infrastructure on the export side, alongside Houthi ballistic missiles fired at a Yemeni airport."
+        },
+        {
+          "headline": "Nigeria reports Ebola case, the fourth African country affected; strain matches DR Congo's",
+          "sentiment": -2,
+          "why": "Spread to a populous West African air hub raises international-travel risk."
+        },
+        {
+          "headline": "Drone strike kills more than 150 at market in Sudan's war",
+          "sentiment": -2,
+          "why": "One of the deadliest single attacks in the inputs, in a war that drives displacement and hunger."
+        }
+      ]
+    },
+    {
+      "region": "china",
+      "mood": -1,
+      "mood_word": "patriotic",
+      "summary": "Official lens (Google News CN, pinned Baidu item) is heavy on Long March commemoration under Xi, plus a rocket launch and green shipping corridors; it reports Ukraine talks neutrally and US sanctions on Iranian commodity shipping. Domestic hot lists celebrate the women's gymnastics world title after 20 years, but also carry money worries: 14 banks halting or limiting out-of-town personal deposits, the central bank exiting benchmark lending rates, BMW layoffs and a 'stop spending' mini-app going viral. Foreign coverage stresses Beijing's coast guard and military pressure around the South China Sea and Taiwan, and a petrochemical crunch from the Iran war.",
+      "top_stories": [
+        {
+          "headline": "Super Typhoon Champi (蔷琵) approaching China; expected in the southern East China Sea on the night of the 23rd, bringing wind and rain to Jiangsu, Zhejiang, Shanghai and Taiwan this weekend",
+          "sentiment": -1,
+          "why": "Appears in the official lens and on Baidu and Toutiao, and per Lloyd's List it will halt Taiwan Strait traffic."
+        },
+        {
+          "headline": "14 banks halt or restrict out-of-town personal deposits; central bank to exit benchmark deposit and lending rates (Baidu, Zhihu)",
+          "sentiment": -1,
+          "why": "Domestic hot-list signals of bank margin stress and rate reform that touch ordinary savers."
+        },
+        {
+          "headline": "China tracks US warship near disputed South China Sea atoll; 29 military aircraft and 15 ships sent around the Taiwan Strait (foreign coverage)",
+          "sentiment": -1,
+          "why": "Sustained pressure on the Philippines and Taiwan, framed by state media as 'safeguarding order'."
+        },
+        {
+          "headline": "Months of US-Iran war turn China's petrochemical glut into a crunch (ST/Bloomberg)",
+          "sentiment": -1,
+          "why": "Foreign coverage shows the energy war now biting Chinese industry; Toutiao separately notes China restricting tunnel-boring machine exports to India."
+        },
+        {
+          "headline": "China's women's gymnastics team wins world title after 20 years, ending the US's seven-title run",
+          "sentiment": 2,
+          "why": "Top feel-good item across Baidu, Toutiao and the official lens, amplified alongside Long March messaging."
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "key": "war",
+      "intensity": 9,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "The US-Iran war reaches Singapore through oil and LNG prices, tanker freight and Gulf supply routes; Ukraine talks matter mainly for global energy and sentiment.",
+      "evidence": "Putin agrees to resume 3-way talks and Zelenskyy backs freezing the front, but missiles hit Kyiv; US-Israel plan renewed Iran strikes after the midterms; indirect US-Iran ceasefire talks; attack on Saudi King Fahd airport (1 dead); US embassy drawdown in Saudi Arabia; Houthi missiles at a Yemeni airport; 150+ killed in a Sudan market drone strike."
+    },
+    {
+      "key": "regional_flashpoint",
+      "intensity": 6,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "South China Sea and Taiwan Strait tension threatens the sea lanes and chip supply chains Singapore's trade depends on, but for now it is felt only through sentiment.",
+      "evidence": "China coast guard monitors a Philippine resupply at a disputed shoal; China tracks a US warship near Xianbin Jiao; 29 aircraft and 15 ships around the Taiwan Strait; Philippines-Taiwan cable cooperation; Kim Yo Jong says border loudspeakers will be ready within days."
+    },
+    {
+      "key": "oil_energy",
+      "intensity": 9,
+      "proximity": 4,
+      "trend": "steady",
+      "how_it_reaches_sg": "About 95% of Singapore's electricity comes from imported gas, partly LNG priced off oil, so Brent above 110 feeds tariffs, pump prices and bunker costs; the HSFO shortage hits Singapore's bunkering hub directly.",
+      "evidence": "Brent 110.12 (+1.2% 1d, +3.8% 5d, z +1.5); KOTC tanker on fire and adrift in Hormuz; Goldman warns of a new oil price shock as tanker rates soar; Asia's physical market 'buckles'; HSFO shortage set to persist; Japan's trade deficit doubles on energy costs; OPEC cuts its demand forecast. Offset: oil is flowing out of the Gulf like before the war."
+    },
+    {
+      "key": "food",
+      "intensity": 7,
+      "proximity": 3,
+      "trend": "rising",
+      "how_it_reaches_sg": "Singapore imports over 90% of its food, so rising cereal, rice and palm oil prices and El Niño crop risk pass through to grocery and hawker prices with a lag.",
+      "evidence": "Rough rice +3.6% 1d, z +2.0 (the highest z among food-linked indicators); global food prices near a four-year high as cereal costs jump; sharpest palm oil price rise in seven months; Indonesian MPs urge rice stockpiles against El Niño; 'super' El Niño warnings on coffee; Brazil suspends chicken exports to Malaysia over a bird virus."
+    },
+    {
+      "key": "environment",
+      "intensity": 7,
+      "proximity": 4,
+      "trend": "easing",
+      "how_it_reaches_sg": "Transboundary haze from Indonesian fires is in Singapore's air now, in the peak Jul-Oct season; El Niño raises the risk of a longer, drier fire season.",
+      "evidence": "ST/CNA: PM2.5 back to normal islandwide; but 24h PSI west 107, central 93; AsiaOne says haze could worsen from Thursday; 16 Malaysian areas still unhealthy; Vietnam weighs remote work over air quality; MOM outdoor-work guidelines; vets see up to 15% more respiratory cases; UN warns El Niño could cause a record Pacific temperature rise."
+    },
+    {
+      "key": "migration",
+      "intensity": 4,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "This reaches Singapore through regional instability around Rohingya flows into Malaysia and sea routes, not through mass arrivals.",
+      "evidence": "Kelantan orders data collection on Myanmar refugees; 'Anwar's Rohingya gamble'; EU migration pact and Spain's Ceuta crackdown; Congolese refugees in Burundi. Nothing points at Singapore."
+    },
+    {
+      "key": "financial",
+      "intensity": 7,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "This reaches Singapore through global yields, regional equity sell-offs and the Indonesian market row involving GIC and Temasek; it hits portfolios rather than daily prices.",
+      "evidence": "France's 10-year yield hits 5% amid debt crisis and riots; US 10-year 5.15%; Hang Seng -2.5% (z -2.9); Jakarta -10.9% over 5 days then +5.6% rebound, with record fines for market violations; Singapore rebuts market-rigging claims; CoreWeave bond yields spike; finance leaders spar over an AI bubble. Offset: Moody's says corporate defaults fell in September."
+    },
+    {
+      "key": "pandemic",
+      "intensity": 6,
+      "proximity": 2,
+      "trend": "rising",
+      "how_it_reaches_sg": "The risk to Singapore is imported cases through Changi as an air hub; for now it is distant.",
+      "evidence": "Nigeria reports Ebola (DR Congo strain), the fourth African country affected, after the patient holidayed in Uganda; Brazil bird virus halts chicken exports to Malaysia; a deadly US measles outbreak; meningococcal cases in Ho Chi Minh City; New World screwworm reaches Texas wildlife."
+    },
+    {
+      "key": "shipping",
+      "intensity": 8,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "As a transshipment and bunkering port on the Malacca Strait, Singapore feels tanker-rate spikes, fuel shortages and route changes directly in port activity and import costs.",
+      "evidence": "War triggers a 'sevenfold' surge in oil freight rates, now about $20/bbl (CNBC); tanker on fire in Hormuz; Typhoon Champi to halt Taiwan Strait traffic; HSFO bunker shortage. Offset: container lines are returning to the Red Sea and Suez, and UBS warns of a ship glut weighing on container rates."
+    }
+  ],
+  "markets": {
+    "mood": -1,
+    "mood_word": "split",
+    "summary": "Wall Street rose on AI-led earnings (S&P +0.6%, Nasdaq +1.1%, semiconductors +2.0%) as SpaceX, Super Micro and Meta's AI spending drove the gains, though US futures later slipped as the rally faded. Asia diverged: the STI gained 0.8% on local banks but sits well below its 60-day norm (z -1.8), the Hang Seng fell 2.5% (z -2.9), and Jakarta bounced 5.6% after a 10.9% weekly crash. Bond stress is the background: the US 10-year is at 5.15% and France's 10-year has hit 5%.",
+    "top_stories": [
+      {
+        "headline": "Nasdaq leads Wall Street gains as SpaceX, Super Micro and Meta's AI wagers boost sentiment",
+        "sentiment": 1,
+        "why": "AI earnings lifted US tech and chips (SOX +2.0%), but futures slipped afterwards and AI-spending doubts linger in Asia."
+      },
+      {
+        "headline": "France's 10-year bond yield hits 5% amid debt crisis and unrest",
+        "sentiment": -2,
+        "why": "A eurozone sovereign-debt stress signal that Germany's top banker and others are now warning about."
+      },
+      {
+        "headline": "Hang Seng falls 2.5%; China's stabilisation pledge fails to lift stocks",
+        "sentiment": -2,
+        "why": "The steepest move among the tracked indices, which sits at z -2.9 against its 60-day range."
+      },
+      {
+        "headline": "Indonesia issues record fines over stock-market violations as Jakarta rebounds 5.6% after a 10.9% weekly slide",
+        "sentiment": -1,
+        "why": "The rebound follows a crash that Indonesian claims tied to Singapore funds, which GIC and Temasek deny."
+      },
+      {
+        "headline": "Singapore shares end higher led by banks, STI up 0.6%; OUE REIT Q3 NPI up 4.6% on hospitality",
+        "sentiment": 1,
+        "why": "Local banks and REIT results held up despite oil above $110 and AI-investment worries."
+      }
+    ],
+    "sg_investor_note": "An STI-and-REIT-heavy portfolio had a decent day but remains below its recent range, and US yields above 5% weigh on REIT valuations; regional holdings carry the Hong Kong and Indonesia drawdowns, while US tech exposure benefited from the AI earnings rally. CPF and SSB balances do not move with these prices."
+  },
+  "bottom_line": "Closest to you today is still energy: Brent at 110 with record tanker freight and a bunker-fuel shortage feeds Singapore's electricity, transport and import costs. Haze has eased to normal PM2.5 but may return from Thursday, and food prices are now a rising concern as rice jumps and global food prices near a four-year high. Ukraine talk momentum is real but distant, while the reported post-midterm Iran strike plans are the biggest swing factor for your bills.",
+  "watch_next": [
+    "Whether US-Iran indirect ceasefire talks hold or the reported post-midterm strike plans proceed, which would move oil and shipping",
+    "NEA PSI over the next 2-3 days, given the warning that haze could worsen from Thursday",
+    "Rough rice and the global food price index: another week near z +2 would push food proximity toward 4",
+    "Any Ebola case outside Africa or travel advisories from Changi/MOH, which would raise pandemic proximity",
+    "The Indonesia-Singapore row (MSCI allegations, haze rhetoric) escalating into policy or trade measures"
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "regions": [
+    {
+      "region": "singapore",
+      "mood": -3,
+      "mood_word": "smothered",
+      "summary": "Two crises dominate Singapore coverage. The haze has worsened: 24h PSI is 196 in the west and 188 central, ActiveSG has shut outdoor facilities, free N95 masks are being handed out and MOH reports a small rise in polyclinic visits. A Singapore-registered container ship was sunk in the Strait of Hormuz and a second was damaged, and Asian markets sold off on hot US inflation. Against that, the AI-safety moves (IMDA, Shanmugam) and lighter human-interest stories are minor offsets.",
+      "top_stories": [
+        {
+          "headline": "Haze worsens: PSI 'very unhealthy' in the west, ActiveSG closes outdoor facilities, free N95 masks distributed",
+          "sentiment": -2,
+          "why": "This affects daily life now: outdoor activity is curtailed island-wide, and MOH already reports a small uptick in polyclinic and A&E visits."
+        },
+        {
+          "headline": "Singapore-registered container ship hit by projectile sinks in Strait of Hormuz; second vessel damaged, all crew safe (MPA)",
+          "sentiment": -2,
+          "why": "Singapore's flag registry and shipping sector are now direct casualties of the Iran war, not bystanders."
+        },
+        {
+          "headline": "Singapore open to legal action against errant firms; Indonesia rejects national disaster status but says fires out within a month",
+          "sentiment": -1,
+          "why": "The diplomatic and legal channel for haze is heating up, but the source fires are still burning, and graft arrests and a Kalimantan governor's Singapore trip undercut Jakarta's credibility."
+        },
+        {
+          "headline": "Asian markets sell off after US inflation fuels rate-hike bets",
+          "sentiment": -1,
+          "why": "Higher-for-longer US rates feed into SGD borrowing costs and regional portfolios."
+        },
+        {
+          "headline": "PM Wong warns extremist influences are diversifying; Shanmugam and IMDA press tech firms on AI transparency and safety",
+          "sentiment": 0,
+          "why": "These are domestic security and governance signals, preventive rather than reactive."
+        }
+      ]
+    },
+    {
+      "region": "world",
+      "mood": -3,
+      "mood_word": "escalating",
+      "summary": "The Iran war is escalating at sea: attacks in the Strait of Hormuz are at their highest since the war began, with 12 ships struck in four days and two sunk in 24 hours, and a Houthi missile hit Saudi Aramco's headquarters. Hot US inflation data sent the Nasdaq sharply lower and widened AI-infrastructure credit spreads, with CoreWeave bond yields above 15%. Larry Fink and David Rosenberg are both publicly discussing recession odds.",
+      "top_stories": [
+        {
+          "headline": "Iranian attacks sink two ships in the Strait of Hormuz as strikes reach war-time high (12 vessels in four days)",
+          "sentiment": -2,
+          "why": "Hormuz is the chokepoint for Gulf oil and LNG, and the IRGC is now likening the conflict to a 'world war'."
+        },
+        {
+          "headline": "Houthi strike hits building at Saudi Aramco headquarters; Houthis also claim strikes on Riyadh airport and a Saudi Typhoon jet",
+          "sentiment": -2,
+          "why": "The war is reaching Saudi energy infrastructure directly, not just shipping lanes."
+        },
+        {
+          "headline": "Nasdaq ends sharply lower on hot US inflation; AI credit default swaps widen, CoreWeave yields top 15%",
+          "sentiment": -2,
+          "why": "Rate-hike risk is colliding with stress in AI data-centre debt, the market's main growth story."
+        },
+        {
+          "headline": "Ukraine's Starlink restrictions spark suspicion of US retaliation; Russia and Ukraine trade heavy strikes; UK PM reaffirms support for Zelensky",
+          "sentiment": -1,
+          "why": "Doubt over Western support for Ukraine is resurfacing while the fighting intensifies."
+        },
+        {
+          "headline": "Ebola outbreak in DR Congo spreads to a new health zone; US measles outbreaks keep growing (Pennsylvania 1,222 cases)",
+          "sentiment": -1,
+          "why": "Two outbreaks are expanding at once, and the US vaccination gap is now showing in children's wards."
+        }
+      ]
+    },
+    {
+      "region": "china",
+      "mood": -1,
+      "mood_word": "uneasy",
+      "summary": "In the state-media lens (China edition of Google News), the mood is confident: Xi's congratulatory letter to the Canton Fair, Long March anniversary pieces and harvest stories, while Middle East chaos is framed as someone else's war. On the domestic hot lists (Baidu, Toutiao, Zhihu), users are clicking on the global stock slump (Japan and Korea down, SK Hynix -11%), a false rumour of Li Ka-shing's death, a DeepSeek outage and anti-graft cases. In foreign coverage, the China story is an export surge, rare-earth controls and military reach (an airfield in Laos, the Liaoning carrier in the West Pacific).",
+      "top_stories": [
+        {
+          "headline": "Global sell-off reaches China: Shanghai index breaks below 3,700; Korea triggers circuit breaker for 10th time this year, SK Hynix -11%",
+          "sentiment": -1,
+          "why": "This tops both the hot lists ('the reason global stocks crashed') and state finance media, and shows the AI and rate shock spreading through Asia."
+        },
+        {
+          "headline": "China's exports surge, annual trade surplus on track for another record; Xi letter to Canton Fair pledges 'high-level opening'",
+          "sentiment": 1,
+          "why": "Foreign and state lenses agree on export strength, which supports growth but sharpens trade friction with Europe and the US."
+        },
+        {
+          "headline": "US races to build rare-earth supply chain as China tightens controls",
+          "sentiment": -1,
+          "why": "From the foreign lens: Beijing's leverage over critical minerals is a live front in the trade contest."
+        },
+        {
+          "headline": "New China–North Korea Yalu River bridge opens (Beijing says freight use questions are answered)",
+          "sentiment": 0,
+          "why": "This hot-list item marks a deeper economic tie to Pyongyang and is watched for sanctions implications."
+        },
+        {
+          "headline": "Former CAE academician and Central South University president Zhang Yaoxue arrested for 'especially large' bribery; localities screen cadre files",
+          "sentiment": -1,
+          "why": "From the domestic lens: the anti-corruption drive is reaching academia and personnel records."
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "key": "war",
+      "intensity": 9,
+      "proximity": 3,
+      "trend": "rising",
+      "how_it_reaches_sg": "Singapore-flagged ships are now being sunk; the war also pushes up fuel and LNG prices that feed Singapore's electricity tariffs and transport costs, and the IMF flags prolonged war as the main regional risk.",
+      "evidence": "Hormuz attacks are at their highest since the war began (ST), with two ships sunk in 24h, one Singapore-registered. The Houthis hit the Aramco HQ and claim a Riyadh airport strike, and the IRGC says the conflict is like a 'world war'. Russia and Ukraine are exchanging heavy strikes, and an Israeli army chief is reinforcing all fronts."
+    },
+    {
+      "key": "oil_energy",
+      "intensity": 8,
+      "proximity": 4,
+      "trend": "rising",
+      "how_it_reaches_sg": "About 95% of Singapore's power comes from imported gas, and Middle East LNG is described as 'hostage' to the war. Pump prices, electricity tariffs and bunker costs pass through quickly, and fuel shortages are already showing in the region (Bali).",
+      "evidence": "Brent is at $104.53 (z +1.1, flat over 5d, -1.4% on the day), so the price has not yet caught up with the escalation. Houthis struck the Aramco HQ, Australians are cutting fuel purchases, Bali has a fuel supply crisis with queues (Trends MY/ID), and Japan is approving compensation for bypassing Hormuz."
+    },
+    {
+      "key": "shipping",
+      "intensity": 7,
+      "proximity": 3,
+      "trend": "rising",
+      "how_it_reaches_sg": "Singapore is a top flag registry and bunkering/transshipment hub, so war-risk premiums and rerouting raise freight and import costs. Its shipowners are now directly exposed.",
+      "evidence": "Two Singapore-registered boxships were hit and one sank with 2,500+ containers (MPA). Twelve ships were struck in four days. Tanker freight rates are at a record and the US is weighing easing shadow-fleet sanctions to cut them. US West Coast rates are up 10%."
+    },
+    {
+      "key": "environment",
+      "intensity": 7,
+      "proximity": 4,
+      "trend": "rising",
+      "how_it_reaches_sg": "Transboundary haze from Indonesian fires at peak season is in the air now, and El Niño heat is still ahead.",
+      "evidence": "24h PSI: west 196, central 188, east 165, south 158, north 125, with media describing 'very unhealthy' readings. ActiveSG has closed outdoor facilities, free N95 masks are being issued, MOH reports a polyclinic uptick and concert organisers have issued haze advisories. Indonesia is cloud-seeding with dry ice but rejects national disaster status. Malaysia is closing schools and losing up to $15.7m a day. A Toutiao item says 2027 may be the hottest year on record."
+    },
+    {
+      "key": "food",
+      "intensity": 6,
+      "proximity": 3,
+      "trend": "rising",
+      "how_it_reaches_sg": "Singapore imports over 90% of its food, so higher world grain prices plus fuel-driven freight and fertiliser costs flow into supermarket and hawker prices with a lag.",
+      "evidence": "Rough rice is at $17.26 (5d +3.4%, z +2.0, the strongest indicator signal today). World food prices hit a near-four-year high in September. ST warns that El Niño's 'sting in the tail' on food prices has yet to arrive. Sudan has 24.6m facing acute shortage and Darfur child malnutrition is past the famine threshold."
+    },
+    {
+      "key": "financial",
+      "intensity": 6,
+      "proximity": 2,
+      "trend": "rising",
+      "how_it_reaches_sg": "The main channels are markets and rates: Asian equity sell-offs hit STI and CPF/SRS-linked portfolios, and higher US rates lift SORA-linked mortgage costs.",
+      "evidence": "Hot US CPI sent the Nasdaq sharply lower. AI CDS spreads are widening and CoreWeave yields are above 15% with an implied default probability above 50%. Fink warns a data-centre freeze could cause a recession and Rosenberg puts recession odds at 50/50. Korea hit its 10th circuit breaker this year and Shanghai is below 3,700. VIX is still only 16.87 (+10.5% on the day, z +0.8), so this is stress, not panic."
+    },
+    {
+      "key": "regional_flashpoint",
+      "intensity": 5,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "South China Sea and Taiwan tensions threaten the sea lanes and trade that Singapore depends on, though there is no near-term disruption today.",
+      "evidence": "The Philippine military backs suspending direct communication with China (risk of misjudgment). The SCS code-of-conduct deadline looms. Beijing warns Taiwan over a water-cannon incident and the DPP rally, China has opened a joint airfield in Laos, and the Liaoning carrier is exercising in the West Pacific (Toutiao)."
+    },
+    {
+      "key": "pandemic",
+      "intensity": 5,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "The main risk is imported cases via Changi as a travel hub. There is no Singapore-linked outbreak in today's inputs.",
+      "evidence": "DRC Ebola has spread to a new health zone (WHO). US measles is surging (Pennsylvania 1,222, Kentucky 150+). Bird flu was found in seals and birds on a remote southern island, and there is a suspected plague case in Russia."
+    },
+    {
+      "key": "migration",
+      "intensity": 4,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "The channel is regional instability and sea routes. Malaysia's Rohingya dilemma is the nearest pressure point, and Singapore is not a refugee-convention party.",
+      "evidence": "Malaysia is debating refugee work rights and Rohingya returns to Myanmar. UNHCR funding cuts put millions at risk. Syrian refugee returns are discussed. Nothing shows a new displacement wave toward Southeast Asia."
+    }
+  ],
+  "bottom_line": "A Singaporean is affected right now through the air they breathe: haze is at 'very unhealthy' levels in the west and outdoor life is being curtailed. The Iran war has crossed from abstract to national, with a Singapore-flagged ship sunk. Fuel and food are the next channels to watch, with rice the clearest early signal today, while the market sell-off is still a portfolio worry rather than a daily one.",
+  "watch_next": [
+    "24h PSI crossing 200 (or 1h PM2.5 spikes) and whether MOE moves toward school closures. That would push environment proximity to 5.",
+    "Further Singapore-flagged vessel strikes, MPA advisories, or war-risk insurance hikes on Gulf calls (shipping proximity toward 4).",
+    "Brent breaking above ~$110 or EMA/SP Group signalling a higher Q4/Q1 electricity tariff.",
+    "Rice staying at z above +2 and the FAO October food index. A second strong month would push food proximity toward 4.",
+    "VIX above 20 or the US rate-hike odds firming. Either would move the financial theme from portfolio stress to SORA/mortgage pain (proximity 3)."
+  ]
+}

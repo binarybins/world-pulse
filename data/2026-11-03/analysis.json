@@ -1,0 +1,218 @@
+{
+  "regions": [
+    {
+      "region": "singapore",
+      "mood": -1,
+      "mood_word": "Watchful",
+      "summary": "Energy and labour are the local themes: Sinopec raised petrol prices for a fourth week, Indonesia's energy minister said it won't export electricity to Singapore unless the price is right, and MOM is probing 45 firms at Changi Airport for work pass offences. Haze is quiet (PM2.5 normal, PSI 65-80) and moves to Parliament this week with over 50 questions from 30 MPs. Manufacturing growth slowed in October and the STI is still under pressure (z -2.3).",
+      "top_stories": [
+        {
+          "headline": "Sinopec kicks off fourth consecutive week of petrol price rises in Singapore",
+          "sentiment": -1,
+          "why": "The most direct household channel for the Iran war, even as global oil prices fell this week."
+        },
+        {
+          "headline": "Indonesia will not export electricity to Singapore unless the price is right, says Bahlil",
+          "sentiment": -1,
+          "why": "Adds to last week's gas and haze friction with Indonesia, a key energy supplier."
+        },
+        {
+          "headline": "MOM probes 45 firms involved in Changi Airport operations for work pass offences",
+          "sentiment": -1,
+          "why": "Trending in Singapore searches; a large enforcement action touching aviation operations."
+        },
+        {
+          "headline": "Parliament to discuss haze law changes, COE changes and scam penalties; over 50 haze questions from 30 MPs",
+          "sentiment": 0,
+          "why": "Haze shifts from air quality to legislation, with questions on outdoor workers and vulnerable groups."
+        },
+        {
+          "headline": "Johor-Singapore SEZ records RM88.83 billion in approved investments, with 12,796 jobs linked",
+          "sentiment": 1,
+          "why": "A positive regional growth signal, though Johor's data centre boom brings pylons, noise and property worries."
+        }
+      ]
+    },
+    {
+      "region": "world",
+      "mood": -3,
+      "mood_word": "Uneasy",
+      "summary": "Iran is sending mixed signals: the US carried out 'defensive' strikes on Iran's Qeshm Island and in the Strait of Hormuz, yet Khamenei gave the government powers to negotiate and the US signals progress, and oil fell sharply. Russia's bombing of a Ukrainian school killed at least 24, and the Ebola outbreak passed 5,300 deaths as the fastest-growing on record. The US midterms are the near-term event for war, tariffs and markets.",
+      "top_stories": [
+        {
+          "headline": "US strikes Iran's Qeshm Island and targets in the Strait of Hormuz as Trump talks down war risk; Khamenei empowers talks",
+          "sentiment": -1,
+          "why": "Military action and diplomacy are running in parallel, so the risk of renewed war is lower than last week but not gone."
+        },
+        {
+          "headline": "Russia kills at least 24 in bombing of a Ukraine school; 26 killed at an aid point in Zaporizhzhia",
+          "sentiment": -2,
+          "why": "Fighting has intensified since the Kherson truce ended."
+        },
+        {
+          "headline": "Ebola kills over 5,300 in DR Congo in the fastest-growing outbreak on record; WHO chief urges pandemic treaty",
+          "sentiment": -2,
+          "why": "The death toll keeps rising quickly, and WHO is using it to push stalled treaty talks."
+        },
+        {
+          "headline": "US midterms: final pitches as fuel costs and the Iran war shape voters' choices",
+          "sentiment": 0,
+          "why": "The result could change Iran policy, tariffs and AI spending sentiment."
+        },
+        {
+          "headline": "Gulf Arab oil giants are exporting crude at pre-war rates again",
+          "sentiment": 1,
+          "why": "Physical supply is recovering, which explains part of the oil price fall."
+        }
+      ]
+    },
+    {
+      "region": "china",
+      "mood": -1,
+      "mood_word": "Bracing",
+      "summary": "State media (China edition) leads with Party discipline, Xi's Yellow River work (also pinned on Baidu) and the securities regulator's package to stabilise markets. Domestic hot lists mix oil's sharp fall, all three aircraft carriers at sea and a theatre command's 'missiles in ample supply' warning with everyday stories. Foreign coverage notes Chinese stocks rebounding on expected PBOC relending support and a new cadre promotion system.",
+      "top_stories": [
+        {
+          "headline": "Securities regulator issues measures to stabilise markets and expectations; PBOC expected to expand US$45b relending facility (state and foreign lenses)",
+          "sentiment": 1,
+          "why": "Beijing is acting directly to support stocks after the worst sell-off in a decade."
+        },
+        {
+          "headline": "All three active Chinese aircraft carriers at sea; Central Theater air force: 'dare to invade, missiles in ample supply' (domestic lens, Toutiao and Baidu)",
+          "sentiment": -1,
+          "why": "Domestic audiences are seeing an unusually assertive military message."
+        },
+        {
+          "headline": "Central bank raises foreign currency deposit reserve ratio (Toutiao)",
+          "sentiment": 0,
+          "why": "A move to manage the currency, relevant to regional FX and trade."
+        },
+        {
+          "headline": "China overhauls cadre promotion rules to focus on practical problem-solving (foreign lens)",
+          "sentiment": 0,
+          "why": "Follows last week's record Party expulsions; governance tightening continues."
+        },
+        {
+          "headline": "Man found 30 years after being abducted blocks his adoptive family; lottery winner of 11.13m yuan rejected for claiming 2 days late (domestic lens)",
+          "sentiment": 0,
+          "why": "Clicks go to personal and legal-fairness stories, not to geopolitics."
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "key": "war",
+      "intensity": 9,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "The Iran war reaches Singapore through fuel prices, airfares and flight cancellations.",
+      "evidence": "US 'defensive' strikes on Qeshm Island and in Hormuz; Khamenei gives government powers to talk; US signals progress; Iran says talks ended without breakthrough; Scoot extends Middle East cancellations to February 2027; Russia kills 24 at a Ukraine school; North Korea weapons test."
+    },
+    {
+      "key": "regional_flashpoint",
+      "intensity": 7,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "Chinese naval activity and Taiwan pressure affect sea lanes and ASEAN cohesion; Singapore will steer the new US-ASEAN defence framework.",
+      "evidence": "All three Chinese carriers at sea; 'missiles in ample supply' warning; Beijing doubles down on Type 071 amphibious ships with a Taiwan focus; Philippine spokesperson row at the Chinese embassy; Singapore to steer US-ASEAN framework amid China sensitivities."
+    },
+    {
+      "key": "oil_energy",
+      "intensity": 8,
+      "proximity": 4,
+      "trend": "easing",
+      "how_it_reaches_sg": "About 95% of Singapore's electricity comes from imported gas, and oil feeds petrol and airfares; Indonesia's stance on gas and power exports is a second channel.",
+      "evidence": "Brent 104.83, 5d -7.9%, z +0.4 (from 110 yesterday); Gulf crude exports back at pre-war rates; Iran offers plan to reopen Hormuz; but Sinopec's fourth weekly petrol rise in Singapore and Indonesia's 'price must be right' on electricity exports; Goldman raises oil forecasts on supply risks."
+    },
+    {
+      "key": "food",
+      "intensity": 7,
+      "proximity": 3,
+      "trend": "rising",
+      "how_it_reaches_sg": "Singapore imports over 90% of its food, so regional rice and El Nino crop losses feed grocery prices.",
+      "evidence": "Rough rice 18.06, 1d +3.0%, 5d +4.4%, z +1.9; Indonesia rice prices rise at all levels and El Nino keeps its food prices hot; SF Fed says El Nino poses meaningful inflation risk in 2027; El Nino threatens 2027 cocoa and palm harvests; famine warnings in Sudan."
+    },
+    {
+      "key": "environment",
+      "intensity": 7,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "Haze is subdued and now a legal and political issue; a strong El Nino drives drought, fire and food risk in the region.",
+      "evidence": "PSI 24h 65-80, west highest; hourly PM2.5 normal; Parliament to discuss haze law changes; 'Super El Nino' reported at unprecedented levels; Iceland runs an AMOC collapse crisis exercise."
+    },
+    {
+      "key": "migration",
+      "intensity": 4,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "Displacement reaches Singapore only through regional instability and sea routes.",
+      "evidence": "Spain deports asylum seekers to Morocco; UK tightens settlement rules; Germany finalising return hubs; US plan to deport Afghans via Pakistan; no Singapore-specific signal."
+    },
+    {
+      "key": "financial",
+      "intensity": 8,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "The AI sell-off shows up in the STI and regional funds; recession talk adds to Singapore's rising Q3 retrenchments from last week.",
+      "evidence": "Nasdaq z -3.1, SOX -3.4% on the day, S&P z -2.6, VIX 21.15 (z +3.7), STI z -2.3, Jakarta z -2.2; Reuters commentary: brutal AI selloff stirs recession fears; French debt and Argentine recession worries; Colombia default risk."
+    },
+    {
+      "key": "pandemic",
+      "intensity": 8,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "Through travel screening and poultry import sourcing; no Singapore cases or advisories in today's inputs.",
+      "evidence": "Ebola over 5,300 deaths, fastest-growing outbreak on record; third US bird flu death since the virus reached livestock; Hong Kong suspends poultry imports from the affected US county; first measles child death in New York in over 30 years."
+    },
+    {
+      "key": "shipping",
+      "intensity": 7,
+      "proximity": 3,
+      "trend": "easing",
+      "how_it_reaches_sg": "As a transshipment and bunkering hub, Singapore feels Hormuz and Red Sea disruption through freight rates and port flows.",
+      "evidence": "Gulf crude exports at pre-war rates; Premier Alliance adds Suez services as Red Sea return accelerates; but US strikes in Hormuz continue and Maersk orders 26 ships amid Asian port congestion; MPA cleanup of oil patches off Singapore islands."
+    }
+  ],
+  "markets": {
+    "mood": -3,
+    "mood_word": "Fearful",
+    "summary": "The AI sell-off continued: the Nasdaq fell 1.1% (z -3.1) and semiconductors 3.4%, the VIX rose to 21 (z +3.7), and Apple dropped on a weak margin forecast. Asia retreated ahead of the US midterms, with the STI down 0.5% (z -2.3) and Jakarta down 1.2%, while Hong Kong rose 0.5% on Chinese support measures. Oil's sharp fall on Iran peace hopes is the main relief.",
+    "top_stories": [
+      {
+        "headline": "Brutal AI selloff stirs recession fears (Reuters commentary); USD/JPY and Nikkei break lower as AI meltdown spreads",
+        "sentiment": -2,
+        "why": "The tech rout is now feeding a wider recession narrative, with talk of a yen carry-trade unwind."
+      },
+      {
+        "headline": "Apple's stock drops on weak margin forecast in new CEO's first earnings report",
+        "sentiment": -1,
+        "why": "Another large tech name failed to steady sentiment."
+      },
+      {
+        "headline": "Asian stocks retreat ahead of US midterms; Kospi drops over 3% as SK Hynix and Samsung tumble",
+        "sentiment": -2,
+        "why": "Memory chip makers led the fall; one source reports Kospi later closing up 2.2%, so the day's close is unclear."
+      },
+      {
+        "headline": "China rolls out support measures to aid struggling stocks; Hang Seng up 0.5%",
+        "sentiment": 1,
+        "why": "State support continues to cushion Chinese equities."
+      },
+      {
+        "headline": "Oil plunges on US-Iran detente hopes; SGX data shows technology led October declines while REITs were more defensive",
+        "sentiment": 1,
+        "why": "Cheaper oil eases inflation worry, and REITs are holding up better than tech."
+      }
+    ],
+    "sg_investor_note": "US tech and regional chip exposure are taking the brunt of the sell-off, while SGX REITs have been more defensive and Parkway Life Reit grew its payout; the STI remains near the bottom of its recent range. CPF and SSB balances don't move with these prices."
+  },
+  "bottom_line": "A Singaporean is still affected mainly through energy: petrol prices rose for a fourth week even though global oil fell, and Indonesia is driving a hard bargain on gas and electricity. Haze is quiet and has moved to Parliament. The US midterms and the Iran talks are the events that could move oil, markets and savings sharply in either direction this week.",
+  "watch_next": [
+    "US midterm results and any change in Iran policy, including more strikes on Iran or a Hormuz reopening deal",
+    "Whether Singapore pump prices follow Brent down, and any update on Indonesian gas or electricity terms",
+    "Whether the AI sell-off and recession talk spread further into the STI, banks or REITs",
+    "Rice prices above this week's highs, or Indonesian and regional measures on rice",
+    "Ebola cases reported in a travel hub, or new airport screening"
+  ]
+}

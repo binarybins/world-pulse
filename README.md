@@ -54,12 +54,16 @@ rules in `analyse.SYSTEM`.
 
 | File | Written by | In git? |
 |---|---|---|
-| `data/<day>/raw.json`, `status.json`, `prompt.md` | `run.py` | no (about 250 KB a day) |
-| `data/<day>/analysis.json` | the analyst | no |
+| `data/<day>/raw.json`, `prompt.md` | `run.py` | no (about 300 KB a day) |
+| `data/<day>/status.json` | `run.py` | yes (per-source ok / FAILED, small) |
+| `data/<day>/analysis.json` | the analyst | yes |
 | `data/history.jsonl` | `run.py --use-analysis` | **yes**: the control-chart baseline; can't be regenerated |
-| `reports/<day>.md` | `run.py` | no |
-| `reports/trend.html` | `run.py --use-analysis`, `chart.py` | no (rebuilt from history) |
+| `reports/<day>.md` | `run.py` | yes |
+| `reports/trend.html` | `run.py --use-analysis`, `chart.py` | yes (rebuilt from history) |
 | `data/collapse/<date>/…`, `reports/collapse-<date>.md` | `collapse_month.py` + analyst | no |
+
+The tracked files are about 45 KB a day, so the daily cloud routine can push them and the
+reports can be read on GitHub.
 | `examples/…` | frozen copy of 2026-10-14 | yes |
 
 ## What's in the report
@@ -117,6 +121,14 @@ daily tone series had gaps.
 
 Plan agreed 2026-11-03. Nothing below is live; until it is, runs stay manual.
 
+**Status (2026-11-03):**
+- Step 1 done: GitHub is connected to the personal Claude account (`binarybins`).
+- A fetch-only cloud test passed on the `world-pulse-env` environment, which has network
+  access. The Default environment blocks outbound hosts. 50/50 sources worked from the cloud,
+  including The Straits Times and the China lists. A push dry run was accepted.
+- Step 2 written: `ROUTINE.md`, the `.gitignore` change and the `AGENTS.md` exception.
+- Next is step 3.
+
 **Design**
 - **When:** daily at 07:00 SGT, cron `0 23 * * *` (UTC, previous day).
 - **Where:** a Claude Code cloud routine on the owner's personal Claude account (claude.ai/code/routines).
@@ -124,8 +136,8 @@ Plan agreed 2026-11-03. Nothing below is live; until it is, runs stay manual.
   Switching model (e.g. Sonnet to save plan usage) may cause a level shift in the control charts.
 - **Output:** commits to `main` in this repo. A routine's machine is discarded after each run,
   so anything not pushed is lost. Read reports on GitHub, or `git pull` for `trend.html`.
-- **Instructions:** kept in `ROUTINE.md` (to be written), so changes are normal commits. The
-  routine's own prompt just says to follow it.
+- **Instructions:** kept in [`ROUTINE.md`](ROUTINE.md), so changes are normal commits. The
+  routine's own prompt just says to follow it and names the branch to push to.
 
 **Steps**
 
@@ -148,8 +160,8 @@ Plan agreed 2026-11-03. Nothing below is live; until it is, runs stay manual.
   2. Write the analysis under the rules in `AGENTS.md`.
   3. Run `--use-analysis`, then commit and push.
   4. Skip the day if today's row is already in `history.jsonl`, so manual runs never duplicate a row.
-  5. If fewer than half the sources work, stop without scoring the day and record the failure
-     in a file, so the gap is visible rather than a misleading score.
+  5. If fewer than half the sources work, stop without scoring the day and push only that day's
+     `status.json`, so the gap is visible rather than a misleading score.
 
 **Test-run check:** score a day already scored locally, with its history row withheld from the
 test, and compare the two analyses.

@@ -1,0 +1,218 @@
+{
+  "regions": [
+    {
+      "region": "singapore",
+      "mood": -1,
+      "mood_word": "Wary",
+      "summary": "Haze remains the dominant local story but is drifting from crisis to diplomacy: PM Wong and Prabowo committed to tackle bilateral issues, a joint task force is to move quickly, and 10 haze-linked firm bosses were summoned. PSI is moderate (70-78) after a brief elevated PM2.5 reading in the west, while Keppel's 20% profit rise and AI-incident-reporting initiatives give some positive offset.",
+      "top_stories": [
+        {
+          "headline": "PM Wong and Prabowo committed to 'do what is necessary' on bilateral issues including haze; joint task force to move quickly (Balakrishnan)",
+          "sentiment": 1,
+          "why": "A political commitment at the highest level is the first concrete de-escalation of the haze diplomatic row (carried over from 28 Oct catch-up)."
+        },
+        {
+          "headline": "Bosses of 10 haze-linked firms summoned by Singapore ministers, pledge to cooperate with probes; MAS tells banks to review financing ties",
+          "sentiment": 0,
+          "why": "Singapore is testing its anti-haze law and using finance as leverage, which touches SGX-listed names such as Wilmar."
+        },
+        {
+          "headline": "PM2.5 in the west briefly entered elevated range (57) before returning to normal",
+          "sentiment": -1,
+          "why": "Haze is easing with rain but not over; Indonesian authorities warn fires could reignite."
+        },
+        {
+          "headline": "Keppel 3Q earnings up 20% y-o-y",
+          "sentiment": 1,
+          "why": "A bright spot for STI heavyweights while regional markets wobble."
+        },
+        {
+          "headline": "PM Wong proposes an international AI incident-reporting pilot",
+          "sentiment": 1,
+          "why": "Positions Singapore as a convenor on AI safety, alongside NCS tripling its embedded AI engineers."
+        }
+      ]
+    },
+    {
+      "region": "world",
+      "mood": -3,
+      "mood_word": "Tense",
+      "summary": "The Iran war overshadows everything: the US warned Gulf states of a possible short, intense renewal after the midterms, Iran rejects mediation ideas, and fuel costs are spilling into airlines, consumer goods and even a stranded cruise ship. Spain's train crash (68 dead), Israel's contested election and Brazil's fraud claims add to a grim, polarised news cycle; the Ebola outbreak passing 10,000 cases is the main health alarm.",
+      "top_stories": [
+        {
+          "headline": "US warns Gulf of possible short, intense renewal of Iran war after midterms; Iran sees only 'unacceptable ideas' in mediation",
+          "sentiment": -2,
+          "why": "A resumption would hit Hormuz flows again, the single biggest channel to oil prices and shipping."
+        },
+        {
+          "headline": "Spain train crash kills 68; three days of national mourning",
+          "sentiment": -2,
+          "why": "The deadliest single event in the feeds, trending in Singapore and on Chinese hot lists."
+        },
+        {
+          "headline": "Netanyahu and rival both claim mandate after tight Israel election",
+          "sentiment": -1,
+          "why": "A caretaker Netanyahu could still direct Iran policy, keeping war risk elevated."
+        },
+        {
+          "headline": "Fed holds rates in split vote; Warsh says politics played 'no role'",
+          "sentiment": 0,
+          "why": "Rates on hold with the US 10-year above 5% keeps global funding costs high."
+        },
+        {
+          "headline": "Ebola outbreak breaks records, cases surpass 10,000 and approaching 5,000 deaths in DR Congo",
+          "sentiment": -2,
+          "why": "UN calls it exponential growth and UK officials warn it could reach Europe."
+        }
+      ]
+    },
+    {
+      "region": "china",
+      "mood": -1,
+      "mood_word": "Prickly",
+      "summary": "Domestic hot lists are nationalist and consumer-focused: the Mbappe Mao-remarks row and Real Madrid's apology, Sanrio's apology over a Japanese drama, and gold buyers' losses dominate Baidu/Toutiao/Zhihu, with pinned items on Party discipline. State media (China Google News) pushes Party-building and 'mild price recovery ends deflation talk', while foreign coverage focuses on Beijing shoring up markets as the AI trade sours and new export curbs on AI tech.",
+      "top_stories": [
+        {
+          "headline": "China rushes to shore up markets as AI trade sours; tech darlings lose their shine (foreign lens)",
+          "sentiment": -1,
+          "why": "Hang Seng is at z -2.2 and Chinese tech sentiment is weak, a channel to regional portfolios."
+        },
+        {
+          "headline": "Real Madrid apologises to China over Mbappe's Mao remarks (all lenses; top of Zhihu/Baidu)",
+          "sentiment": -1,
+          "why": "Shows how fast commercial pressure enforces political red lines, a risk for any foreign brand."
+        },
+        {
+          "headline": "Liaoning carrier group 'harassed' by Japan; multiple PLA Navy ships push into the Western Pacific (Toutiao, domestic lens)",
+          "sentiment": -1,
+          "why": "Domestic audience is being primed on China-Japan naval friction as ADMM-Plus meets."
+        },
+        {
+          "headline": "Commerce Ministry responds to US adding Chinese firms to Entity List; China's new export curbs ring-fence AI tech",
+          "sentiment": -1,
+          "why": "Tech decoupling tightens on both sides, relevant to Singapore's chip and trade hub role."
+        },
+        {
+          "headline": "State media: CPI shows 'mild recovery', deflation talk 'can stop'; trade-in scheme drove over 2 trillion yuan in sales",
+          "sentiment": 1,
+          "why": "Official narrative of stabilising demand, in contrast with foreign coverage of market stress."
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "key": "war",
+      "intensity": 9,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "Iran war drives oil, LNG and jet-fuel costs that Singapore imports, and airline fare increases; consumer goods makers are passing costs on.",
+      "evidence": "WSJ: US warns Gulf of short intense renewal after midterms; Iran rejects mediation; US war spending over S$60b; airlines dropping fuel hedges and warning on fares; Unilever flags price hikes; Oleshky truce holding in Ukraine."
+    },
+    {
+      "key": "regional_flashpoint",
+      "intensity": 6,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "South China Sea and Taiwan tension affect Malacca/SCS sea lanes and ASEAN cohesion; Singapore takes over the ASEAN defence chair.",
+      "evidence": "ADMM in Cebu with SCS on agenda, Malaysia urges Code of Conduct; Australian defence chief cites China buildup pressure; Hegseth proposes US-ASEAN framework; China recalls teachers from the Philippines; Pakistan reportedly closes airspace to Taiwan airlines."
+    },
+    {
+      "key": "oil_energy",
+      "intensity": 9,
+      "proximity": 4,
+      "trend": "steady",
+      "how_it_reaches_sg": "About 95% of Singapore's power is from imported gas; LNG competes with Europe's crisis prices, flowing into electricity tariffs, petrol and airfares.",
+      "evidence": "Brent 110.17 (1d -4.5%, z +1.2); European gas hits EUR 100 for first time since 2022; UBS sees 110 Brent by year-end; ~50 tankers stuck in the Gulf; Houthi claim on Ras Tanura; cruise ship stranded over fuel costs; Singapore plans two more hydrogen-ready gas plants."
+    },
+    {
+      "key": "food",
+      "intensity": 7,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "Singapore imports over 90% of its food; fuel and freight costs plus El Nino crop risk in the region feed into grocery prices.",
+      "evidence": "World Bank warns food prices climb higher in 2027; rough rice z +1.5; El Nino threats in Cambodia, Indonesia boosting food oversight, India food-crisis question; Sudan famine warnings; Singapore wholesale sea freight +25.4%."
+    },
+    {
+      "key": "environment",
+      "intensity": 7,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "Transboundary haze from Indonesian fires; PSI now moderate but fires can reignite before the monsoon fully arrives.",
+      "evidence": "PSI 24h 70-78 across regions; PM2.5 briefly elevated (57) in the west; rain eases Indonesia's haze but reignition warned; Jakarta protests over haze and living costs; joint task force agreed."
+    },
+    {
+      "key": "migration",
+      "intensity": 4,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "Regional Rohingya and Myanmar displacement reaches Singapore only via regional instability and sea routes.",
+      "evidence": "Malaysia proceeding with Myanmar refugee repatriations, conditional job access for registered refugees; Molotov attack on a Rohingya settlement in Kulai; Sudan camps worsening."
+    },
+    {
+      "key": "financial",
+      "intensity": 7,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "Via global equity and bond markets: US 10-year above 5%, AI-debt stress, and regional sell-offs that hit STI, REITs and portfolios.",
+      "evidence": "US 10y 5.05%; Barclays seeks default protection on 10b of AI data-centre debt; 300b PE-backed debt crisis warning (WSJ); France debt crisis; Jakarta -2.6% (z -2.4); Hang Seng z -2.2."
+    },
+    {
+      "key": "pandemic",
+      "intensity": 7,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "Through travel screening and aviation hubs; no local cluster signal, and bird flu affects poultry import sourcing.",
+      "evidence": "Ebola cases over 10,000, DRC near 5,000 deaths, UN says growing exponentially; airlines contest US CDC Ebola declaration rules; bird flu in Netherlands, Japan, Denmark; Singapore dengue 61 cases last week."
+    },
+    {
+      "key": "shipping",
+      "intensity": 8,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "Singapore is a transshipment and bunkering hub; tanker scarcity and Hormuz disruption raise freight and import costs.",
+      "evidence": "Singapore wholesale sea freight prices +25.4%; Bahri profit +891% as world scrambles for tankers; vessel attacks persist at Hormuz; Iran threatens Sinokor over crossings; Asian port snarls easing after seasonal peak."
+    }
+  ],
+  "markets": {
+    "mood": -2,
+    "mood_word": "Jittery",
+    "summary": "AI-spending worries resurfaced after Alphabet and Samsung disappointed, pulling Asian shares lower even though Wall Street closed slightly higher after the Fed hold and SOX gained 1.8%. Jakarta fell 2.6% (z -2.4) and the Hang Seng sits at z -2.2, while the STI is flat and Brent dropped 4.5% to about 110.",
+    "top_stories": [
+      {
+        "headline": "Asian shares fall as Alphabet earnings miss drags Wall St futures lower",
+        "sentiment": -1,
+        "why": "Renewed AI capex doubts are the main driver of regional tech weakness."
+      },
+      {
+        "headline": "Fed holds rates steady in split vote; Wall Street ends higher, Oracle +11%",
+        "sentiment": 0,
+        "why": "No cut means the US 10-year stays around 5%, a headwind for REITs and growth stocks."
+      },
+      {
+        "headline": "China rushes to shore up markets as AI trade sours",
+        "sentiment": -1,
+        "why": "Policy support is being needed again for Chinese tech, keeping Hang Seng near lows."
+      },
+      {
+        "headline": "Wilmar slides over 4% on weaker Q3 and Indonesian police probe of plantation fires",
+        "sentiment": -1,
+        "why": "Haze accountability is now a direct equity risk for SGX-listed agri names."
+      },
+      {
+        "headline": "Keppel Q3 profit up 20%; STI ends flattish as banks gain",
+        "sentiment": 1,
+        "why": "Local heavyweights are holding up the index against regional weakness."
+      }
+    ],
+    "sg_investor_note": "STI and bank-heavy exposure is stable for now, but REITs remain pressured by a 5% US 10-year and regional funds with Indonesia or Hong Kong tech exposure are under stress; US tech holdings are swinging on AI-earnings news. CPF and SSB balances do not move with these prices."
+  },
+  "bottom_line": "A Singaporean feels this mainly through energy and travel costs: Brent near 110, Europe's gas crisis competing for LNG, and airlines warning on fares, with a possible post-midterm Iran war renewal as the big risk. Haze has eased to moderate and diplomacy with Indonesia is moving, but it is not finished.",
+  "watch_next": [
+    "Any US or Israeli strike on Iran after the 3 Nov midterms, and Hormuz tanker traffic",
+    "PSI back above 100, or new hotspot counts in Sumatra/Kalimantan before the monsoon",
+    "Singapore electricity tariff or fuel-price announcements tracking Brent near 110 and EUR 100 European gas",
+    "Ebola cases in a travel hub outside Africa, or new airport screening",
+    "Jakarta and Hang Seng sell-off spreading to the STI or SGX REITs"
+  ]
+}

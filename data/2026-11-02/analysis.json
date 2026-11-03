@@ -1,0 +1,218 @@
+{
+  "regions": [
+    {
+      "region": "singapore",
+      "mood": -2,
+      "mood_word": "Uneasy",
+      "summary": "The worry has moved from haze to jobs, shares and energy: Q3 retrenchments rose to 4,800, which Reuters calls the highest since 2020, and the STI fell 1.4% today (z -2.3) with DBS leading blue-chip losses. Haze itself keeps easing, with PSI 64-84 and PM2.5 normal, but the row with Indonesia has spread to gas supply. Everyday items include a new police caller ID against scams and build-to-rent housing.",
+      "top_stories": [
+        {
+          "headline": "Q3 retrenchments rise to 4,800, highest since 2020 per Reuters; resident unemployment edges up to 3% while employment growth picks up (30 Oct, still relevant)",
+          "sentiment": -2,
+          "why": "This is the most direct household signal in today's feeds, although the same data shows hiring also improved."
+        },
+        {
+          "headline": "Singapore shares sink at the open, DBS leads blue-chip losses; STI ends down 1.4% as the AI rout spreads",
+          "sentiment": -2,
+          "why": "The global tech sell-off has now reached local bank-heavy holdings, with the STI down 2.1% over five days."
+        },
+        {
+          "headline": "Bloomberg: Indonesia's gas cut shows why Singapore can't rely on pipelines alone; Singapore rebuts Indonesian minister's LNG remarks (30-31 Oct, still relevant)",
+          "sentiment": -2,
+          "why": "Haze friction now touches the pipeline gas behind Singapore's electricity, though the headlines don't give the size of any cut."
+        },
+        {
+          "headline": "Haze probe: five Singapore-registered companies agree to engage assessors, TSH Resources volunteers, Wilmar says it has no operational relationship with six firms on notice",
+          "sentiment": 1,
+          "why": "Firms are cooperating with the haze law, and PSI is in the good-to-moderate range with Indonesian hotspots down to 96."
+        },
+        {
+          "headline": "Police calls to come from a new 6000-0999 number to fight impersonation scams",
+          "sentiment": 1,
+          "why": "A concrete, practical protection for ordinary residents."
+        }
+      ]
+    },
+    {
+      "region": "world",
+      "mood": -4,
+      "mood_word": "Fraught",
+      "summary": "Several crises are stacking up: Iran mediators are in a third day of talks while both sides prepare for strikes and tankers burn in Hormuz, the Kherson truce has ended, and a roughly 5 trillion AI wipeout hit markets. Gen Z protests turned violent in France and Germany, though French violence is reported easing, and Ebola deaths in Congo passed 5,000. This is one notch darker than recent days because markets and street unrest have joined the war story.",
+      "top_stories": [
+        {
+          "headline": "Iran warns renewed war could outlast the last one as Rubio says Trump wants a peaceful end and both sides prepare for strikes; Qatari mediators in third day of talks",
+          "sentiment": -2,
+          "why": "A collapse of these talks is the largest single risk to oil, shipping and markets, and Gulf states say they are braced for the worst."
+        },
+        {
+          "headline": "Stock futures open a monster week after a 5 trillion AI wipeout",
+          "sentiment": -2,
+          "why": "Semiconductors fell 7.2% on Friday, spreading losses across Asia and raising questions about AI debt."
+        },
+        {
+          "headline": "Congo Ebola deaths top 5,000 and fatality rate tops 50%; suspected cases probed in Nigeria, CDC cites spread to Kenya and Nigeria",
+          "sentiment": -2,
+          "why": "This is the deadliest outbreak in DR Congo per the BBC, and it is widening geographically."
+        },
+        {
+          "headline": "Gen Z protests turn violent: clashes across France, riots in Germany ahead of school return",
+          "sentiment": -1,
+          "why": "Cost-of-living anger is becoming street unrest in major European economies, alongside France's debt and recession worries."
+        },
+        {
+          "headline": "Longest truce of the Ukraine war ends in Kherson; civilians evacuate and cyber attacks hit both sides",
+          "sentiment": -2,
+          "why": "A local de-escalation has reversed, including an apparently hacked air raid app sending false radiation alerts."
+        }
+      ]
+    },
+    {
+      "region": "china",
+      "mood": -1,
+      "mood_word": "Disciplined",
+      "summary": "Domestic hot lists mix a pinned anti-corruption message with table tennis, celebrities, workplace complaints and hope for market support (Zhihu compares the regulators' meeting with the 9.24 rally). State media (China edition) stresses Party discipline, Xi's diplomacy and Japan's missile deployment. Foreign coverage is harsher: record Party expulsions, 16 generals purged, a third factory contraction in four months and the worst stock sell-off in a decade.",
+      "top_stories": [
+        {
+          "headline": "China's stocks rebound from worst sell-off in a decade as central bank and regulators call in banks to support the market (foreign lens; also top of Toutiao and Zhihu)",
+          "sentiment": 0,
+          "why": "State support is steadying a sharp fall, with ChiNext up over 3% at midday on Baidu's list, and it matters for regional portfolios."
+        },
+        {
+          "headline": "Party expels a record number including 16 generals; 'Carry the anti-corruption fight through to the end' pinned on Baidu; ex-Sinopec and CNOOC boss Fu Chengyu under probe",
+          "sentiment": -1,
+          "why": "All three lenses show the purge at the top, and SCMP expects the military to return to top leadership at the party congress."
+        },
+        {
+          "headline": "Factory activity contracts for the third time in four months (foreign lens, 31 Oct)",
+          "sentiment": -1,
+          "why": "Weak manufacturing sits awkwardly with the official growth narrative and matters for Singapore's trade."
+        },
+        {
+          "headline": "Commentator: 'China is going to close the door at Huangyan Dao' trends on Baidu and Toutiao; foreign reports cite combat patrols and a new South China Sea airbase",
+          "sentiment": -1,
+          "why": "The domestic audience is being shown a harder line on the Philippines dispute."
+        },
+        {
+          "headline": "Sun Yingsha wins WTT Montpellier title; 'Worker fired for not answering work messages during a 5-hour hike' trends (domestic lens)",
+          "sentiment": 0,
+          "why": "Actual clicks go to sporting pride and workplace grievance, not to the geopolitics that foreign coverage leads with."
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "key": "war",
+      "intensity": 9,
+      "proximity": 3,
+      "trend": "rising",
+      "how_it_reaches_sg": "The Iran war drives the oil, LNG and jet fuel costs Singapore imports, and it is already changing air travel from Singapore.",
+      "evidence": "Iran warns a new war could last longer; FirstFT says the Gulf is braced for renewal; Rubio says both sides are preparing for strikes while Qatari mediators hold a third day of talks; tanker hit off a Saudi port; Kherson truce ended; Myanmar airstrike damaged homes in Thailand."
+    },
+    {
+      "key": "regional_flashpoint",
+      "intensity": 7,
+      "proximity": 2,
+      "trend": "rising",
+      "how_it_reaches_sg": "South China Sea and Taiwan pressure threatens the sea lanes and ASEAN cohesion Singapore relies on, but so far it shows up only in sentiment and defence news.",
+      "evidence": "Reports of a new Chinese airbase in the South China Sea, combat patrols and coast guard drills at a disputed shoal; Chinese commentator on 'closing the door' at Huangyan Dao; Taiwan accuses China of harassing shipping and of an intrusion near Pratas; Taiwan tracks 19 aircraft and 13 ships; Quad voices concern."
+    },
+    {
+      "key": "oil_energy",
+      "intensity": 9,
+      "proximity": 4,
+      "trend": "steady",
+      "how_it_reaches_sg": "About 95% of Singapore's electricity comes from imported gas, so both LNG prices and the Indonesian pipeline matter, and oil feeds petrol and airfares.",
+      "evidence": "Brent 110.10, z +1.0; the indicator shows 1d -6.4% but headlines say oil slipped just over 1% and Brent ended October at 113.43, so treat the daily move with caution. Tankers on fire after mines in Hormuz per Iran; UKMTO reports a vessel struck; OPEC+ holds December output; Goldman raises forecast; Philippines declares energy emergency; Bloomberg on Indonesia's gas cut; SIA extends Dubai cancellations to February 2027."
+    },
+    {
+      "key": "food",
+      "intensity": 7,
+      "proximity": 3,
+      "trend": "rising",
+      "how_it_reaches_sg": "Singapore imports over 90% of its food, so regional rice prices, El Nino crop losses and fuel and freight costs feed into grocery bills.",
+      "evidence": "Rough rice 17.91, 5d +4.4%, z +1.8; Vietnam rice export prices up USD 30 to a near two-year high; El Nino seen pushing up rice prices in 2027; Philippine farmers cutting planting; Bolivia emergency; World Bank projects food prices up 7% in 2027; famine declared in Taiz, Yemen."
+    },
+    {
+      "key": "environment",
+      "intensity": 7,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "Transboundary haze from Indonesian fires is the near-term channel, currently subdued; a strong El Nino is the larger driver of drought and fire risk.",
+      "evidence": "PSI 24h 64-84 with the west highest at 84; PM2.5 normal in all regions; Indonesian hotspots down to 96 but peat fires remain hard to fight; Bolivia emergency over El Nino; Hong Kong's warmest October on record; oil patches in Singapore's southern waters, source under investigation."
+    },
+    {
+      "key": "migration",
+      "intensity": 4,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "Displacement reaches Singapore through regional instability and sea routes, not arrivals; Malaysia's policy on Myanmar refugees is the nearest signal.",
+      "evidence": "Malaysia reviews restricting movement of Rohingya and Myanmar refugees; displacement in Yemen tops 290,000 and 300,000 in Lebanon; Myanmar refugees fill labour gaps in Thailand; Singapore-linked count 0."
+    },
+    {
+      "key": "financial",
+      "intensity": 8,
+      "proximity": 3,
+      "trend": "rising",
+      "how_it_reaches_sg": "Moved up to measurable because the sell-off now shows in the STI and regional funds, and it coincides with higher local retrenchments; the headlines don't show the AI rout caused those job losses.",
+      "evidence": "About 5 trillion AI wipeout; SOX -7.2%, Nasdaq z -2.6, S&P z -2.1, STI z -2.3, Jakarta 5d -5.3%; credit default swaps signal risk for AI giants; France GDP -0.1% and debt worries; Colombia default risk; Turkish default distress; Zetrix AI sukuk near default; record Binance hack with USD 3.6bn withdrawn."
+    },
+    {
+      "key": "pandemic",
+      "intensity": 8,
+      "proximity": 2,
+      "trend": "rising",
+      "how_it_reaches_sg": "Through aviation and travel screening; no Singapore cases or advisories appear in today's inputs.",
+      "evidence": "Ebola deaths in DR Congo over 5,000 and fatality rate above 50%; CDC cites spread to Kenya and Nigeria, with two suspected cases under investigation in Adamawa; case counts differ by source (Congo over 6,000, outbreak over 10,000), not reconciled here; H5N1 death in Yakima County from dairy exposure; possible person-to-person swine flu case in Spain."
+    },
+    {
+      "key": "shipping",
+      "intensity": 8,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "As a transshipment and bunkering hub, Singapore sees Hormuz disruption through freight rates, tanker scarcity and import costs.",
+      "evidence": "Iran Guards halt four tankers; Oman rescues 25 from a burning ship; Asian refiners use smaller tankers as freight rates soar; record freight for Russian oil; Bahri profit up 10-fold; UAE port congestion; partly offsetting, Premier Alliance adds Suez services as Red Sea return accelerates."
+    }
+  ],
+  "markets": {
+    "mood": -3,
+    "mood_word": "Rattled",
+    "summary": "A roughly 5 trillion AI wipeout dominated: on Friday the SOX fell 7.2%, Nasdaq 2.9% and S&P 500 1.8%, and Asia followed today with the STI down 1.4% and Kioxia down about 12%. China and Korea are the partial exceptions, with China rebounding on hopes of state support and Kospi reversing early losses. Gold is well below its recent range (z -2.2), and the US 10-year eased to 4.93%.",
+    "top_stories": [
+      {
+        "headline": "Stock futures open a monster week after a 5 trillion AI wipeout",
+        "sentiment": -2,
+        "why": "The rout is the main driver across equities, and investors are hedging against further AI losses."
+      },
+      {
+        "headline": "Asia shares bend under AI stress; Nikkei falls as Kioxia tanks on its outlook; Apple earnings loom",
+        "sentiment": -2,
+        "why": "Asian chip names are carrying the damage, although Kospi reversed to gain near 1% as oversold."
+      },
+      {
+        "headline": "Singapore shares sink 1.79% at open, DBS leads blue-chip losses; STI closes down 1.4%",
+        "sentiment": -2,
+        "why": "Local bank-led weakness brings the STI to z -2.3, with Singapore's Q3 layoffs also weighing on sentiment."
+      },
+      {
+        "headline": "China's stocks rebound from worst sell-off in a decade as regulators meet on support tools",
+        "sentiment": 1,
+        "why": "State backing is the one visible support in the region, and Hang Seng rose 0.2%."
+      },
+      {
+        "headline": "Oil declines ahead of midterms despite Hormuz attacks; gold rebounds 0.7% as inflation fears ease",
+        "sentiment": 0,
+        "why": "Lower oil gives a little relief, yet Brent at 110 stays elevated and Goldman has raised its forecast."
+      }
+    ],
+    "sg_investor_note": "STI and bank-heavy holdings are now directly in the sell-off, US tech and regional chip exposure took the sharpest falls, and Indonesian holdings are down 5.3% over five days. CPF and SSB balances don't move with these prices."
+  },
+  "bottom_line": "A Singaporean is still affected mainly through energy and travel costs, with Brent near 110, gas friction with Indonesia and SIA's Dubai cuts, while haze has eased to good-to-moderate. What is new is the closeness of jobs and savings: Q3 retrenchments are at their highest since 2020 and the AI rout has reached the STI. Nothing here is an emergency, but the next few days carry real event risk from the US midterms and the Iran talks.",
+  "watch_next": [
+    "Whether the US-Iran talks hold or strikes resume around the US midterms, plus further tanker hits in Hormuz",
+    "Any confirmed size or duration of Indonesian gas supply cuts, and Singapore electricity tariff announcements",
+    "Whether the STI's AI-driven fall spreads to SGX REITs, and Apple's earnings as the next AI sentiment test",
+    "Rice prices beyond Vietnam's near two-year high, or any regional export curbs, as El Nino bites",
+    "Ebola confirmed in a major travel hub, or new screening at Changi"
+  ]
+}

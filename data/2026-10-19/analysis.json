@@ -1,0 +1,93 @@
+{
+ "regions": [
+  {
+   "region": "singapore",
+   "mood": -3,
+   "mood_word": "smothered",
+   "summary": "Haze dominated the weekend: catch-up coverage shows 24h PSI entering 'very unhealthy' in the west (season-high 230), the FA Cup final postponed and outdoor events called off. Today's coverage is a partial reprieve as winds shift, but most regions stay unhealthy and NEA-linked reports say smoke may return from Oct 20. The rest of the feed is scams, road accidents and lifestyle.",
+   "top_stories": [
+    {"headline": "Haze: air quality improves but most regions remain unhealthy; smoke may return from Oct 20", "sentiment": -2, "why": "PSI 24h is still 86-126 by region today after a weekend peak, so the relief is likely temporary."},
+    {"headline": "Weekend (catch-up): west PSI hits 'very unhealthy', FA Cup final postponed, businesses in the west hit", "sentiment": -2, "why": "From the 17-18 Oct catch-up: the episode's worst readings so far fell on days with no run."},
+    {"headline": "Singapore weighs legal action against Indonesian haze firms; palm oil stocks tumble as it probes links", "sentiment": -1, "why": "Escalates the haze from an air-quality issue into a diplomatic and market one (lawyers flag diplomatic implications, catch-up 17 Oct)."},
+    {"headline": "Singapore to step up surveillance of three infectious diseases from Oct 31", "sentiment": -1, "why": "A precautionary move, appearing alongside a spreading Ebola outbreak in DR Congo and Kenya."},
+    {"headline": "Elderly man loses $21,000 to 'sure-win' lottery scam", "sentiment": -1, "why": "Scams remain a steady local harm, echoed by world coverage on AI scams."}
+   ]
+  },
+  {
+   "region": "world",
+   "mood": -3,
+   "mood_word": "strained",
+   "summary": "Two wars set the tone: Ukraine fired over 1,000 drones at Russia, setting oil facilities ablaze, while Trump and Zelenskyy feud over sanctions waivers; the Iran war continues, with tankers striking mines in Hormuz and Egypt offering to back Saudi Arabia against the Houthis. France faces riots alongside a debt-crisis budget vote, and Ebola has spread to an eighth Congolese province and to Kenya. Markets are nervous, with VIX at z +3.4.",
+   "top_stories": [
+    {"headline": "Tankers hit mines in the Strait of Hormuz; Iran urges US to accept its proposal to reopen the strait", "sentiment": -2, "why": "The main chokepoint risk for Asian energy; catch-up shows a second supertanker hit on 17 Oct."},
+    {"headline": "Ukraine launches 1,000+ drones at Russia as Trump-Zelenskyy feud over sanctions waivers escalates", "sentiment": -2, "why": "Strikes on oil facilities and a strained alliance cut both ways for fuel supply and peace talks."},
+    {"headline": "France hit by riots, 2,000+ arrests, as its debt crisis nears a make-or-break budget vote", "sentiment": -2, "why": "Social unrest and a sovereign-debt test in the euro area's second economy (Fortune, catch-up 17-18 Oct)."},
+    {"headline": "Ebola spreads to eighth DR Congo province; Kenya confirms eighth case", "sentiment": -2, "why": "Catch-up has the UN calling the outbreak 'growing exponentially', with 136 suspected deaths."},
+    {"headline": "Egypt says it is ready to back Saudi Arabia in the war against the Houthis", "sentiment": -1, "why": "Widens the Red Sea and Gulf conflict that already drives oil and freight."}
+   ]
+  },
+  {
+   "region": "china",
+   "mood": -1,
+   "mood_word": "guarded",
+   "summary": "Official lens (China Google News, Baidu): 'stable' Q3 data, with GDP up 4.6% in the first three quarters, Long March commemoration and Wang Yi's diplomacy. Domestic hot lists are dominated by anger over a Chinese student draped in the Rising Sun flag, criticism of the Takaichi government and US-Japan exercises, plus consumer scandals (1,980-yuan lenses wholesaling at 30). Foreign coverage (catch-up) stresses EU trade friction, AI-stock losses and US Treasury holdings at an 18-year low.",
+   "top_stories": [
+    {"headline": "China's GDP up 4.6% in the first three quarters, as exports surge", "sentiment": 1, "why": "Hot lists and state media both feature it; foreign outlets report Q3 at 4.5%, beating forecasts."},
+    {"headline": "Outrage over a Chinese student wearing the Rising Sun flag; commentators weigh in", "sentiment": -1, "why": "The top nationalist story across Baidu and Toutiao, alongside Yasukuni visits and anti-Takaichi posts."},
+    {"headline": "US-Japan begin their largest-ever joint exercise; 'Can a nine-nation coalition lock the Taiwan Strait?'", "sentiment": -1, "why": "The hot-list framing of regional military pressure, as Taiwan reports driving away 16 Chinese ships."},
+    {"headline": "Jiangsu probe after exposé: myopia-control lenses sold at 1,980 yuan wholesale for 30", "sentiment": -1, "why": "Consumer-fraud anger, with the Jilin governor also acting after a CCTV exposé (domestic lens)."},
+    {"headline": "EU threatens import curbs and a trade 'kill switch'; China warns EU not to 'fantasise'", "sentiment": -1, "why": "Foreign lens (catch-up 17 Oct): the trade friction behind the export-led growth story."}
+   ]
+  }
+ ],
+ "themes": [
+  {"key": "environment", "intensity": 8, "proximity": 4, "trend": "steady",
+   "how_it_reaches_sg": "Transboundary smoke from Sumatra fires, worsened by El Niño drought, directly affects air quality, outdoor activity and businesses in Singapore.",
+   "evidence": "PSI 24h today: west 126, central 105, east 98. Catch-up: west PSI 'very unhealthy' and season-high 230 over the weekend, FA Cup final postponed, WMO calls it one of the worst haze episodes. Smoke may return from Oct 20, and Firefly has cancelled Seletar flights for a 10th day."},
+  {"key": "oil_energy", "intensity": 8, "proximity": 4, "trend": "steady",
+   "how_it_reaches_sg": "About 95% of electricity comes from imported gas (partly LNG), and fuel and utility prices track Brent and Gulf LNG; Hormuz disruption hits Asian importers first.",
+   "evidence": "Brent 107.95 (z +1.4, 5d +1.2%), near the highest since May. Tankers struck mines in Hormuz (two in catch-up 17 Oct), QatarEnergy falls short of LNG pledges, and the Philippines declared a national energy emergency (catch-up). Iran is pushing a reopening proposal."},
+  {"key": "war", "intensity": 9, "proximity": 3, "trend": "steady",
+   "how_it_reaches_sg": "Through energy and shipping costs: the Iran war, Gulf and Red Sea fighting, and Russian fuel flows set what Singapore pays for fuel and freight.",
+   "evidence": "Ukraine fired 1,000+ drones at Russian oil facilities. Egypt offers to back Saudi Arabia against the Houthis, and a Saudi helicopter crashed near the Yemen border. Catch-up: an FT op-ed asks 'are we sleepwalking into WWIII?', and the IMF warns of war spillovers."},
+  {"key": "shipping", "intensity": 7, "proximity": 3, "trend": "steady",
+   "how_it_reaches_sg": "Singapore's port, bunkering and trade (over 3x GDP) are exposed to Hormuz and Red Sea rerouting and freight-rate spikes.",
+   "evidence": "'Iran war anxiety sends container rates soaring'; container freight rebounded after three weeks; a laden LNG carrier made a rare Red Sea transit as an unnamed vessel was fired on. Catch-up: an op-ed says Hormuz will be harder to secure than the Red Sea."},
+  {"key": "food", "intensity": 6, "proximity": 3, "trend": "steady",
+   "how_it_reaches_sg": "Singapore imports over 90% of its food; El Niño-hit rice and higher fuel and freight costs feed into import prices.",
+   "evidence": "Rough rice 17.39 (z +1.8, 5d +2.5%). Global food prices up 5.8% in September; the UN says food prices are near a 4-year high (catch-up). El Niño puts the rice outlook in focus, and Malaysia's Fomca warns of higher food prices. No SG-linked food headlines today (count 0)."},
+  {"key": "financial", "intensity": 7, "proximity": 2, "trend": "rising",
+   "how_it_reaches_sg": "Through markets, savings and CPF-adjacent portfolios, and regional contagion: Indonesian market stress and the AI-trade unwind hit Asian equities that Singapore investors hold.",
+   "evidence": "VIX 19.99, z +3.4, 5d +34.7%, the strongest indicator signal today. 'AI trade reversal pierces Asia's picks-and-shovels stocks'; CoreWeave's five-year default probability is at 64% (catch-up). Indonesia's IHSG reels after an MSCI warning and is trending in SG, MY and ID. France's debt crisis faces a pivotal vote."},
+  {"key": "pandemic", "intensity": 6, "proximity": 2, "trend": "rising",
+   "how_it_reaches_sg": "Through travel and imported cases; Singapore's response so far is surveillance rather than restrictions.",
+   "evidence": "Ebola has spread to an eighth DR Congo province, with eight cases in Kenya and 136 suspected deaths; the UN says it is 'growing exponentially' (catch-up). Singapore steps up surveillance of three diseases from Oct 31. US measles cases are at 4,410 (catch-up)."},
+  {"key": "regional_flashpoint", "intensity": 6, "proximity": 2, "trend": "steady",
+   "how_it_reaches_sg": "South China Sea and Taiwan tension threatens the sea lanes Singapore depends on; Singapore is investing in sea-lane surveillance.",
+   "evidence": "Taiwan drove away 16 Chinese ships over 'maritime harassment'. US-Japan began their largest-ever joint exercise (Baidu). The Chinese military says it will deter 'sabotage' in the South China Sea (catch-up). Singapore plans a P-8A–G550 sea-lane network."},
+  {"key": "migration", "intensity": 4, "proximity": 2, "trend": "steady",
+   "how_it_reaches_sg": "Mainly through regional instability, such as the Myanmar and Rohingya issues reaching Malaysia, rather than arrivals in Singapore.",
+   "evidence": "UNHCR funding cuts put millions at risk; Sudan and Yemen displacement continues. Malaysia has the Kelantan Myanmar-refugee probes and a proposal for mandatory refugee health insurance (catch-up). No SG-linked headlines (count 0)."}
+ ],
+ "markets": {
+  "mood": -3,
+  "mood_word": "risk-off",
+  "summary": "An AI-funding scare is driving a tech-led sell-off: the semiconductor index fell 11.4% in five days and the Nasdaq 4.5%, and Asia opened Monday lower (KOSPI -3.2% at the open, Nikkei -1.8%). Separately, Indonesia is in freefall after MSCI warned it could be cut to 'standalone' status: the Jakarta Composite is down 17.1% in five days, at a six-year low. Gold edged up as traders eased rate-hike bets after a Warsh speech, but the US 10-year yield remains near 5.1%.",
+  "top_stories": [
+   {"headline": "Jakarta Composite plunges to a six-year low after MSCI's standalone-status warning", "sentiment": -2, "why": "Down 5.1% today and 17.1% in five days (z -5.4), the largest move in today's data and the closest major market to Singapore."},
+   {"headline": "Chip stocks slump on AI funding worries; Korean stocks fall as a DeepSeek model and funding fears rattle chips", "sentiment": -2, "why": "Semiconductors -11.4% over 5 days and SoftBank -4% in Tokyo: the AI-infrastructure trade is being repriced across Asia."},
+   {"headline": "Asian stocks start the week on the back foot, tracking tech-led Wall Street losses", "sentiment": -1, "why": "Nasdaq -2.1% and S&P 500 -1.1% on Friday carried into Monday's open across Japan, Korea and Malaysia (net selling)."},
+   {"headline": "Gold edges higher as traders ease rate-hike bets on Warsh speech", "sentiment": 0, "why": "Rate expectations are the other driver: the US 10-year is at 5.10%, and the UK may still hike in November."},
+   {"headline": "Singapore shares dip on the tech sell-off; S-REITs begin Q3 earnings with interest rates in focus", "sentiment": -1, "why": "The STI is roughly flat today but at z -2.3 versus its recent range; Prime US REIT seeks another loan extension; palm-oil names fall on Singapore's haze probe."}
+  ],
+  "sg_investor_note": "Most exposed: anyone holding US tech or AI names, regional chip and hardware stocks, or Indonesian equities (directly or through ASEAN funds). The STI and S-REITs have held up so far but are sensitive to rates near 5%, and CPF and Singapore Savings Bonds balances don't move with market prices."
+ },
+ "bottom_line": "Haze is the one hitting Singaporeans directly: the weekend brought the season's worst readings in the west, and today's easing may reverse from Oct 20. Energy prices remain the other near-term channel, with Brent near 108 and mines in Hormuz. Market fear jumped (VIX z +3.4), but that reaches ordinary Singaporeans only through portfolios for now.",
+ "watch_next": [
+  "NEA PSI from Oct 20: does west/central return to 'very unhealthy' (above 200) as winds shift back?",
+  "Hormuz: further mine strikes, or a US response to Iran's reopening proposal; Brent above 110 or below 100",
+  "VIX and Asian AI and Indonesian equities this week: a second day of stress would raise financial proximity",
+  "Ebola: any case outside Africa, or travel advisories from Singapore",
+  "France's budget vote and debt-market reaction"
+ ]
+}
