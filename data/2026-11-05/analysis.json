@@ -1,0 +1,218 @@
+{
+ "regions": [
+  {
+   "region": "singapore",
+   "mood": -1,
+   "mood_word": "watchful",
+   "summary": "Local coverage is dominated by Parliament's passage of a tougher transboundary haze law (S$20m fines, arrest powers, blocked financial services), with Grace Fu stressing it is 'not a silver bullet'. Cost-of-living pressure shows in a record Cat A COE of $139,001, while positives include three new MRT stations opening Dec 26, better graduate employment and Rena Lee's election to the ICJ. The US midterm rout of Trump is read locally mainly for what it means for Asia, AI and markets.",
+   "top_stories": [
+    {
+     "headline": "Errant firms face $20m fine, blocked financial services under changes to Singapore haze law",
+     "sentiment": 1,
+     "why": "All 24 MPs who spoke backed the amendments, but MPs and Grace Fu note firms beyond Singapore's reach remain the real test while a haze episode is ongoing."
+    },
+    {
+     "headline": "US midterms: Democrats seize Congress in rebuke of Trump; what a 'lame duck' president could mean for Asia",
+     "sentiment": 0,
+     "why": "Singapore outlets frame the result through its effects on US-China AI policy, the Iran war and Asian markets."
+    },
+    {
+     "headline": "Cat A COE premium hits all-time high of $139,001, outstripping Cat E for the first time",
+     "sentiment": -1,
+     "why": "A record car-ownership cost is a direct household cost-of-living signal."
+    },
+    {
+     "headline": "Three new MRT stations to open on Dec 26, paving way for direct link to JB for residents in the east",
+     "sentiment": 1,
+     "why": "Bedok South, Sungei Bedok and Xilin cut travel times and connect toward the RTS link to Johor Bahru."
+    },
+    {
+     "headline": "Rena Lee's historic election to world's top court a milestone for Singapore",
+     "sentiment": 1,
+     "why": "Observers say her election as an ICJ judge reaffirms Singapore's support for international law."
+    }
+   ]
+  },
+  {
+   "region": "world",
+   "mood": -3,
+   "mood_word": "upheaval",
+   "summary": "The US midterms delivered a Democratic sweep of Congress that Vance and Trump himself attribute to the Iran war, and House Speaker Johnson will not stay on as Republican leader. The war itself continues: WSJ reports US strikes on Iran's Qeshm Island, and Khamenei says the vote won't end US hostility. Elsewhere a Russian strike on a Ukrainian aid site has killed 40, and US health coverage carries measles deaths and a third bird-flu death.",
+   "top_stories": [
+    {
+     "headline": "Democrats win control of Congress; Vance and Trump concede the Iran war cost Republicans the midterms",
+     "sentiment": -1,
+     "why": "A major US political shift that raises pressure to end the Iran war but also signals policy gridlock and backlash, per Bloomberg and FT."
+    },
+    {
+     "headline": "U.S. strikes Iran's Qeshm Island as Trump talks down war risks",
+     "sentiment": -2,
+     "why": "Fighting continues despite the political pressure, and Iran claims new strikes on tankers near Hormuz."
+    },
+    {
+     "headline": "Death toll hits 40 after Russian strike on Ukrainian aid site",
+     "sentiment": -2,
+     "why": "A mass-casualty strike on civilians, with dozens still missing, as Melania Trump is reported to host Russian and Ukrainian representatives."
+    },
+    {
+     "headline": "Israel's president begins coalition consultations after election deadlock",
+     "sentiment": -1,
+     "why": "Political uncertainty in a combatant state in the Iran war."
+    },
+    {
+     "headline": "Bird flu kills US resident after dairy cow exposure; Pennsylvania reports sixth measles death",
+     "sentiment": -1,
+     "why": "Ongoing US public-health stress alongside the Ebola outbreak in Africa."
+    }
+   ]
+  },
+  {
+   "region": "china",
+   "mood": -1,
+   "mood_word": "managed",
+   "summary": "The China edition of Google News (state narrative) leads with the opening of the 9th China International Import Expo, party discipline campaigns, Wang Yi's Lancang-Mekong meetings, and a stock surge with A-share turnover back above 2 trillion yuan and STAR 50 up nearly 10%. On the domestic hot lists (Toutiao, Zhihu; Baidu failed today), users discuss the market rally and 'how the three financial giants joined to rescue the market', the US midterms, and a hard line on the Philippines ('Wang Yi says it's intolerable'). Foreign coverage frames the US result as possibly squeezing China on AI and Oracle dropping a Tencent AI deal under Trump pressure.",
+   "top_stories": [
+    {
+     "headline": "A-share turnover returns to 2 trillion yuan; STAR 50 index jumps nearly 10% as share-buyback relending is stepped up",
+     "sentiment": 1,
+     "why": "State-media and Zhihu lenses both highlight a broad rally, though Toutiao's 'how the three financial giants joined to rescue the market' signals it was policy-driven support."
+    },
+    {
+     "headline": "9th China International Import Expo opens: 'shared opportunities'",
+     "sentiment": 1,
+     "why": "Official narrative of openness, with the Canton Fair also reporting record foreign buyers."
+    },
+    {
+     "headline": "Wang Yi's words on the Philippines 'reach the intolerable' (Toutiao); China warns Manila over South China Sea",
+     "sentiment": -1,
+     "why": "Domestic hot list and foreign coverage both point to sharper China-Philippines friction ahead of the ASEAN summit."
+    },
+    {
+     "headline": "US midterm results: Democrats' comeback, Iran's leader says hostility won't change",
+     "sentiment": 0,
+     "why": "State and domestic lenses cover the US result heavily; foreign coverage (SCMP) says it could squeeze China on AI while clarifying bilateral talks."
+    },
+    {
+     "headline": "Thousands of Xinjiang Military District recruits in night emergency drill",
+     "sentiment": 0,
+     "why": "Top of the Toutiao list, a piece of military messaging alongside Japan's security-document wording on China."
+    }
+   ]
+  }
+ ],
+ "themes": [
+  {
+   "key": "war",
+   "intensity": 9,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "The US-Israeli war with Iran reaches Singapore through oil and LNG prices (95% of its power is from imported gas), Gulf shipping risk and market volatility; no direct threat to Singapore.",
+   "evidence": "WSJ: US strikes Iran's Qeshm Island; Iran claims strikes on multiple tankers after the US elections; Vance and Trump say the war cost Republicans the midterms and Democrats demand an end, but Trump says he'd 'do it again'; Russia strike on Ukrainian aid site kills 40."
+  },
+  {
+   "key": "regional_flashpoint",
+   "intensity": 7,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "South China Sea friction sits on Singapore's trade routes and ASEAN diplomacy; today it is visible mainly as rhetoric and military posturing rather than disruption.",
+   "evidence": "Malaysia steps up military readiness amid South China Sea tensions; China warns the Philippines to be cautious; Toutiao: 'Wang Yi's words reach the intolerable'; Chinese satellites track a US carrier group; Japan integrates missile commands over Taiwan Strait concerns; COC talks said to remain on track."
+  },
+  {
+   "key": "oil_energy",
+   "intensity": 8,
+   "proximity": 4,
+   "trend": "easing",
+   "how_it_reaches_sg": "Singapore imports almost all its energy and ~95% of electricity comes from imported gas, so oil and LNG shocks pass into electricity tariffs, fuel and bunker prices.",
+   "evidence": "Brent 94.63, -8.7% on the day and -17.9% over 5 days on US-Iran deal bets; Singapore VLSFO below $900/mt. But the IEA projects a record 3% drop in global LNG supply in 2026 on lost Middle East output, the Philippines has declared a national energy emergency, and Iran is attacking tankers near Hormuz."
+  },
+  {
+   "key": "food",
+   "intensity": 7,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "Singapore imports over 90% of its food, so El Nino crop losses and energy-driven cost increases in the region show up in grocery and hawker prices.",
+   "evidence": "Rough rice 18.06, +2.3% 1d, +3.9% 5d, z +1.8; El Nino may keep global rice prices elevated until Q1 2027; Philippine palay output down 18% in Q3; Jakarta food costs stay hot; Middle East spillover on Cambodian food prices; Sudan edging toward famine."
+  },
+  {
+   "key": "environment",
+   "intensity": 7,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "Transboundary haze from Indonesian fires directly affects Singapore's air; El Nino raises fire and drought risk.",
+   "evidence": "PSI 24h 59-70 across regions (moderate); NEA haze update for Nov 4 and a current haze episode in which 3 entities from 2015 reappear; haze law passed with S$20m fines; Indonesian wildfire helicopter crash off Borneo; 2026 ozone hole largest in a decade; AMOC slowdown reports."
+  },
+  {
+   "key": "migration",
+   "intensity": 4,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "Reaches Singapore mainly through regional instability around Myanmar's Rohingya and sea routes, not arrivals.",
+   "evidence": "Myanmar government says Rohingya 'never existed' as an ethnic identity, in response to a CNA programme; ICJ to rule Nov 19 on the Rohingya genocide case; thousands flee Ethiopia to Kenya; US Supreme Court lets Trump turn away asylum seekers."
+  },
+  {
+   "key": "financial",
+   "intensity": 8,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "Singaporeans hold STI banks and REITs and US tech, so AI-sector stress, regional sell-offs and crypto shocks reach savings and portfolio values.",
+   "evidence": "Philadelphia semiconductor index -3.1% 1d, -12.1% 5d, z -2.3; STI z -2.4 and Jakarta -3.8% (z -2.5); UOB misses estimates, shares down over 5%; Binance hack of US$6.3bn; Bitcoin down around 41% from its peak; EA default fight in court. Offsetting: VIX -20% to 16.6 and US stocks rallied."
+  },
+  {
+   "key": "pandemic",
+   "intensity": 8,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "Distant outbreaks reach Singapore through travel and global sentiment; Singapore is launching an initiative to detect disease threats earlier.",
+   "evidence": "The Economist: the latest Ebola outbreak could be the worst ever; a British healthcare worker with Ebola was evacuated to the UK; WHO backs trials of two new Ebola vaccines; third US bird-flu death and bird flu in an Indiana dairy herd; sixth measles death in Pennsylvania."
+  },
+  {
+   "key": "shipping",
+   "intensity": 7,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "As a top transshipment and bunkering port, Singapore feels Gulf and Hormuz disruption in freight rates, fuel arrivals and trade volumes.",
+   "evidence": "Container lines avoid the Strait of Hormuz over 'unpredictable' security risks; Iran hit a blacklisted VLCC; Singapore LSFO arbitrage arrivals from Europe seen lower in Nov amid high freight; former Indian Navy chief cites heavy costs from Red Sea, Hormuz and South China Sea disruption."
+  }
+ ],
+ "markets": {
+  "mood": -2,
+  "mood_word": "relieved",
+  "summary": "Wall Street rallied after Democrats won Congress (S&P 500 +1.6%, VIX -20%) and Brent fell 8.7% on bets of a US-Iran deal, while gold rose 3.3% and the US 10-year yield eased to 4.89%. Beneath the headline relief, AI and data-centre stocks sold off on fears of tighter oversight, with the semiconductor index down 12% in 5 days. In Asia the STI (z -2.4) and Jakarta (-3.8%) remain under pressure, and UOB fell after missing estimates.",
+  "top_stories": [
+   {
+    "headline": "Stocks surge, oil tumbles after Trump's election rout; Dow rallies as Democrats win Congress",
+    "sentiment": 1,
+    "why": "Markets read a split government as limiting sharp policy shifts and a step toward ending the Iran war."
+   },
+   {
+    "headline": "Data centre stocks tumble; South Korea's AI darlings become casualty of Democratic wave",
+    "sentiment": -2,
+    "why": "Investors expect tougher AI oversight, and voters rejected data-centre ballot measures in nearly every case; the chip index is at z -2.3."
+   },
+   {
+    "headline": "Brent falls to around $95-100 as traders bet on a US-Iran deal",
+    "sentiment": 1,
+    "why": "An 8.7% one-day drop eases inflation and energy-cost pressure, though Gulf shipping remains under threat."
+   },
+   {
+    "headline": "UOB Q3 net profit jumps 182% to $1.25b but misses estimates; shares fall over 5%",
+    "sentiment": -1,
+    "why": "Singapore bank-profit outlook is souring per Bloomberg, even as DBS posts $2.8b and equity funds draw record $2.2b on dividends."
+   },
+   {
+    "headline": "Crypto dips on Democrat wins as Binance hackers stole US$6.3 billion via fake job interviews",
+    "sentiment": -1,
+    "why": "Bitcoin is down around 41% from its October 2025 peak and the hack dents confidence in crypto."
+   }
+  ],
+  "sg_investor_note": "STI holders and bank-heavy portfolios are under pressure after UOB's miss, though local dividend funds are drawing record inflows; US tech and AI-chip exposures face a sharp sector sell-off even as the broad US index rose. Regional exposure via Jakarta is volatile, while CPF and SSB balances are unaffected by price moves."
+ },
+ "bottom_line": "A Singaporean is mostly touched through prices: oil fell sharply on hopes the US midterm backlash will push an end to the Iran war, but LNG supply is heading for a record drop and Iran is still hitting tankers, so energy remains the closest risk. Haze is moderate with a tougher law now in place, and rice prices are firming on El Nino. Portfolios see a split picture: US stocks up, AI chips and the STI down.",
+ "watch_next": [
+  "Any concrete US-Iran ceasefire talks or further strikes (e.g. Qeshm, tankers near Hormuz) moving Brent and LNG prices",
+  "Singapore electricity tariff or fuel price changes passing through the LNG supply drop",
+  "PSI moving above 100 or an NEA haze advisory as the haze episode continues",
+  "Rice prices and El Nino crop reports from the Philippines, Vietnam and India",
+  "Further AI and semiconductor sell-off spilling into STI banks and regional markets"
+ ]
+}
