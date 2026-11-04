@@ -51,6 +51,7 @@ Python.
 7. **Commit and push.** Stage exactly these paths and nothing else.
    ```
    git add data/history.jsonl data/$DAY/analysis.json data/$DAY/status.json reports/$DAY.md reports/trend.html
+   [ -f reports/holdings/$DAY.svg ] && git add reports/holdings/$DAY.svg
    git commit -m "World Pulse $DAY"
    git pull --rebase origin <branch>
    git push origin HEAD:refs/heads/<branch>

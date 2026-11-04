@@ -12,7 +12,7 @@ from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 import sources
-from config import (CATCHUP_DAYS_MAX, CATCHUP_QUERIES, INDICATORS, MARKET_NEWS, STRAITS_TIMES, THEMES,
+from config import (CATCHUP_DAYS_MAX, CATCHUP_QUERIES, HOLDINGS, INDICATORS, MARKET_NEWS, STRAITS_TIMES, THEMES,
                     TOP_NEWS, TRENDS_GEOS,
                     news_search, news_search_between)
 from report import indicator_stats, render
@@ -63,6 +63,8 @@ def collect(missed=()):
         raw["markets"][key] = got[0] if got else []
     for key, ind in INDICATORS.items():
         raw["indicators"][key] = grab(f"ind:{key}", sources.yahoo_daily, ind["symbol"])
+    import holdings  # display only: not used in build_payload, so the analyst never sees it
+    raw["holdings"] = {key: grab(f"holding:{key}", holdings.fetch, key, pause=0.5) for key in HOLDINGS}
     raw["psi"] = grab("nea:psi", sources.nea_psi)
     raw["catchup"] = {}
     for day in missed:
@@ -225,9 +227,12 @@ def main():
         save_history(row)
         history = load_history(day) + [row]
 
-    report = render(now, raw, stats, analysis, usage, status, history)
     path = ROOT / "reports" / f"{day}.md"
     path.parent.mkdir(exist_ok=True)
+    if any((raw.get("holdings") or {}).values()):
+        import holdings
+        print(f"Holdings chart: {holdings.write_svg(raw['holdings'], ROOT / 'reports' / 'holdings' / f'{day}.svg', day)}")
+    report = render(now, raw, stats, analysis, usage, status, history)
     path.write_text(report, encoding="utf-8")
 
     failed = [s for s in status if s[1] != "ok"]

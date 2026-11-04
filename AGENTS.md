@@ -32,8 +32,10 @@ what a good answer looks like.
 - Never edit `raw.json`, `status.json`, `prompt.md` or `history.jsonl` by hand.
 - Don't commit or push. The user does that. **One exception:** the daily cloud routine, following
   `ROUTINE.md`, commits and pushes that day's `data/history.jsonl`, `data/<day>/analysis.json`,
-  `data/<day>/status.json`, `reports/<day>.md` and `reports/trend.html`, and nothing else. It
-  never changes code.
+  `data/<day>/status.json`, `reports/<day>.md`, `reports/trend.html` and
+  `reports/holdings/<day>.svg`, and nothing else. It never changes code.
+- The "My holdings" section (`holdings.py`) is display only. Never add holdings to
+  `build_payload` or comment on them in `analysis.json`.
 
 ## Changing the code
 

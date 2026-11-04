@@ -107,4 +107,14 @@ INDICATORS = {
     "jkse": {"symbol": "^JKSE", "label": "Jakarta Composite", "group": "markets"},
 }
 
+# My holdings (holdings.py): shown in the report with 1-month and 7-day charts, prices in SGD.
+# Display only: never sent to the analyst, so they don't change mood or proximity scoring.
+# `times_fx` converts a USD quote to SGD with that FX symbol at the same moment.
+HOLDINGS = {
+    "gold_sgd": {"symbol": "GC=F", "times_fx": "SGD=X", "label": "Gold (SGD/oz)"},
+    "dbs": {"symbol": "D05.SI", "label": "DBS (D05)"},
+    "ocbc": {"symbol": "O39.SI", "label": "OCBC (O39)"},
+    "uob": {"symbol": "U11.SI", "label": "UOB (U11)"},
+}
+
 MODEL = "claude-opus-5-5"

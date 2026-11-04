@@ -121,6 +121,13 @@ def render(now, raw, stats, analysis, usage, status, history):
                 md.append(f"**{label}**: " + " · ".join(h["title"] for h in items[:3 if name in themes else 8]))
         md.append("")
 
+    if any((raw.get("holdings") or {}).values()):
+        import holdings
+        md += ["## My holdings", "_Prices in SGD. Gold = COMEX gold futures × USD/SGD. "
+               "SGX is closed before 9:00, so morning runs show the last close for the banks._", ""]
+        md += holdings.table(raw["holdings"])
+        md += ["", f"![Holdings: past month and past 7 days](holdings/{now:%Y-%m-%d}.svg)", ""]
+
     market_shown = bool(analysis and analysis.get("markets"))
     md += ["## Hard indicators", z_note, ""]
     md += _indicator_table(stats, [k for k in stats if not (market_shown and k in market_keys)])

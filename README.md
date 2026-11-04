@@ -60,6 +60,7 @@ rules in `analyse.SYSTEM`.
 | `data/history.jsonl` | `run.py --use-analysis` | **yes**: the control-chart baseline; can't be regenerated |
 | `reports/<day>.md` | `run.py` | yes |
 | `reports/trend.html` | `run.py --use-analysis`, `chart.py` | yes (rebuilt from history) |
+| `reports/holdings/<day>.svg` | `run.py` (`holdings.write_svg`) | yes (about 20 KB) |
 | `data/collapse/<date>/…`, `reports/collapse-<date>.md` | `collapse_month.py` + analyst | no |
 
 The tracked files are about 45 KB a day, so the daily cloud routine can push them and the
@@ -80,6 +81,11 @@ reports can be read on GitHub.
   are 3 Google News searches (`MARKET_NEWS`: global, Asia, Singapore) plus S&P 500, Nasdaq,
   semiconductors, US 10-year yield, STI, Hang Seng and Jakarta (z-scored like the others).
   `mood_markets` goes into `history.jsonl`, so its control chart starts 20 days after 2026-10-19.
+- **My holdings** (from 2026-11-04): gold in SGD/oz (COMEX gold futures × USD/SGD), DBS,
+  OCBC and UOB shares (`HOLDINGS` in `config.py`). A table of latest price and 1d / 7d / 1M
+  change, plus `reports/holdings/<day>.svg`: a 1-month chart (daily closes) and a 7-day chart
+  (hourly) for each. Display only: `holdings.py` never feeds the analyst, so scores stay
+  comparable with earlier days.
 - **Catch-up**: for days with no run, dated Google News headlines (not scored, no history row).
 - **Hard indicators**: Brent, VIX, gold, USD/SGD, rice futures (z vs prior 60 trading days)
   and NEA's 24h PSI. These are measured, not judged by the model.
