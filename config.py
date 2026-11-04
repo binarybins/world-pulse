@@ -110,11 +110,17 @@ INDICATORS = {
 # My holdings (holdings.py): shown in the report with 1-month and 7-day charts, prices in SGD.
 # Display only: never sent to the analyst, so they don't change mood or proximity scoring.
 # `times_fx` converts a USD quote to SGD with that FX symbol at the same moment.
+# `marker` draws a dashed reference line (e.g. the rate a deposit was changed at) and adds a
+# "vs marker" column; `dp` = decimals shown.
 HOLDINGS = {
     "gold_sgd": {"symbol": "GC=F", "times_fx": "SGD=X", "label": "Gold (SGD/oz)"},
     "dbs": {"symbol": "D05.SI", "label": "DBS (D05)"},
     "ocbc": {"symbol": "O39.SI", "label": "OCBC (O39)"},
     "uob": {"symbol": "U11.SI", "label": "UOB (U11)"},
+    "usdsgd": {"symbol": "SGD=X", "label": "USD/SGD (SGD per USD)", "dp": 4,
+               "marker": {"value": 1.2820, "label": "changed at"}},
+    "gbpsgd": {"symbol": "GBPSGD=X", "label": "GBP/SGD (SGD per GBP)", "dp": 4,
+               "marker": {"value": 1.7203, "label": "changed at"}},
 }
 
 MODEL = "claude-opus-5-5"

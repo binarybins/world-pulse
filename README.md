@@ -82,8 +82,9 @@ reports can be read on GitHub.
   semiconductors, US 10-year yield, STI, Hang Seng and Jakarta (z-scored like the others).
   `mood_markets` goes into `history.jsonl`, so its control chart starts 20 days after 2026-10-19.
 - **My holdings** (from 2026-11-04): gold in SGD/oz (COMEX gold futures × USD/SGD), DBS,
-  OCBC and UOB shares (`HOLDINGS` in `config.py`). A table of latest price and 1d / 7d / 1M
-  change, plus `reports/holdings/<day>.svg`: a 1-month chart (daily closes) and a 7-day chart
+  OCBC and UOB shares, USD/SGD and GBP/SGD (`HOLDINGS` in `config.py`). A table of latest
+  price and 1d / 7d / 1M change (FX rows also vs the rate converted at, drawn as a dashed
+  marker line), plus `reports/holdings/<day>.svg`: a 1-month chart (daily closes) and a 7-day chart
   (hourly) for each. Display only: `holdings.py` never feeds the analyst, so scores stay
   comparable with earlier days.
 - **Catch-up**: for days with no run, dated Google News headlines (not scored, no history row).

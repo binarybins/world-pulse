@@ -52,16 +52,20 @@ def _when(ts):
 
 
 def table(holdings):
-    rows = ["| Holding | Latest (SGD) | As of (SGT) | 1d | 7d | 1M | 1M low-high |",
-            "|---|---|---|---|---|---|---|"]
+    rows = ["| Holding | Latest (SGD) | As of (SGT) | 1d | 7d | 1M | 1M low-high | vs marker |",
+            "|---|---|---|---|---|---|---|---|"]
     for key, h in holdings.items():
+        cfg = HOLDINGS.get(key, {"label": key})
         if not h:
-            rows.append(f"| {HOLDINGS[key]['label']} | n/a | fetch failed | | | | |")
+            rows.append(f"| {cfg['label']} | n/a | fetch failed | | | | | |")
             continue
+        dp, mk = cfg.get("dp", 2), cfg.get("marker")
         d, hr = [p for _, p in h["daily"]], h["hourly"]
         last_t, last = hr[-1]
-        rows.append(f"| {HOLDINGS[key]['label']} | {last:,.2f} | {_when(last_t)} | {_pct(d[-1], d[-2]):+.1f}% "
-                    f"| {_pct(last, hr[0][1]):+.1f}% | {_pct(last, d[0]):+.1f}% | {min(d):,.2f} - {max(d):,.2f} |")
+        vs = f"{_pct(last, mk['value']):+.1f}% vs {mk['value']:.{dp}f}" if mk else ""
+        rows.append(f"| {cfg['label']} | {last:,.{dp}f} | {_when(last_t)} | {_pct(d[-1], d[-2]):+.1f}% "
+                    f"| {_pct(last, hr[0][1]):+.1f}% | {_pct(last, d[0]):+.1f}% "
+                    f"| {min(d):,.{dp}f} - {max(d):,.{dp}f} | {vs} |")
     return rows
 
 
@@ -74,8 +78,10 @@ STYLE = """
 .bg{fill:#fcfcfb}.ink{fill:#0b0b0b}.ink2{fill:#52514e}.tick{fill:#898781;font-size:11px}
 .grid{stroke:#e1e0d9;stroke-width:1}.line{stroke:#2a78d6;stroke-width:2;fill:none;stroke-linejoin:round}
 .area{fill:#2a78d6;fill-opacity:.08}.dot{fill:#2a78d6;stroke:#fcfcfb;stroke-width:2}
+.mark{stroke:#52514e;stroke-width:1.5;stroke-dasharray:5 4}
+.halo{stroke:#fcfcfb;stroke-width:4;stroke-linejoin:round;paint-order:stroke}
 @media (prefers-color-scheme: dark){.bg{fill:#1a1a19}.ink{fill:#f0efec}.ink2{fill:#c3c2b7}
-.grid{stroke:#2c2c2a}.line{stroke:#3987e5}.area{fill:#3987e5}.dot{fill:#3987e5;stroke:#1a1a19}}
+.grid{stroke:#2c2c2a}.mark{stroke:#c3c2b7}.halo{stroke:#1a1a19}.line{stroke:#3987e5}.area{fill:#3987e5}.dot{fill:#3987e5;stroke:#1a1a19}}
 text{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;font-variant-numeric:tabular-nums}
 """
 
@@ -87,10 +93,13 @@ def _nice_ticks(lo, hi, n=3):
     return [lo + i * step for i in range(n)]
 
 
-def _panel(x0, y0, title, pts, daily):
-    """One line panel. x = point index, so overnight / weekend gaps are closed up."""
+def _panel(x0, y0, title, pts, daily, dp=2, marker=None):
+    """One line panel. x = point index, so overnight / weekend gaps are closed up.
+    marker: {"value", "label"} -> dashed reference line, always inside the y range."""
     vals = [p for _, p in pts]
     lo, hi = min(vals), max(vals)
+    if marker:
+        lo, hi = min(lo, marker["value"]), max(hi, marker["value"])
     pad = (hi - lo) * 0.08 or abs(hi) * 0.01 or 1
     lo, hi = lo - pad, hi + pad
     iw, ih, n = PW - M["l"] - M["r"], PH - M["t"] - M["b"], len(pts)
@@ -99,10 +108,17 @@ def _panel(x0, y0, title, pts, daily):
     chg = _pct(vals[-1], vals[0])
     s = [f'<text x="{x0 + M["l"]}" y="{y0 + 14}" class="ink" font-size="13" font-weight="600">{escape(title)}</text>',
          f'<text x="{x0 + PW - M["r"]}" y="{y0 + 14}" class="ink2" font-size="12" text-anchor="end">'
-         f'{vals[-1]:,.2f} ({chg:+.1f}%)</text>']
+         f'{vals[-1]:,.{dp}f} ({chg:+.1f}%)</text>']
     for t in _nice_ticks(min(vals), max(vals)):
         s.append(f'<line x1="{x0 + M["l"]}" x2="{x0 + PW - M["r"]}" y1="{y(t):.1f}" y2="{y(t):.1f}" class="grid"/>')
-        s.append(f'<text x="{x0 + M["l"] - 6}" y="{y(t) + 4:.1f}" class="tick" text-anchor="end">{t:,.2f}</text>')
+        s.append(f'<text x="{x0 + M["l"] - 6}" y="{y(t) + 4:.1f}" class="tick" text-anchor="end">{t:,.{dp}f}</text>')
+    if marker:
+        my = y(marker["value"])
+        s.append(f'<line x1="{x0 + M["l"]}" x2="{x0 + PW - M["r"]}" y1="{my:.1f}" y2="{my:.1f}" class="mark"/>')
+        # label above the line unless that runs into the title band
+        ly = my - 5 if my - 5 > y0 + M["t"] + 8 else my + 13
+        s.append(f'<text x="{x0 + M["l"] + 4}" y="{ly:.1f}" class="ink2 halo" font-size="11">'
+                 f'{escape(marker["label"])} {marker["value"]:.{dp}f}</text>')
     # x labels: daily -> ~5 evenly spaced dates; hourly -> first point of each SGT day
     days = [datetime.fromtimestamp(t, SGT) for t, _ in pts]
     if daily:
@@ -129,9 +145,10 @@ def write_svg(holdings, path, day):
          f'<text x="12" y="22" class="ink2" font-size="12">Left: past month, daily closes · '
          f'Right: past 7 days, hourly · prices in SGD · {day}</text>']
     for r, key in enumerate(keys):
-        y0, label = TOP + r * (PH + GAP), HOLDINGS[key]["label"]
-        s += _panel(0, y0, f"{label} · 1 month", holdings[key]["daily"], daily=True)
-        s += _panel(PW + GAP, y0, f"{label} · 7 days", holdings[key]["hourly"], daily=False)
+        cfg = HOLDINGS[key]
+        y0, label, kw = TOP + r * (PH + GAP), cfg["label"], {"dp": cfg.get("dp", 2), "marker": cfg.get("marker")}
+        s += _panel(0, y0, f"{label} · 1 month", holdings[key]["daily"], daily=True, **kw)
+        s += _panel(PW + GAP, y0, f"{label} · 7 days", holdings[key]["hourly"], daily=False, **kw)
     s.append("</svg>")
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text("\n".join(s), encoding="utf-8")
