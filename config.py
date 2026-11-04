@@ -110,17 +110,21 @@ INDICATORS = {
 # My holdings (holdings.py): shown in the report with 1-month and 7-day charts, prices in SGD.
 # Display only: never sent to the analyst, so they don't change mood or proximity scoring.
 # `times_fx` converts a USD quote to SGD with that FX symbol at the same moment.
-# `marker` draws a dashed reference line (e.g. the rate a deposit was changed at) and adds a
-# "vs marker" column; `dp` = decimals shown.
+# `marker` = an SGD -> foreign-currency fixed deposit: `value` is the rate it was changed at,
+# `since` the date, `rate_pa` the deposit's simple interest. holdings.py draws the changed-at
+# rate (dotted) and the breakeven rate (dashed): the rate at which principal + interest so far,
+# changed back, returns the SGD put in. `sgd_rate_pa` = what the SGD would have earned instead
+# (0 = compare with keeping the SGD idle). `dp` = decimals shown.
 HOLDINGS = {
     "gold_sgd": {"symbol": "GC=F", "times_fx": "SGD=X", "label": "Gold (SGD/oz)"},
     "dbs": {"symbol": "D05.SI", "label": "DBS (D05)"},
     "ocbc": {"symbol": "O39.SI", "label": "OCBC (O39)"},
     "uob": {"symbol": "U11.SI", "label": "UOB (U11)"},
     "usdsgd": {"symbol": "SGD=X", "label": "USD/SGD (SGD per USD)", "dp": 4,
-               "marker": {"value": 1.2820, "label": "changed at"}},
+               # changed in May 2026, day not recorded: mid-month assumed
+               "marker": {"value": 1.2820, "since": "2026-05-15", "rate_pa": 0.04, "sgd_rate_pa": 0.0}},
     "gbpsgd": {"symbol": "GBPSGD=X", "label": "GBP/SGD (SGD per GBP)", "dp": 4,
-               "marker": {"value": 1.7203, "label": "changed at"}},
+               "marker": {"value": 1.7203, "since": "2026-09-21", "rate_pa": 0.0385, "sgd_rate_pa": 0.0}},
 }
 
 MODEL = "claude-opus-5-5"

@@ -83,8 +83,9 @@ reports can be read on GitHub.
   `mood_markets` goes into `history.jsonl`, so its control chart starts 20 days after 2026-10-19.
 - **My holdings** (from 2026-11-04): gold in SGD/oz (COMEX gold futures × USD/SGD), DBS,
   OCBC and UOB shares, USD/SGD and GBP/SGD (`HOLDINGS` in `config.py`). A table of latest
-  price and 1d / 7d / 1M change (FX rows also vs the rate converted at, drawn as a dashed
-  marker line), plus `reports/holdings/<day>.svg`: a 1-month chart (daily closes) and a 7-day chart
+  price and 1d / 7d / 1M change. The FX rows are fixed deposits: a dotted line at the rate changed at, a dashed
+  **breakeven** line (the rate at which principal + simple interest so far, changed back,
+  returns the SGD put in), and a note on the gain if changed back today. Plus `reports/holdings/<day>.svg`: a 1-month chart (daily closes) and a 7-day chart
   (hourly) for each. Display only: `holdings.py` never feeds the analyst, so scores stay
   comparable with earlier days.
 - **Catch-up**: for days with no run, dated Google News headlines (not scored, no history row).

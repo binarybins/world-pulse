@@ -126,6 +126,10 @@ def render(now, raw, stats, analysis, usage, status, history):
         md += ["## My holdings", "_Prices in SGD. Gold = COMEX gold futures × USD/SGD. "
                "SGX is closed before 9:00, so morning runs show the last close for the banks._", ""]
         md += holdings.table(raw["holdings"])
+        if notes := holdings.fx_notes(raw["holdings"]):
+            md += ["", "_Fixed deposits: breakeven = the rate at which principal + simple interest so far, "
+                   "changed back, returns the SGD put in (dashed line; dotted = rate changed at). Interest "
+                   "assumes the deposit runs to maturity._", ""] + notes
         md += ["", f"![Holdings: past month and past 7 days](holdings/{now:%Y-%m-%d}.svg)", ""]
 
     market_shown = bool(analysis and analysis.get("markets"))
