@@ -1,0 +1,218 @@
+{
+ "regions": [
+  {
+   "region": "singapore",
+   "mood": -1,
+   "mood_word": "relieved",
+   "summary": "The haze episode is winding down: NEA ends mask distribution and haze shelters by Nov 7, the daily PSI forecast stops and the haze subsidy ends from Nov 12, while MPs still question the $20m fine and the delay in strengthening the law. Against that, IHH Healthcare is cutting close to 400 jobs across Singapore, Hong Kong and Malaysia, the Causeway saw gridlock after a reported Woodlands blackout (which ICA disputes), and a woman linked to the Prince Holding scam syndicate was arrested at Changi. Local business coverage tracks the US midterm fallout, with DBS's chief warning of 'choppy' equity markets.",
+   "top_stories": [
+    {
+     "headline": "Mask distribution, haze shelters to cease by Nov 7; haze subsidy scheme to end from Nov 12",
+     "sentiment": 1,
+     "why": "NEA is standing down haze measures as the situation improves, with PSI readings now in the 52-57 range."
+    },
+    {
+     "headline": "MPs raise questions on $20m fine, delay in strengthening haze law, in six-hour debate",
+     "sentiment": 0,
+     "why": "The tougher law is passed, but commentary (CNA) asks whether it will finally bite on firms outside Singapore."
+    },
+    {
+     "headline": "IHH Healthcare to cut close to 400 jobs across S'pore, Hong Kong and Malaysia",
+     "sentiment": -1,
+     "why": "A local healthcare employer consolidating, alongside PM Wong's remarks on supporting retrenched GovTech officers."
+    },
+    {
+     "headline": "Traffic gridlock at Malaysia-Singapore Causeway after Woodlands blackout; ICA refutes power outage report",
+     "sentiment": -1,
+     "why": "A disruption on the daily Johor crossing, though ICA says planned electrical works did not stop lorry clearance."
+    },
+    {
+     "headline": "Woman linked to Cambodia-based scam syndicate Prince Holding Group arrested at Changi, to be charged",
+     "sentiment": 0,
+     "why": "Enforcement against a regional scam network that targets Singapore residents."
+    }
+   ]
+  },
+  {
+   "region": "world",
+   "mood": -3,
+   "mood_word": "rattled",
+   "summary": "After the Democratic midterm sweep, US coverage turns to recriminations (Vance breaking with Trump, Republicans rebuking him on the Iran war) and to a brutal AI-led stock sell-off, with top Democrats calling for a national data-centre moratorium. The Iran war keeps flaring at sea, with Iran saying five tankers caught fire after hitting mines in Hormuz, even as the NYT reports Iran is reviewing 'concrete proposals' on its nuclear programme. Elsewhere, bomb hoaxes hit at least 27 European flights and Paraguay's president resigned over a bank collapse.",
+   "top_stories": [
+    {
+     "headline": "AI storm dooms tech stocks to $2 trillion decline; S&P 500 tumbles 4.4%",
+     "sentiment": -2,
+     "why": "The worst day for tech since 2025 per Reuters, driven by fears of AI regulation after the Democratic win."
+    },
+    {
+     "headline": "Iran says 5 tankers catch fire after striking naval mines in Strait of Hormuz",
+     "sentiment": -2,
+     "why": "Iran is keeping up pressure on Gulf shipping after the US vote, per The Straits Times and SCMP."
+    },
+    {
+     "headline": "Iran is reviewing 'concrete proposals' on nuclear programme, officials say",
+     "sentiment": 1,
+     "why": "A possible diplomatic track, as Trump faces hard choices on the war with Congress flipped."
+    },
+    {
+     "headline": "Republicans rebuke Trump on Iran war and economy after midterm wipeout; Vance breaks with Trump",
+     "sentiment": -1,
+     "why": "Deepening US political turmoil, with Trump warning Democrats that impeaching him would destroy them."
+    },
+    {
+     "headline": "New wave of bomb hoaxes hits at least 27 passenger flights across Europe",
+     "sentiment": -1,
+     "why": "Travel disruption alongside a cyber attack on supermarkets in eight European countries reported on Zhihu."
+    }
+   ]
+  },
+  {
+   "region": "china",
+   "mood": -1,
+   "mood_word": "assertive",
+   "summary": "The China edition of Google News (state narrative) leads with the DF-61 land-based ICBM entering Rocket Force service, the Wuzhen World Internet Conference, record foreign buyers at the Canton Fair, and the US midterms as Trump swallowing a 'bitter fruit'. Domestic hot lists (Toutiao, Zhihu; Baidu failed today) feature Joshua Wong's new 10-year sentence, the indictment of Ma Xingrui, a 2027 holiday schedule with a 9-day Spring Festival, the central bank raising the FX deposit reserve ratio to 6%, and a question on who replaces property as the economy's pillar. Foreign coverage notes China blocking SoftBank's US$5.4b ABB robotics takeover, Oracle scrapping a US$7b chip lease to Tencent, and Huafa's debt crisis (Caixin).",
+   "top_stories": [
+    {
+     "headline": "DF-61 land-based ICBM confirmed in service with the Rocket Force",
+     "sentiment": 0,
+     "why": "State-media military messaging that sits alongside China-Philippines and China-Japan friction."
+    },
+    {
+     "headline": "Joshua Wong sentenced to another 10 years in Hong Kong collusion case",
+     "sentiment": -1,
+     "why": "Top of both Toutiao and Zhihu, framed domestically as a warning to 'anti-China' figures, and carried by Bloomberg abroad."
+    },
+    {
+     "headline": "PBoC to raise foreign-exchange deposit reserve ratio to 6% from Nov 15",
+     "sentiment": 0,
+     "why": "Zhihu users ask what signal it sends for the yuan against the dollar."
+    },
+    {
+     "headline": "China blocks SoftBank's US$5.4 billion takeover of ABB's robotics division; Oracle scraps US$7b chip lease to Tencent",
+     "sentiment": -1,
+     "why": "Foreign coverage shows tech and investment ties tightening on both sides."
+    },
+    {
+     "headline": "If property can no longer be a pillar of the economy, who takes over? (Toutiao)",
+     "sentiment": -1,
+     "why": "A domestic hot-list question that, with Caixin's Huafa debt crisis report, points to ongoing property and local-debt strain."
+    }
+   ]
+  }
+ ],
+ "themes": [
+  {
+   "key": "war",
+   "intensity": 9,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "The US-Israeli war with Iran reaches Singapore through oil and LNG prices (95% of its power is from imported gas), Gulf shipping risk and market volatility; no direct threat to Singapore.",
+   "evidence": "Iran says 5 tankers hit mines in Hormuz; Houthis claim a drone attack on Saudi Arabia's King Fahd airport and a missile toward Medina was intercepted; The Economist: Gulf states brace for war with Iran again; Iran reviewing 'concrete proposals' on its nuclear programme; Melania Trump hosts Russian and Ukrainian officials as the two sides exchange airstrikes."
+  },
+  {
+   "key": "regional_flashpoint",
+   "intensity": 7,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "South China Sea friction sits on Singapore's trade routes and ASEAN diplomacy; today it shows up as arms deals and posturing rather than disruption.",
+   "evidence": "India near an $800m BrahMos missile deal with the Philippines; China's build-up dominates the ASEAN Defence meet; Chinese surveillance of USS Theodore Roosevelt; DF-61 ICBM enters service; Taiwan expects continued US arms sales; but the Philippines and China agree to manage maritime tensions."
+  },
+  {
+   "key": "oil_energy",
+   "intensity": 8,
+   "proximity": 4,
+   "trend": "steady",
+   "how_it_reaches_sg": "Singapore imports almost all its energy and ~95% of electricity comes from imported gas, so oil and LNG shocks pass into electricity tariffs, fuel and bunker prices.",
+   "evidence": "Brent rebounded to 99.25 (+4.9% 1d) after a -13.6% 5-day slide; tankers mined in Hormuz while Iran reportedly opens the strait to China and India as the US blockade continues; banks diverge on forecasts; Bousso: 'the Iran war energy crisis is just getting started'; Singapore retail sales partly lifted by higher petrol prices; Asia fuel oil benchmarks slump on de-escalation hopes."
+  },
+  {
+   "key": "food",
+   "intensity": 7,
+   "proximity": 3,
+   "trend": "rising",
+   "how_it_reaches_sg": "Singapore imports over 90% of its food, so El Nino crop losses in Thailand, Vietnam and the Philippines and energy-driven costs show up in grocery and hawker prices.",
+   "evidence": "Rough rice 18.34, +4.0% 1d, +5.3% 5d, z +2.0; Vietnam and Thailand rice export prices at two-year highs; Philippines warns El Nino could slash 2027 rice output; Fomca warns of higher electricity bills and food prices in Malaysia; Thai PM insists no food shortage after survival-kit panic; bread shortage in Sudan."
+  },
+  {
+   "key": "environment",
+   "intensity": 7,
+   "proximity": 3,
+   "trend": "easing",
+   "how_it_reaches_sg": "Transboundary haze from Indonesian fires directly affects Singapore's air; an El Nino year raises fire, drought and crop risk for the region.",
+   "evidence": "PSI 24h 52-57 across regions, down from 59-70; NEA ends mask distribution and haze shelters by Nov 7 and the subsidy from Nov 12 'as haze abates'; but WMO says the Western Pacific faces drier months as El Nino strengthens, China calls it the strongest El Nino on record, and Australia joins Indonesia's waterbombing operations."
+  },
+  {
+   "key": "migration",
+   "intensity": 4,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "Reaches Singapore mainly through regional instability around Myanmar's Rohingya and sea routes, not arrivals.",
+   "evidence": "ICJ to rule Nov 19 on the Rohingya genocide case; Arakan Army restricts Rohingya medical travel to Bangladesh; experts say xenophobia against Rohingya is weaponised in Malaysia; aid cuts raise risks for displaced people in South Sudan."
+  },
+  {
+   "key": "financial",
+   "intensity": 9,
+   "proximity": 3,
+   "trend": "rising",
+   "how_it_reaches_sg": "Singaporeans hold STI banks and REITs, regional equities and US tech, so a global AI-led sell-off reaches savings and portfolio values within days.",
+   "evidence": "S&P 500 -4.4% (z -5.1), Nasdaq -5.5% (biggest drop in 19 months), semiconductor index -12.2% 1d and -21.8% 5d, VIX +70% to 28.2 (z +7.3); Kospi -5% with a trading halt, Nikkei down 1,110 points; SpaceX default risk and CoreWeave CDS widen; retail traders dump the most stock since Covid; Paraguay's president resigns over a bank collapse; STI z -2.3 and Jakarta z -2.3 on Nov 4 data."
+  },
+  {
+   "key": "pandemic",
+   "intensity": 8,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "Distant outbreaks reach Singapore through travel and global sentiment.",
+   "evidence": "UK doctor with Ebola evacuated from Congo to London; cholera kills around 1,800 in DR Congo amid the Ebola outbreak; bird-flu death in Washington State and a UK poultry outbreak; Wisconsin infant is the third US measles-related death this week."
+  },
+  {
+   "key": "shipping",
+   "intensity": 7,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "As a top transshipment and bunkering port, Singapore feels Gulf and Hormuz disruption in freight rates, fuel arrivals and trade volumes.",
+   "evidence": "Tankers mined and set on fire in Hormuz; South Korea extends its anti-piracy unit closer to Hormuz; Maersk raises its outlook as port congestion keeps freight rates high; Xeneta forecasts a 30% fall in container spot rates in 2027 as Red Sea capacity returns; Emirates H1 profit down 66% on Middle East aviation disruption."
+  }
+ ],
+ "markets": {
+  "mood": -4,
+  "mood_word": "routed",
+  "summary": "The post-midterm relief rally reversed into a brutal AI sell-off: the S&P 500 fell 4.4%, the Nasdaq 5.5% and the semiconductor index 12.2%, with the VIX up 70% to 28 on fears Democrats will rein in AI and data-centre build-out. Asia followed, with the Kospi down over 5% and halted, and the Nikkei down 1,110 points, though China outperformed. Brent rebounded 4.9% to 99, while gold edged up and the US 10-year yield eased to 4.84%; STI data (Nov 4) was flat after a 2.4% 5-day drop.",
+  "top_stories": [
+   {
+    "headline": "Nasdaq posts biggest daily drop in 19 months on fears of AI regulations; S&P 500 tumbles 4.4%",
+    "sentiment": -2,
+    "why": "Top Democrats called for a national data-centre moratorium, hitting the AI trade that has led the market."
+   },
+   {
+    "headline": "Deep chip selloff drags global stocks lower; Kospi tumbles over 5% with trading halt",
+    "sentiment": -2,
+    "why": "The semiconductor index is down 21.8% in 5 days and Asian chip-heavy markets are taking the hit."
+   },
+   {
+    "headline": "Tesla and SpaceX lose over $420 billion in combined market cap; SpaceX default risk hits fresh peak",
+    "sentiment": -2,
+    "why": "Musk's companies are punished after his bet on Republicans failed, and credit stress is spreading to AI-linked borrowers like CoreWeave."
+   },
+   {
+    "headline": "DBS chief warns of 'choppy' equity markets after US midterms; Q3 net profit slips 5% to $2.8b",
+    "sentiment": -1,
+    "why": "Singapore's largest bank signals volatility ahead, though the STI rose 0.5% on Nov 4 as US election uncertainty cleared."
+   },
+   {
+    "headline": "Bank of England raises rates for first time since 2023, says more may come",
+    "sentiment": -1,
+    "why": "UK inflation is expected near 5% in mid-2027, a reminder that energy-driven inflation is pushing rates up."
+   }
+  ],
+  "sg_investor_note": "US tech and AI-chip exposures, including Nasdaq and S&P funds, took the sharpest hit, and Asian chip-heavy markets followed; the STI and S-REITs were already down over 5 days, and Starhill Global REIT faces a possible DPU impact from David Jones' collapse. CPF and SSB balances do not move with these prices."
+ },
+ "bottom_line": "A Singaporean is touched mainly through portfolios and prices today: a global AI sell-off hit US tech and Asian chip stocks hard, and rice prices are at two-year highs as El Nino squeezes harvests. Haze has eased enough for NEA to stand down masks and shelters, but oil has rebounded towards $100 as tankers are mined in Hormuz, so energy remains the closest risk.",
+ "watch_next": [
+  "Whether Iran's review of US nuclear proposals turns into talks, or more tankers are hit in Hormuz, moving Brent and LNG",
+  "Whether the AI and chip sell-off spreads into the STI, S-REITs and SGX-listed banks when Singapore trading resumes",
+  "Rice export prices from Thailand and Vietnam and any Singapore food price pass-through",
+  "PSI after NEA's haze measures end on Nov 7, given drier El Nino months ahead",
+  "Singapore electricity tariff or fuel price changes reflecting the oil rebound and tight LNG"
+ ]
+}
