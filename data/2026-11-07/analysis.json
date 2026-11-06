@@ -1,0 +1,218 @@
+{
+ "regions": [
+  {
+   "region": "singapore",
+   "mood": -1,
+   "mood_word": "uneasy",
+   "summary": "The haze emergency is formally winding down, with mask distribution and haze shelters ending Nov 7 and the subsidy from Nov 12, while coverage turns to how the tougher haze law might work. The rest of the day is a run of small knocks: data breaches at M1 and Doctor Anywhere, a Grab autonomous vehicle nearly hitting a girl in Punggol, more arrests tied to the Cambodia-based Prince Holding scam syndicate, fresh graduates struggling to find jobs, and local tech stocks hit by the Nasdaq rout. Bright spots include SIA's $2b cabin upgrade and Rena Lee becoming the first Singaporean elected as an ICJ judge.",
+   "top_stories": [
+    {
+     "headline": "Mask distribution and haze shelters end Nov 7; haze subsidy scheme ends from Nov 12",
+     "sentiment": 1,
+     "why": "The government is standing down the two-month haze response, with PSI readings back in the 52-58 range."
+    },
+    {
+     "headline": "Singapore tech stocks plunge as the Nasdaq rout spills into the region; Singapore shares fall more than 2%",
+     "sentiment": -2,
+     "why": "The AI sell-off has reached local portfolios, though CNA quotes analysts calling it a correction rather than the end of the boom."
+    },
+    {
+     "headline": "M1 and Doctor Anywhere hit by data breaches; CSA urges firms to restrict web access to control systems after Europe fridge cyberattacks",
+     "sentiment": -1,
+     "why": "Customer data at a telco and a telemedicine provider was exposed, and the cyber agency is warning about attacks on industrial controls."
+    },
+    {
+     "headline": "AV on trial in Punggol nearly hits girl; LTA directs Grab to narrow testing",
+     "sentiment": -1,
+     "why": "A near-accident has paused part of Singapore's autonomous vehicle rollout pending an LTA probe."
+    },
+    {
+     "headline": "Seventh fugitive arrested over Cambodia-based scam syndicate linked to 528 cases and $53 million in losses",
+     "sentiment": 0,
+     "why": "Enforcement against the Prince Holding-linked network continues, a reminder of how large scam losses have been."
+    }
+   ]
+  },
+  {
+   "region": "world",
+   "mood": -3,
+   "mood_word": "volatile",
+   "summary": "US politics is still absorbing the Democratic midterm sweep: Trump named Stephen Miller as chief of staff, Hakeem Jeffries called for Hegseth's removal, and Trump says a decision on resuming the Iran war is coming 'soon' even as a third US carrier group heads to the Gulf via Singapore. Oil had its biggest weekly fall since 2020 on hopes of de-escalation and US-Iran deal reports, but a Gulf tanker was attacked and a seafarer killed. Elsewhere, a new wave of bomb threats hit European airlines, Putin confirmed Russia-US-Ukraine talks in Abu Dhabi on Nov 10, and strong US jobs data steadied stocks.",
+   "top_stories": [
+    {
+     "headline": "Trump says he will 'soon' decide whether to resume the Iran war; USS Theodore Roosevelt stops in Singapore en route to the Middle East",
+     "sentiment": -2,
+     "why": "A third carrier group heading to the Gulf keeps the risk of renewed large-scale strikes alive despite talk of a deal."
+    },
+    {
+     "headline": "Brent heads for its biggest weekly loss since 2020 on hopes of US-Iran de-escalation, despite fresh tanker attacks",
+     "sentiment": 1,
+     "why": "Oil traders are pricing in peace, though a seafarer was killed in a new Gulf tanker attack and Hormuz crossings are at a two-month low."
+    },
+    {
+     "headline": "Trump names Stephen Miller chief of staff, replacing Susie Wiles",
+     "sentiment": -1,
+     "why": "A post-midterm shake-up signals a more hardline White House facing a Democratic Congress."
+    },
+    {
+     "headline": "Putin confirms Russia-US-Ukraine talks in Abu Dhabi on Nov 10",
+     "sentiment": 1,
+     "why": "Germany says the midterms gave 'new urgency' to Ukraine war talks, opening a possible diplomatic track."
+    },
+    {
+     "headline": "New wave of bomb threats hits European airlines",
+     "sentiment": -1,
+     "why": "Repeated hoaxes keep European aviation security on edge, with no source yet traced according to China News Service."
+    }
+   ]
+  },
+  {
+   "region": "china",
+   "mood": -1,
+   "mood_word": "guarded",
+   "summary": "The China edition of Google News (state narrative) leads with Xi voting in Beijing's district people's congress elections, a joint statement with Gabon, a blizzard warning for Beijing, delivery of a domestically built cruise ship and the Yellow River flowing for 27 straight years, and it frames the US stock plunge as AI-regulation anxiety after the midterms. Domestic hot lists (Baidu, Toutiao, Zhihu) mix a personnel shake-up (MIIT minister Li Lecheng removed, Yu Yanhong turning herself in for investigation, 12 ministerial-level officials including ex-Shanghai mayor Gong Zheng reassigned) with money worries: why US stocks crashed, whether deposit rates have turned, and a gold buyer's 1.14 million yuan loss. Foreign coverage (Reuters, Nikkei) notes China passing a cross-border anti-corruption law, and an Iranian official saying Chinese ships get free passage through Hormuz.",
+   "top_stories": [
+    {
+     "headline": "MIIT minister Li Lecheng removed; Yu Yanhong turns herself in; 12 ministerial-level officials reassigned (Toutiao)",
+     "sentiment": -1,
+     "why": "Domestic hot lists show a broad reshuffle and anti-graft cases at the top of the bureaucracy."
+    },
+    {
+     "headline": "China passes cross-border corruption law to pursue officials who flee overseas (Reuters, Nikkei Asia)",
+     "sentiment": 0,
+     "why": "Foreign coverage sees the anti-graft drive extending beyond China's borders."
+    },
+    {
+     "headline": "Midterm results spark AI regulation anxiety and a US stock plunge (China edition; 'Why did US stocks crash' on Baidu)",
+     "sentiment": -1,
+     "why": "Both the state narrative and domestic users are tracking the US sell-off, with Zhihu asking how big the impact of a Democratic 'super AI ban' will be."
+    },
+    {
+     "headline": "Xi Jinping holds talks with Gabon's President Nguema; joint statement on a China-Gabon community of shared future (pinned on Baidu)",
+     "sentiment": 0,
+     "why": "Official messaging stresses diplomacy with Africa."
+    },
+    {
+     "headline": "Iranian official says Chinese ships get a free pass through the Strait of Hormuz (SCMP)",
+     "sentiment": 1,
+     "why": "Foreign coverage suggests China's energy imports are partly shielded from the Hormuz disruption."
+    }
+   ]
+  }
+ ],
+ "themes": [
+  {
+   "key": "war",
+   "intensity": 9,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "The Iran war runs through oil and LNG prices that set Singapore's electricity and fuel costs, through shipping risk on routes that feed its port, and now through US naval movements staging via Singapore.",
+   "evidence": "Trump says an Iran war resumption decision is coming 'soon' after meeting his security team; USS Theodore Roosevelt called at Singapore before becoming the third US carrier group in the Middle East; a Gulf tanker was attacked and one seafarer killed; Israel's army reportedly prepares for possible renewed war in Lebanon. Against that, the US and Iran are reported to be edging closer to a deal, Vance blamed the midterm loss on the Iran war, and Putin confirmed Russia-US-Ukraine talks on Nov 10."
+  },
+  {
+   "key": "regional_flashpoint",
+   "intensity": 7,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "South China Sea and Taiwan Strait tensions would hit Singapore through sea lanes, chip supply chains and regional market sentiment.",
+   "evidence": "Taiwan tracked 17 Chinese ships and 3 military aircraft; the Philippines is set to buy 60 BrahMos missiles from India and expects a Democratic Congress to sustain US military aid; a Macronix chair says Taiwan Strait risks persist to 2027; The Diplomat on China's naval-air reach offsetting its Malacca dilemma."
+  },
+  {
+   "key": "oil_energy",
+   "intensity": 8,
+   "proximity": 4,
+   "trend": "easing",
+   "how_it_reaches_sg": "About 95% of Singapore's electricity comes from imported gas, including LNG, so oil and LNG prices pass into power tariffs, fuel and bunker costs.",
+   "evidence": "Brent 97.76 (-0.5% 1d, -16.9% 5d), the biggest weekly drop since 2020 on de-escalation hopes; Asian fuel oil benchmarks and bunker prices fell; OPEC output is near pre-war levels. But the IEA says the Iran war threatens a record annual drop in global LNG supply, Hormuz tanker crossings slipped to their lowest in over two months, and The Times says Hormuz disruption will keep prices high."
+  },
+  {
+   "key": "food",
+   "intensity": 7,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "Singapore imports over 90% of its food, so regional rice prices and El Nino harvest losses pass into grocery and hawker prices.",
+   "evidence": "Rough rice 18.29 (+2.1% 1d, +4.9% 5d, z +1.9); India may reintroduce broken rice export curbs; El Nino delaying rice planting in Malaysia and threatening Brazil's soybeans; Philippines allocates $123m for El Nino response; Thai CPI at a near four-year high of 3.9%. Easing the picture, the FAO food price index fell 1.2% in October on cheaper grains, dairy and meat."
+  },
+  {
+   "key": "environment",
+   "intensity": 7,
+   "proximity": 3,
+   "trend": "easing",
+   "how_it_reaches_sg": "Transboundary haze from Indonesian fires drives Singapore's air quality, and El Nino brings drier months and flood or heat extremes.",
+   "evidence": "PSI 24h 52-58 across regions; Singapore ends most haze measures after two months, described by CNA as its worst haze since 2015; the new haze law extends liability to supply chains; Indonesia's wildfire emissions surged; forecasts of a record or 'super' El Nino; NEA warned motorists of flash flood risk in northern Singapore."
+  },
+  {
+   "key": "migration",
+   "intensity": 4,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "Regional displacement reaches Singapore through instability in Myanmar and Rohingya movements by sea to Malaysia and Indonesia, not mass arrivals.",
+   "evidence": "Bangladesh rescues Rohingya in a border gun battle and frees 57 trafficking hostages; Rohingya face new challenges in Malaysia; EU releases €16m for Rohingya refugees; UNHCR says 90 million displaced people are at risk from climate threats; Sudan's displaced risk losing shelter."
+  },
+  {
+   "key": "financial",
+   "intensity": 9,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "Singaporeans hold STI stocks, REITs and US tech through brokerages and funds, and stress in AI-linked credit spreads to regional banks, hedge funds and wealthy investors.",
+   "evidence": "US stocks steadied (S&P 500 +0.3%, Nasdaq +1.1%, chips +4.2%) but are down 2.7-12.1% over five days, VIX 25.64 (z +4.1); Kospi fell over 6% and the Nikkei 6%; Singapore shares fell more than 2%; SoftBank credit risk hit a four-year high, CoreWeave bond yields topped 16% and SpaceX default protection stays elevated; Zetrix AI sukuk downgraded to default; Asian hedge funds and rich investors face big losses."
+  },
+  {
+   "key": "pandemic",
+   "intensity": 8,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "As a travel hub, Singapore is exposed to imported cases, and bird flu in poultry can affect egg and chicken supply and prices.",
+   "evidence": "US reports its first bird-flu death of 2026 in Washington State; H5N1 outbreaks in poultry in Mexico, Washington, Oregon, the UK and South Korea, and in a wild goose in Germany; Wisconsin reports a measles infant death as US cases pass 5,000 in 45 states; flu infections in South Korea rose for a second straight week."
+  },
+  {
+   "key": "shipping",
+   "intensity": 7,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "Singapore's trade is over 3x GDP and it is a top transshipment and bunkering port, so Gulf and Red Sea disruption and freight rates feed directly into its port activity and import costs.",
+   "evidence": "Hormuz tanker crossings at their lowest in over two months and shuttle voyages boosting tanker spot rates; a tanker was attacked in the Gulf; Ukraine war-risk insurance at 10 times WWII convoy levels; Maersk raised its 2026 forecast as freight rates rose 46%; French ports disrupted while container rates edge lower."
+  }
+ ],
+ "markets": {
+  "mood": -3,
+  "mood_word": "shaken",
+  "summary": "Wall Street paused its AI rout on Friday: the Nasdaq rose 1.1% and chips 4.2% after strong US jobs data, but the Nasdaq still posted a fourth straight weekly fall and the S&P 500 is down 2.7% over five days with the VIX at 25.6. Asia took the brunt earlier, with the Kospi down over 6% and the Nikkei 6% below 60,000, and Singapore shares down more than 2% as tech stocks slid. Credit stress is spreading through AI borrowers such as SoftBank, CoreWeave and SpaceX, while Brent had its biggest weekly drop since 2020 and October payrolls revived bets on a December rate hike.",
+  "top_stories": [
+   {
+    "headline": "Nasdaq rebounds 1.1% but posts fourth straight weekly decline after a US$2.5 trillion AI rout",
+    "sentiment": -1,
+    "why": "Dip buyers stepped in, but fears of tougher AI regulation from a Democratic Congress still weigh on tech."
+   },
+   {
+    "headline": "Kospi falls over 6% in another 'Black Friday'; Nikkei drops 6% below 60,000",
+    "sentiment": -2,
+    "why": "Asia's chip-heavy markets bore the sharpest losses, prompting stopgap measures from Korean officials."
+   },
+   {
+    "headline": "SoftBank credit risk hits a four-year high; CoreWeave bond yield tops 16%",
+    "sentiment": -2,
+    "why": "The equity sell-off is turning into credit stress for heavily indebted AI infrastructure borrowers."
+   },
+   {
+    "headline": "US payrolls jump 165,000 in October, unemployment falls to 4.1%",
+    "sentiment": 0,
+    "why": "Strong jobs data steadied stocks and lifted the dollar, but revived expectations of a December Fed rate hike."
+   },
+   {
+    "headline": "Brent set for its biggest weekly loss since 2020 on Iran de-escalation hopes",
+    "sentiment": 1,
+    "why": "Cheaper oil eases inflation and fuel-cost pressure, even as Qantas still raises fares over fuel costs."
+   }
+  ],
+  "sg_investor_note": "Ordinary Singapore investors with US tech or regional chip exposure have taken a sharp hit this week, and local tech stocks and the wider market fell over 2% as the rout spread, while OCBC reports wealth clients turning defensive. Bank earnings such as OCBC's record operating profit and higher REIT payouts offer some cushion, and CPF and SSB balances don't move with prices."
+ },
+ "bottom_line": "A Singaporean is touched mostly through portfolios today: the AI sell-off paused on Wall Street but hit Asian and Singapore stocks hard, and credit stress is spreading among AI borrowers. Energy stays the closest everyday risk, though oil fell almost 17% this week on Iran peace hopes, and the haze has eased enough for NEA to end masks and shelters.",
+ "watch_next": [
+  "Trump's decision on resuming the Iran war, and the third US carrier group's arrival in the Gulf after its Singapore stop",
+  "Whether the Nov 10 Russia-US-Ukraine talks in Abu Dhabi and US-Iran deal reports hold Brent below 100",
+  "Whether credit stress at SoftBank, CoreWeave and SpaceX spreads to Asian banks, REITs and the STI when markets reopen",
+  "Rice prices and any Indian broken-rice export curbs as El Nino delays regional planting",
+  "PSI readings after haze measures end Nov 7, with drier El Nino months ahead"
+ ]
+}
