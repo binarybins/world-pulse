@@ -1,0 +1,218 @@
+{
+  "regions": [
+    {
+      "region": "singapore",
+      "mood": -1,
+      "mood_word": "reflective",
+      "summary": "Local coverage is in a post-haze, post-sell-off mood: CNA looks back on Singapore's worst haze since 2015 and its lessons, while a law change would fine errant firms up to $20m and block their access to financial services. Everyday irritants dominate the Straits Times feed (a Doctor Anywhere data breach, a Grab autonomous vehicle near-miss in Punggol, a bus driver threatened, scam and gambling-mule arrests, a tough graduate job market), offset by Rena Lee's election to the world's top court. The tech rout reaches Singapore through the STI's 2.2% fall on Friday and analysts warning of a tough 2027 for local banks.",
+      "top_stories": [
+        {
+          "headline": "Singapore's worst haze since 2015: what went right, and what are the lessons? (CNA)",
+          "sentiment": 0,
+          "why": "The haze episode is being reviewed now that most mitigation measures have ended, with PSI back to 54-74."
+        },
+        {
+          "headline": "Errant firms face $20m fine and blocked financial services under changes to Singapore's haze law (The Straits Times)",
+          "sentiment": 1,
+          "why": "Singapore is widening its tools against companies linked to transboundary fires after weeks of haze."
+        },
+        {
+          "headline": "After years of robust growth, a tough 2027 ahead for Singapore banks: analysts (CNA)",
+          "sentiment": -1,
+          "why": "Banks dominate the STI and many retail portfolios, so a weaker outlook touches ordinary investors."
+        },
+        {
+          "headline": "Doctor Anywhere hit by data breach; Grab AV on trial in Punggol nearly hits girl, LTA probes (The Straits Times)",
+          "sentiment": -1,
+          "why": "Two incidents test trust in local digital health and autonomous transport, with LTA directing Grab to narrow testing."
+        },
+        {
+          "headline": "Rena Lee's historic election to the world's top court a milestone for Singapore, say observers (The Straits Times)",
+          "sentiment": 1,
+          "why": "A Singaporean on the International Court of Justice raises the country's standing in international law."
+        }
+      ]
+    },
+    {
+      "region": "world",
+      "mood": -3,
+      "mood_word": "volatile",
+      "summary": "US politics is reshaping after the Democrats' midterm sweep, with Trump elevating Stephen Miller to chief of staff while the US confirms new strikes on Iran's Qeshm island and Iran says Hormuz stays shut until the US accepts its terms. Violence runs through the rest of the feed: six dead in a Krakow mass shooting, over 50 killed in one of the deadliest 24 hours of Yemen's war, and Kyiv hit by blackouts and water shortages after Russian strikes on the grid. Political instability spreads to Israel, where the president tapped an opposition candidate rather than Netanyahu, Paraguay, whose president was impeached, and New Zealand's knife-edge election.",
+      "top_stories": [
+        {
+          "headline": "Trump confirms new US strikes on Iran's Qeshm island as mediators try to prevent escalation (Al Jazeera)",
+          "sentiment": -2,
+          "why": "Renewed US strikes and Iranian threats of 'devastating' retaliation reverse last week's de-escalation hopes around Hormuz."
+        },
+        {
+          "headline": "Trump elevates hardliner Stephen Miller as chief of staff after US midterms defeat (The Straits Times)",
+          "sentiment": -1,
+          "why": "A harder-line White House facing a Democratic Congress points to more confrontational US policy."
+        },
+        {
+          "headline": "More than 50 killed in Yemen in one of the deadliest 24 hours of the war (The New York Times)",
+          "sentiment": -2,
+          "why": "The Houthis report air strikes near Sanaa, adding to the Middle East conflict near Red Sea shipping lanes."
+        },
+        {
+          "headline": "Blackouts and water shortages in Kyiv after Russia strikes Ukraine's energy grid (The Guardian)",
+          "sentiment": -2,
+          "why": "Attacks on energy infrastructure ahead of winter come even as Russia sends a high-level delegation to talks."
+        },
+        {
+          "headline": "Israel's president taps opposition candidate, not Netanyahu, to form a government (NPR)",
+          "sentiment": 0,
+          "why": "A possible change of Israeli government could alter the course of the region's wars."
+        }
+      ]
+    },
+    {
+      "region": "china",
+      "mood": -1,
+      "mood_word": "wintry",
+      "summary": "On the domestic hot lists the pinned item is Xi casting his vote in local people's congress elections, while users click on heavy snowstorms across eight provinces, school timetable changes, a 1,000-table hotpot queue in Beijing and worries about AI in job interviews and a DeepSeek outage. The China edition of Google News (state narrative) stresses the elections, the World Media Summit and foreign firms crowding into the import expo, and reports Iran lifting missile range limits and Russia warning against European drills. In foreign and domestic lenses alike, the Nvidia chip standoff is visible: Zhihu discusses some 600,000 Nvidia chips stuck in Hong Kong, Toutiao asks why the US frets that China won't buy Nvidia chips, and Google Trends SG shows US claims about Nvidia's Huang and an alleged Chinese spy.",
+      "top_stories": [
+        {
+          "headline": "Xi casts a solemn vote as Beijing district and township people's congress elections are held (Baidu pinned; Xinjing Bao)",
+          "sentiment": 0,
+          "why": "Official messaging leads both the hot list and the state news edition."
+        },
+        {
+          "headline": "Heavy to blizzard snow in 8 provinces; Harbin orders main roads cleared within 72 hours (Baidu, Toutiao)",
+          "sentiment": -1,
+          "why": "Early winter storms are disrupting daily life in the north, with Urumqi denying rumours of school closures."
+        },
+        {
+          "headline": "Why is the US anxious that China won't buy Nvidia chips? / ~600,000 Nvidia chips reportedly stuck in Hong Kong (Toutiao, Zhihu)",
+          "sentiment": -1,
+          "why": "Domestic users frame the chip dispute as US pressure, against the backdrop of continuing US-China trade talks."
+        },
+        {
+          "headline": "US stocks suffer 'Black Thursday' as SOX falls over 12% and crude jumps over 3%: what next? (Zhihu)",
+          "sentiment": -1,
+          "why": "The global AI sell-off is a live topic among Chinese users, alongside reports Micron may pause a $4.5bn memory expansion."
+        },
+        {
+          "headline": "Global medical device giants crowd into the import expo with debut products (Eastmoney, China Google News)",
+          "sentiment": 1,
+          "why": "The state narrative emphasises foreign companies doubling down on the Chinese market."
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "key": "war",
+      "intensity": 9,
+      "proximity": 3,
+      "trend": "rising",
+      "how_it_reaches_sg": "The Iran war reaches Singapore through oil and LNG prices for its gas-fired power, freight and insurance costs on Gulf routes, and US naval movements through the region; Ukraine and Yemen add to global energy and shipping strain.",
+      "evidence": "Trump confirms new US strikes on Iran's Qeshm island as mediators try to prevent escalation; Iran warns of a 'devastating' response and says its forces are 'stronger' than at the start of the war; state media say the Revolutionary Guards lifted missile range limits; a Gulf tanker was attacked, killing a seafarer; over 50 killed in Yemen in 24 hours; Russian strikes cause blackouts in Kyiv; Australia presses Trump to de-escalate."
+    },
+    {
+      "key": "regional_flashpoint",
+      "intensity": 7,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "South China Sea and Taiwan Strait tensions would threaten the sea lanes and regional trade Singapore depends on; for now the channel is diplomatic and market sentiment.",
+      "evidence": "Manila weighs a second South China Sea legal case against Beijing and is in final-stage talks for an $800m BrahMos missile purchase from India; Beijing tells the Quad not to rake up the South China Sea; a US carrier group left the South China Sea to prioritise the Iran buildup; Hegseth and Admiral Paparo may soon visit China; IPAC calls Taiwan Strait peace a priority."
+    },
+    {
+      "key": "oil_energy",
+      "intensity": 8,
+      "proximity": 4,
+      "trend": "steady",
+      "how_it_reaches_sg": "About 95% of Singapore's electricity comes from imported gas including LNG, so Hormuz disruption and LNG tightness feed through to tariffs and fuel and transport costs.",
+      "evidence": "Brent 98.32 (flat 1d, -16.4% 5d) as of Friday, but headlines report oil up 2% on US strikes on Iran; Iran says Hormuz will stay closed until the US accepts its terms, and two tankers hit mines near the strait; warnings of a global LNG supply crunch this winter; against that, OPEC output nears pre-war levels, a Qatari plan could reopen Hormuz, and some oil and LNG tankers exited Hormuz for Pakistan and China."
+    },
+    {
+      "key": "food",
+      "intensity": 7,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "Singapore imports over 90% of its food, so rice export curbs and El Nino crop damage in the region show up in local prices.",
+      "evidence": "Rough rice 17.84 (-0.4% 1d, +2.4% 5d, z +1.5); India may reimpose broken rice export restrictions as prices cross $360/t; Vietnam implements new rice export rules; El Nino keeps Indonesia's food prices climbing and threatens Fiji sugarcane; the FAO index fell 1.2% in October but is up 5.9% year on year, with sugar up 6.6%."
+    },
+    {
+      "key": "environment",
+      "intensity": 6,
+      "proximity": 3,
+      "trend": "easing",
+      "how_it_reaches_sg": "Transboundary haze from Indonesian fires affects Singapore's air quality directly; El Nino raises the risk of renewed fires and heat.",
+      "evidence": "PSI 24h 54-74 across regions; Singapore has ended most haze mitigation measures and coverage has turned to lessons from the worst haze since 2015; the haze law is being tightened and Singapore will ratify the ASEAN haze centre agreement; Indonesia records over 400,000 respiratory infections after three months of haze; warnings of a super El Nino and drought drying the Danube."
+    },
+    {
+      "key": "migration",
+      "intensity": 4,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "Displacement reaches Singapore mainly through regional instability, such as Rohingya movements by sea around Myanmar, Bangladesh and Malaysia, not through arrivals.",
+      "evidence": "Floods hit 70,000 tents of displaced people in Gaza, with 350,000 needing shelter; Rohingya still struggle to belong in Malaysia; the EU provides €16m for the Rohingya crisis and the ICJ rules on Myanmar's genocide case on Nov 19; Sudanese refugees face limits on 'voluntary return'."
+    },
+    {
+      "key": "financial",
+      "intensity": 9,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "Singaporeans hold STI banks, REITs, regional equities and US tech through CPF-linked and private portfolios, so a global AI-led sell-off and a weaker bank outlook hit savings directly.",
+      "evidence": "STI 5179 (-2.2% 1d, -3.7% 5d, z -2.6); S&P 500 -2.7% and SOX -12.1% over five days despite Friday's rebound; VIX 25.64 (z +4.1); Nasdaq posts a fourth straight weekly fall; the Nikkei is in a bear market and Jakarta lost $6.5bn; analysts see a tough 2027 for Singapore banks; Tesla and SpaceX shed about US$460bn; Binance lost US$6.3bn in a record hack; a Malaysian AI sukuk was downgraded to default."
+    },
+    {
+      "key": "pandemic",
+      "intensity": 8,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "Outbreaks reach Singapore through travel and its air hub, and bird flu through poultry imports and prices.",
+      "evidence": "WHO reports Bundibugyo Ebola in DR Congo, Kenya and Nigeria, with Africa CDC funding Uganda's preparedness and Libya issuing traveller warnings; bird flu spreads again in Germany and threatens Australian poultry; Wisconsin reports a measles infant death with US cases above 5,000; mpox outbreak in Anchorage; an Air Force flu outbreak prompts mandatory shots."
+    },
+    {
+      "key": "shipping",
+      "intensity": 7,
+      "proximity": 3,
+      "trend": "rising",
+      "how_it_reaches_sg": "As a top transshipment and bunkering port, Singapore feels Gulf and Red Sea disruption through freight rates, rerouting and fuel costs.",
+      "evidence": "Iran's navy says two tankers hit mines and caught fire near the Strait of Hormuz, and a Gulf tanker attack killed a seafarer; Iran says Hormuz stays closed until the US accepts its terms; soaring freight rates widen crude discounts for US refiners; a large US warship docked in Singapore on its way to the Middle East."
+    }
+  ],
+  "markets": {
+    "mood": -3,
+    "mood_word": "bruised",
+    "summary": "Markets head into the weekend after a damaging week: the Nasdaq rebounded 1.1% on Friday but posted a fourth straight weekly decline, the S&P 500 is down 2.7% over five days and semiconductors 12.1%, with the VIX at 25.6. Asia took the heavier hit on Friday, with the STI down 2.2%, the Nikkei in a technical bear market and Jakarta losing $6.5bn, as fears of tighter AI and data-centre scrutiny after the Democrats' sweep spread. Weekend headlines of renewed US strikes on Iran and oil up about 2% add a fresh risk for Monday's open.",
+    "top_stories": [
+      {
+        "headline": "Wall Street fear gauge soars as 'steamroller' shows up for the AI trade; Nasdaq 100 fell 6.4%, erasing US$2.5 trillion (The Straits Times)",
+        "sentiment": -2,
+        "why": "The AI sell-off after the midterms is the dominant force across global equities."
+      },
+      {
+        "headline": "Nasdaq rebounds but posts fourth straight weekly decline (The Straits Times)",
+        "sentiment": -1,
+        "why": "Friday's bounce, helped by chips up 4.2%, did not undo a losing week."
+      },
+      {
+        "headline": "Singapore stocks tumble 117 points as global tech rout hits STI (BusinessToday Malaysia)",
+        "sentiment": -2,
+        "why": "The STI fell 2.2% on Friday and analysts warn of a tough 2027 for Singapore banks."
+      },
+      {
+        "headline": "Anthropic IPO meets AI backlash after midterms show stinging rebuke of data centers (CNBC)",
+        "sentiment": -1,
+        "why": "Political backlash against data centres is now weighing on AI listings and valuations."
+      },
+      {
+        "headline": "Real estate stocks gain as the Blue Wave sends Treasury yields lower (TradingView)",
+        "sentiment": 1,
+        "why": "Lower yields support REITs, though the US 10-year is still 4.86%."
+      }
+    ],
+    "sg_investor_note": "STI holders, especially in local banks, felt the AI rout on Friday, and US tech and chip exposures are down sharply over the week; REITs have a little support from lower Treasury yields. CPF and SSB balances do not move with these prices."
+  },
+  "bottom_line": "A Singaporean is still touched mostly through portfolios and the energy bill: the AI sell-off hit the STI and local banks on Friday, and weekend US strikes on Iran with tankers hitting mines near Hormuz threaten last week's oil relief. The haze has largely cleared, so daily life is less directly affected than a week ago.",
+  "watch_next": [
+    "Brent and Asian LNG prices at Monday's open after US strikes on Qeshm and tanker mine hits near Hormuz",
+    "Whether the Qatari plan to reopen Hormuz in exchange for nuclear inspections gains traction or Iran retaliates",
+    "STI and Singapore bank shares on Monday as the AI sell-off and bank outlook play out",
+    "NEA PSI readings and hotspot counts in Sumatra and Kalimantan as El Nino strengthens",
+    "India's decision on reimposing broken rice export curbs"
+  ]
+}
