@@ -1,0 +1,218 @@
+{
+  "regions": [
+    {
+      "region": "singapore",
+      "mood": -1,
+      "mood_word": "sobering",
+      "summary": "The haze has moved from health story to bill: experts estimate the 2026 episode cost Singapore $2.32 billion, up 4% on 2015, as a tougher haze law with $20m fines is debated and PSI sits at a moderate 54-61. A Business Times report that US intelligence says China recruited an executive at a Singapore data centre firm to spy on Nvidia CEO Jensen Huang puts Singapore inside the week's biggest market story. Locally, DBS, OCBC and UOB fell after Q3 results, analysts see a tough 2027 for banks, and ComfortDelGro halted AV U-turn testing in Punggol after a near miss, alongside 195 arrests in islandwide vice raids.",
+      "top_stories": [
+        {
+          "headline": "Haze in 2026 estimated to cost Singapore $2.32 billion, up 4% from 2015: experts (The Straits Times)",
+          "sentiment": -1,
+          "why": "Puts a price on the worst haze since 2015 and frames the case for the stiffer haze law."
+        },
+        {
+          "headline": "China recruited exec at Singapore data centre firm to spy on Nvidia CEO Jensen Huang: US intelligence (The Business Times)",
+          "sentiment": -2,
+          "why": "Links a Singapore firm to a US-China security case that is also weighing on chip stocks and Asian markets."
+        },
+        {
+          "headline": "DBS, OCBC, UOB shares drop after Q3 results; analysts see a tough 2027 for Singapore banks (The Straits Times, CNA)",
+          "sentiment": -1,
+          "why": "The three banks anchor the STI and many retail portfolios, so a de-rating reaches ordinary investors directly."
+        },
+        {
+          "headline": "Errant firms face $20m fine, blocked financial services under changes to Singapore's haze law (The Straits Times)",
+          "sentiment": 1,
+          "why": "Singapore is widening its tools against companies behind transboundary fires."
+        },
+        {
+          "headline": "ComfortDelGro to stop U-turn testing for AVs at Punggol junction after near miss; LTA investigating (The Straits Times)",
+          "sentiment": -1,
+          "why": "A second operator scales back autonomous-vehicle trials after the Nov 5 near miss with a girl."
+        }
+      ]
+    },
+    {
+      "region": "world",
+      "mood": -3,
+      "mood_word": "tense",
+      "summary": "The US–Iran standoff stays dangerous despite Trump calling a return to war 'highly unlikely' if talks progress: Iran says three tankers struck mines and caught fire in the Strait of Hormuz, explosions were reported on Qeshm Island, and the IRGC says mines are ready. Elsewhere a terrorism probe follows the Krakow mass shooting, more than 50 were killed in Yemen in 24 hours, hacked Russian data suggests about 400,000 war deaths, and Israel's president tapped Eisenkot to form a government. In Washington, post-midterm fallout continues, with Democrats weighing Hegseth's impeachment and Stephen Miller taking over as chief of staff.",
+      "top_stories": [
+        {
+          "headline": "Three oil tankers strike mines and catch fire in the Strait of Hormuz; IRGC warns mines are ready (Bernama, Maritime Executive, CGTN)",
+          "sentiment": -2,
+          "why": "Direct damage to shipping in the main Gulf oil chokepoint keeps energy supply risk live even as prices fall."
+        },
+        {
+          "headline": "Trump says resumption of war with Iran 'highly unlikely' if talks progress, but warns he could still strike (The Straits Times, CNBC)",
+          "sentiment": 1,
+          "why": "A de-escalation signal, offset by Iran threatening to 'rain down hell' if the US escalates."
+        },
+        {
+          "headline": "Poland mourns victims of Krakow mass shooting as terrorism probe launched (CBS News, CNA)",
+          "sentiment": -2,
+          "why": "A deadly attack, which a Zhihu thread links to far-right ideology, has shaken Poland's sense of security."
+        },
+        {
+          "headline": "Hacked records suggest about 400,000 Russians killed in the war on Ukraine (The Straits Times)",
+          "sentiment": -1,
+          "why": "Leaked data points to a far heavier toll than acknowledged, as Ukraine strikes a key bridge to occupied regions."
+        },
+        {
+          "headline": "More than 50 killed in Yemen in one of the deadliest 24 hours of the war (The New York Times)",
+          "sentiment": -2,
+          "why": "Escalation in Yemen comes alongside Houthi missiles intercepted over Riyadh, keeping Red Sea risk elevated."
+        }
+      ]
+    },
+    {
+      "region": "china",
+      "mood": -1,
+      "mood_word": "guarded",
+      "summary": "On the domestic hot lists, Baidu's pinned item praises the five-year plan, while users click on a more-than-16% weekly plunge in oil prices, a cold wave with drops above 14°C, Dalian Yingbo's first Super League title and a Toutiao item on 76 million yuan of Nvidia goods going missing. The China edition of Google News (state media lens) leads with the CIIE trade fair, Fifth Plenum study tours and stock-buyback relending as a market stabiliser, and reports the Hormuz tanker mine strikes and Iran blasts. In foreign coverage, US intelligence says China recruited a Singapore data centre executive to spy on Jensen Huang, and Chinese state media warn the Quad on the South China Sea.",
+      "top_stories": [
+        {
+          "headline": "US intelligence: China recruited an exec at a Singapore data centre firm to spy on Nvidia's Jensen Huang; Nvidia opens probe (foreign coverage: Business Times, NYT)",
+          "sentiment": -2,
+          "why": "A spying allegation that sharpens US-China tech tension and hit Nvidia's market value."
+        },
+        {
+          "headline": "Oil prices plunge more than 16% in a week (domestic hot list: Baidu)",
+          "sentiment": 1,
+          "why": "Chinese users are tracking cheaper fuel as Brent posts its biggest weekly drop since 2020."
+        },
+        {
+          "headline": "Cold wave blue alert: temperatures in parts of 10 provinces including Hubei, Anhui and Jiangsu could fall over 14°C (state media lens and Baidu)",
+          "sentiment": -1,
+          "why": "A sharp early-winter cold snap, with Qinhuangdao residents reporting the heaviest snow in 20 years."
+        },
+        {
+          "headline": "Studying the spirit of the Fifth Plenum; CIIE showcases advanced manufacturing (state media lens: CCTV, Xinhua)",
+          "sentiment": 1,
+          "why": "Official messaging stresses planning, openness and foreign firms' commitment to China."
+        },
+        {
+          "headline": "Fire at a building in Taiyuan, Shanxi kills 5 (state media lens: People's Daily)",
+          "sentiment": -1,
+          "why": "A deadly domestic accident reported by state media."
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "key": "war",
+      "intensity": 9,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "The US–Iran conflict reaches Singapore through oil and LNG prices, Gulf shipping and the market sell-off; Ukraine and Yemen add to global risk sentiment.",
+      "evidence": "Trump calls renewed Iran war 'highly unlikely' if talks progress but keeps the strike option; Iran threatens to 'rain down hell'; Israel's defence minister says 'mission not complete'; over 50 killed in Yemen in 24h; hacked data suggests ~400,000 Russian war deaths."
+    },
+    {
+      "key": "regional_flashpoint",
+      "intensity": 7,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "South China Sea and Taiwan Strait tension would hit Singapore through sea lanes, regional trade and ASEAN cohesion; for now it shows only as rhetoric.",
+      "evidence": "Philippines urges its officials to cool China rhetoric ahead of the ASEAN summit; Global Times dismisses a possible second Manila legal case; Chinese state media warn the Quad; Taiwan receives its second batch of new F-16s (Toutiao)."
+    },
+    {
+      "key": "oil_energy",
+      "intensity": 8,
+      "proximity": 4,
+      "trend": "steady",
+      "how_it_reaches_sg": "About 95% of Singapore's electricity comes from imported gas, often oil-linked, so Hormuz disruption feeds through to tariffs, fuel and transport costs.",
+      "evidence": "Brent 98.32, down 16.4% over 5 days (largest weekly drop since 2020); Iran says three tankers struck mines and caught fire in Hormuz; IRGC says the strait is under its control; Iraq reaches understandings with the US for Hormuz exports; Bangladesh energy crisis."
+    },
+    {
+      "key": "food",
+      "intensity": 7,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "Singapore imports over 90% of its food, so Asian rice prices and El Niño harvest damage show up in grocery and hawker costs.",
+      "evidence": "Rough rice 18.25, +4.7% over 5 days (z +1.9); 'El Niño brings rice price record in Asia' (News24); FAO says world food prices dipped in October but are higher than a year ago; Sudan bread shortages and famine warnings."
+    },
+    {
+      "key": "environment",
+      "intensity": 6,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "Transboundary haze from Indonesian fires reaches Singapore's air directly; the 2026 episode is now being counted in economic cost and new legislation.",
+      "evidence": "PSI 54-61 across regions (moderate); 2026 haze cost estimated at $2.32b, above 2015; haze law to allow $20m fines; free mask distribution ended with no queues; Kalimantan wildfire response continues after a helicopter crash; Queensland heatwave."
+    },
+    {
+      "key": "migration",
+      "intensity": 4,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "Singapore is not a Refugee Convention party, so displacement reaches it through regional instability, such as the Rohingya crisis in the Bay of Bengal, not arrivals.",
+      "evidence": "Bangladesh calls the Rohingya crisis a security threat and talks with Myanmar and the Arakan Army; Canary Islands' El Hierro declares a migrant emergency; Gaza tents flooded; Uyghur refugees in Thailand under threat."
+    },
+    {
+      "key": "financial",
+      "intensity": 9,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "The AI-led global sell-off hits the STI, bank shares and regional markets that Singapore investors hold, and analysts warn of a tougher 2027 for local banks.",
+      "evidence": "VIX 25.64 (z +4.1); S&P 500 -2.7% and semiconductors -12.1% over 5 days; STI -3.7% over 5 days (z -2.6); Nikkei enters a bear market; KOSPI near losing 5,000; Nvidia probe adds pressure; Gopinath warns of a $1 trillion AI correction and US recession risk; Binance US$6.3b hack."
+    },
+    {
+      "key": "pandemic",
+      "intensity": 8,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "Outbreaks reach Singapore mainly through travel and imported cases; none in today's inputs is in the region.",
+      "evidence": "US measles epidemic with a Wisconsin death, the third US death this week; Mexico measles outbreak at 50 deaths; unusually early US flu season; mpox advisory in Anchorage; H5N1 preparedness concerns in Europe."
+    },
+    {
+      "key": "shipping",
+      "intensity": 7,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "As a top transshipment and bunkering port on the Strait of Malacca, Singapore feels Gulf and Red Sea disruption in freight costs, rerouting and port volumes.",
+      "evidence": "Tankers hit mines and burn in Hormuz; ship casualties mount as the US and Iran set vessels alight (TradeWinds); Greece condemns Houthi attacks on Red Sea shipping; offsetting this, Evergreen returns to the Suez Canal after nearly three years; Maersk shares fall on weak guidance."
+    }
+  ],
+  "markets": {
+    "mood": -3,
+    "mood_word": "bruised",
+    "summary": "Markets head into the week damaged by the AI sell-off that followed the US midterms: semiconductors are down 12.1% over five days despite a 4.2% Friday bounce, the VIX is at 25.6 and the STI fell 2.2% on Friday on bank weakness. The Nvidia board's probe into Jensen Huang over a Chinese spying case has Bloomberg warning of pressure on Asian markets, with Japan's Nikkei in a bear market and Korea's KOSPI near losing 5,000. Hong Kong is the outlier, up 5.1% on the week, and Brent's 16.4% weekly plunge eases one input-cost worry.",
+    "top_stories": [
+      {
+        "headline": "Asian markets at risk of pressure on Nvidia probe; Nvidia worth $1.3 trillion less after fifth straight losing week (Bloomberg, Google Trends SG)",
+        "sentiment": -2,
+        "why": "The world's bellwether AI stock now carries a governance and China-security overhang on top of the AI sell-off."
+      },
+      {
+        "headline": "DBS, OCBC, UOB's big sell-off: Q3 numbers or broader de-rating? (The Business Times)",
+        "sentiment": -2,
+        "why": "The banks drove the STI's 2.2% Friday drop and 3.7% weekly fall, with analysts warning of a tougher 2027."
+      },
+      {
+        "headline": "Japan's Nikkei enters bear market as AI sell-off deepens; KOSPI on brink of losing 5,000 (The Edge Malaysia, BigGo Finance)",
+        "sentiment": -2,
+        "why": "The AI rout is spreading through Asia's most chip-heavy markets, with heavy foreign selling in Korea."
+      },
+      {
+        "headline": "Brent records its largest weekly drop since 2020 (巴士的報, investingLive)",
+        "sentiment": 1,
+        "why": "Oil fell about 16% on the week, easing inflation and energy-cost pressure."
+      },
+      {
+        "headline": "Hang Seng jumps to 24,481.86 in its best week since March; 'AI slump revives Asia's forgotten trades from China to India' (BBN Times, The Straits Times)",
+        "sentiment": 1,
+        "why": "Money is rotating toward cheaper markets with less AI exposure, though the Hang Seng slipped 1.3% on Friday."
+      }
+    ],
+    "sg_investor_note": "STI-heavy portfolios are exposed through the three local banks, which led last week's fall, while S-REITs have held up on positive rental reversions; US tech and regional chip-linked holdings carry the most volatility from the AI sell-off and the Nvidia probe. CPF and SSB balances don't move with these prices."
+  },
+  "bottom_line": "A Singaporean is touched today mainly through money: the AI-led sell-off has pulled the STI and local bank shares down, while the tankers hit by mines in Hormuz keep energy risk real even as oil posts its biggest weekly fall since 2020. The haze has eased to moderate PSI, but its $2.32 billion cost and the tougher haze law keep it in the local news, and the Nvidia spying case now involves a Singapore data centre firm.",
+  "watch_next": [
+    "Whether US–Iran talks progress or more tankers are hit in Hormuz, which would decide whether Brent's 16% drop holds and energy proximity can ease",
+    "Asian markets' reaction on Monday to Nvidia's probe of Jensen Huang, especially the STI and Singapore banks",
+    "Further detail on the Singapore data centre firm named in the US intelligence spying report",
+    "Asian rice prices as El Niño builds, after a 4.7% weekly rise in rough rice futures",
+    "PSI readings and the amended haze law's $20m fines taking effect"
+  ]
+}
