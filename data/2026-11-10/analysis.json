@@ -1,0 +1,75 @@
+{
+ "regions": [
+  {
+   "region": "singapore",
+   "mood": -1,
+   "mood_word": "uneasy",
+   "summary": "Local news is a mix of everyday worries: a basement fire forced 100 people out of Orchard Gateway, AV trials in Punggol face safety questions after two near misses, and flash-flood alerts hit Bukit Timah. Haze remains a policy story, with a tougher haze law and cost estimates above the 2015 record, while local bank shares fell after Q3 results. The seizure of the stranded 'forever cruise' ship at Singapore's port and three Singaporeans hurt in a Taiwan crash drew attention.",
+   "top_stories": [
+    {"headline": "Errant firms face $20m fine and blocked financial services under changes to Singapore's haze law", "sentiment": 1, "why": "Singapore is tightening its main legal lever against the transboundary haze that cost it an estimated $2.32 billion this year."},
+    {"headline": "DBS, OCBC, UOB shares drop after Q3 results; SATS hit by work pass concerns", "sentiment": -1, "why": "The three banks are the largest weights in the STI and in many Singaporeans' portfolios."},
+    {"headline": "ComfortDelGro stops U-turn testing for AVs at Punggol junction after near miss; LTA investigating", "sentiment": -1, "why": "Residents say they still back trials, but safety concerns could slow Singapore's autonomous vehicle rollout."},
+    {"headline": "100 people evacuated after fire breaks out at Orchard Gateway", "sentiment": -1, "why": "An electrical fire in a basement equipment room disrupted a busy Orchard Road mall."},
+    {"headline": "'Forever cruise' ship Odyssey seized at Singapore port as passengers remain in Cambodia", "sentiment": -1, "why": "A court order holds the ship off Changi, and the story was trending as far as Indonesia."}
+   ]
+  },
+  {
+   "region": "world",
+   "mood": -2,
+   "mood_word": "relieved",
+   "summary": "Trump says the US war with Iran is 'effectively over' after meeting Qatar's prime minister, and Wall Street rallied with the Dow up about 1,000 points, though Iran stands by its demands and a third US carrier is heading to the region. US politics is turbulent, with an impeachment push against Defence Secretary Hegseth and Trump again questioning midterm results. Russia, Ukraine and the US are holding talks in Abu Dhabi, while a Krakow shooting killed six.",
+   "top_stories": [
+    {"headline": "Trump calls Iran war 'effectively over' after talks with Qatar PM", "sentiment": 1, "why": "The strongest de-escalation signal yet, though Iran stands by its demands and Arab leaders are pushing to stop the war from reigniting."},
+    {"headline": "Republican Thomas Massie files articles of impeachment against Defence Secretary Pete Hegseth over the Iran war", "sentiment": -1, "why": "It tests whether Congress will assert war powers, while Trump stands by Hegseth."},
+    {"headline": "Trump veers back into claims of a rigged election, questioning midterm results", "sentiment": -1, "why": "Disputing results after Democratic gains adds to US political uncertainty that markets have already reacted to."},
+    {"headline": "Russia, Ukraine and US envoys meet in Abu Dhabi to discuss ceasefire monitoring and territory", "sentiment": 1, "why": "Three-way talks keep a Ukraine ceasefire on the table."},
+    {"headline": "Trump says FBI is 'looking into' Nvidia's Jensen Huang", "sentiment": -1, "why": "The spy claims around the world's most valuable chipmaker hit tech stocks and touch US-China relations."}
+   ]
+  },
+  {
+   "region": "china",
+   "mood": -1,
+   "mood_word": "guarded",
+   "summary": "In foreign and Singapore coverage, China extended its pause on US tariffs and port fees for two months, and October factory-gate inflation hit its fastest in nearly 4.5 years while consumer demand stayed weak. On the domestic hot lists, users clicked on Beijing's rejection of claims that the woman in the Jensen Huang affair works for China, cheaper pork, expected fuel price cuts and worries about pensions; Baidu's pinned item is party discipline. The China edition of Google News stresses public security, the party plenum and the China-Canada economic dialogue.",
+   "top_stories": [
+    {"headline": "China extends pause on US tariffs and trade curbs, including port fees on US ships, for two months", "sentiment": 1, "why": "Foreign coverage: the trade truce holds for now, lowering the risk of a trade shock to Singapore."},
+    {"headline": "China's October PPI rises at its fastest in 4.5 years while consumer demand stays under pressure", "sentiment": -1, "why": "Foreign and state-media lenses agree that factory prices are rising while households stay cautious."},
+    {"headline": "China rebuts claims that the woman in Jensen Huang's affair worked for China; responds to report on 600,000 Nvidia chips", "sentiment": -1, "why": "Domestic hot lists: the official response shows Beijing treating the Nvidia story as a US-China security dispute."},
+    {"headline": "'Pension collapse? Pressure does not mean collapse' and 'Pork is cheaper again'", "sentiment": 0, "why": "Domestic hot list (Baidu): household worries about pensions and food prices are getting attention."},
+    {"headline": "Philippine foreign ministry rebukes defence secretary over China remarks; Manila summons Chinese ambassador", "sentiment": -1, "why": "Domestic hot list (Toutiao) and foreign coverage both follow the South China Sea row with Manila."}
+   ]
+  }
+ ],
+ "themes": [
+  {"key": "war", "intensity": 8, "proximity": 3, "trend": "easing", "how_it_reaches_sg": "The US-Iran war reaches Singapore through oil and LNG prices, Gulf shipping and market swings; the USS Theodore Roosevelt group left Singapore for the Gulf.", "evidence": "Trump calls the Iran war 'effectively over' after meeting Qatar's PM, but Iran stands by its demands, the IRGC says it has lifted its 2,000 km missile range limit, and a third US carrier is heading to the region. Russia-Ukraine envoys are talking in Abu Dhabi."},
+  {"key": "regional_flashpoint", "intensity": 7, "proximity": 2, "trend": "steady", "how_it_reaches_sg": "South China Sea and Taiwan Strait tension would hit Singapore through sea lanes, regional trade and ASEAN cohesion; for now it is rhetoric and drills.", "evidence": "The Philippines summoned China's ambassador over remarks it says threatened force; Japan is supplying radar and drones to Manila; SCMP asks whether the PLA is rehearsing to keep US forces out of a Taiwan conflict."},
+  {"key": "oil_energy", "intensity": 7, "proximity": 4, "trend": "easing", "how_it_reaches_sg": "About 95% of Singapore's electricity comes from imported gas, so oil and LNG prices feed into tariffs, fuel and transport costs; SIA has cited fuel costs for its first loss since the pandemic.", "evidence": "Brent fell 6% to $92.45 (down 11.8% in 5 days) on Iran peace hopes and OPEC output at 90% of pre-war levels. Risks remain: a Saudi East-West pipeline was attacked, a tanker burned near Hormuz, and the IEA warns of a record annual drop in LNG supply."},
+  {"key": "food", "intensity": 7, "proximity": 3, "trend": "steady", "how_it_reaches_sg": "Singapore imports over 90% of its food, so Asian rice prices and El Nino harvest damage show up in grocery and hawker costs.", "evidence": "FAO food prices fell 1.2% in October but remain about 6% above a year ago; rough rice rose 2% on the day (z +1.8); the Philippines and India are preparing for El Nino drought; China's food prices are falling."},
+  {"key": "environment", "intensity": 6, "proximity": 3, "trend": "easing", "how_it_reaches_sg": "Transboundary haze from Indonesian fires reaches Singapore's air directly; El Nino adds heat and drought risk to the low-lying, import-dependent city.", "evidence": "PSI readings are 44-52 across regions and the haze subsidy scheme will be deactivated from Nov 12, but haze costs of $2.32 billion top 2015, Indonesia's fire emissions are on track for a record, and COP31 opens with leaders under pressure."},
+  {"key": "migration", "intensity": 4, "proximity": 2, "trend": "steady", "how_it_reaches_sg": "Singapore is not a Refugee Convention party, so displacement reaches it through regional instability and sea routes, such as Rohingya and Myanmar flows.", "evidence": "Rohingya refugees are trekking back to Rakhine; Thailand will admit Myanmar refugees only if their lives are threatened; at least 21 migrants died trying to reach Crete."},
+  {"key": "financial", "intensity": 8, "proximity": 3, "trend": "easing", "how_it_reaches_sg": "Global risk swings move the STI, local bank shares, S-REITs and US tech holdings that Singapore investors own.", "evidence": "VIX fell 22% to 19.9 and the S&P 500 rose 2.3% as oil slid, but the STI fell 2.2% on Nov 6 (z -2.6), banks and investors are growing wary of AI debt, CoreWeave credit prices in default risk, and Starhill Global REIT fell 3% on a tenant default."},
+  {"key": "pandemic", "intensity": 8, "proximity": 2, "trend": "steady", "how_it_reaches_sg": "Outbreaks reach Singapore mainly through travel and imported cases; mpox in Thailand is the nearest signal in today's inputs.", "evidence": "The DRC Bundibugyo Ebola outbreak tops 10,000 cases with spread reported in Kenya and Nigeria; Thailand's health ministry urges vigilance on mpox; Bangladesh dengue tops 150,000 cases; Mexico reports bird flu in poultry."},
+  {"key": "shipping", "intensity": 7, "proximity": 3, "trend": "steady", "how_it_reaches_sg": "As a top transshipment and bunkering port on the Strait of Malacca, Singapore feels Gulf and Red Sea disruption in freight costs, rerouting and port volumes.", "evidence": "China extended its suspension of port fees on US-linked ships and Evergreen is returning to the Red Sea, with Xeneta forecasting 30% lower spot rates in 2027; but Iran says navigation aids in Hormuz were destroyed and a tanker burned near the strait."}
+ ],
+ "markets": {
+  "mood": -1,
+  "mood_word": "rebounding",
+  "summary": "US stocks jumped as the oil slide cooled inflation worries: the S&P 500 rose 2.3%, the Nasdaq 2.7% and semiconductors 6.9%, while the VIX fell 22%, though Nvidia slid on the probe into its CEO. Asian stocks bounced, led by a 2.5% gain in the Nikkei. The latest STI reading is still from Nov 6, down 2.2% on the day and 3.7% for the week, after local banks fell on Q3 results.",
+  "top_stories": [
+   {"headline": "Wall Street jumps as oil slide cools inflation worries; Dow up about 1,000 points", "sentiment": 2, "why": "Falling oil on Iran peace hopes eased inflation fears and reversed part of last week's AI-led sell-off."},
+   {"headline": "Nvidia shares slide as chip giant probes CEO Jensen Huang over spy claims", "sentiment": -1, "why": "Analysts say a long probe could delay decisions at the AI bellwether, and it touches a Singapore data centre firm under investigation."},
+   {"headline": "Asian stocks bounce as AI and Mideast jitters recede; Nikkei up 2.5%", "sentiment": 1, "why": "Regional markets followed the recovery in US tech and the drop in oil."},
+   {"headline": "DBS, OCBC, UOB shares drop after Q3 results; SATS hit by work pass concerns", "sentiment": -1, "why": "The STI's biggest components weighed on the index last week."},
+   {"headline": "Banks and investors grow wary of AI debt after market selloff; Alphabet mulls Singapore and HK bond sale", "sentiment": -1, "why": "Credit markets are scrutinising AI funding more closely, which could keep tech volatile."}
+  ],
+  "sg_investor_note": "Portfolios heavy in the STI are exposed mainly through the three local banks, which fell after Q3 results, while S-REITs face stock-specific risk such as Starhill Global's tenant default; US tech and chip holdings rebounded sharply but remain the most volatile exposure. CPF and SSB balances don't move with these prices."
+ },
+ "bottom_line": "A Singaporean is a little further from harm today: Trump says the Iran war is effectively over, Brent has fallen to about $92, and haze readings are moderate as the haze subsidy scheme winds down. Energy costs stay the most direct channel, with oil still high, attacks on Gulf pipelines and tankers continuing, and SIA blaming fuel costs for a loss, while local bank shares remain the main drag on home-market portfolios.",
+ "watch_next": [
+  "Whether Iran accepts a deal or more tankers and pipelines are hit, which would decide whether oil and energy proximity can fall below 4",
+  "The STI's first reading this week, after US and Asian markets rebounded",
+  "The Nvidia probe and the investigation into Singapore data centre firm Megaspeed",
+  "Rough rice prices as El Nino drought preparations spread across Asia",
+  "PSI readings after the haze subsidy scheme ends on Nov 12"
+ ]
+}
