@@ -1,0 +1,218 @@
+{
+ "regions": [
+  {
+   "region": "singapore",
+   "mood": -1,
+   "mood_word": "mixed",
+   "summary": "Cyber incidents lead the local worries: SPH Media found cyberattacks on five of its systems, and SATS says the school meal app Tappee was breached at four schools. Heavy rain brought a West Coast flash flood and a 22.8 deg C dip, and Gardenia had to say its Singapore business is separate from KL food poisoning complaints. On the positive side, about 3 million Singaporeans get up to S$250 from Dec 8 under the Assurance Package, a S$30 million tier supports hiring people with disabilities, and MAS launched a gold vaulting service for foreign central banks.",
+   "top_stories": [
+    {
+     "headline": "About 3 million eligible Singaporeans to receive up to S$250 from Dec 8 under Assurance Package",
+     "sentiment": 1,
+     "why": "A direct cash payout that eases household costs for most adults."
+    },
+    {
+     "headline": "SPH Media hit by cyberattacks on five systems; school meal app Tappee breached, says SATS",
+     "sentiment": -1,
+     "why": "Two cyber incidents in a day touch a major news publisher and schools, though no payment card data was compromised at SPH and meal services continue."
+    },
+    {
+     "headline": "Nvidia's CEO probe and Singapore ties: will future chip orders suffer?",
+     "sentiment": -1,
+     "why": "Singapore is among Nvidia's top revenue markets, so the spy-affair fallout puts local data-centre and chip business in the spotlight."
+    },
+    {
+     "headline": "Singapore opens national currency vault to foreign central banks to store gold reserves",
+     "sentiment": 1,
+     "why": "MAS's 500-tonne vault and GST waiver aim to build Singapore as a gold hub, and DPM Gan says some central banks are already interested."
+    },
+    {
+     "headline": "Heavy rain brings flash flood at West Coast Road and a 22.8 deg C dip at Scotts Road",
+     "sentiment": -1,
+     "why": "Monsoon-season downpours are disrupting daily life after the haze season."
+    }
+   ]
+  },
+  {
+   "region": "world",
+   "mood": -2,
+   "mood_word": "unsettled",
+   "summary": "The Iran war is winding down in rhetoric, with Trump calling further US strikes 'highly unlikely' and Rubio seeing no need to attack, but Iran still reports tankers burning in Hormuz and the Houthis say they hit a Saudi airport. US politics is in post-midterm turmoil, with Jim Jordan elected House Republican leader, an impeachment push against Hegseth, and a soldier arrested in the UK on suspicion of spying for Russia. Hotter-than-expected US inflation revived rate-hike fears, while Russia and Ukraine held nearly four hours of US-mediated talks in Abu Dhabi.",
+   "top_stories": [
+    {
+     "headline": "Trump says more US attacks on Iran 'highly unlikely'; Rubio sees 'no need' as diplomacy gathers pace",
+     "sentiment": 1,
+     "why": "The clearest sign yet that the war's military phase is ending, though attacks on Hormuz shipping continue."
+    },
+    {
+     "headline": "US October consumer prices rise 0.4%, above expectations; Fed officials open door to a half-point hike",
+     "sentiment": -2,
+     "why": "Food and energy pushed inflation up, raising borrowing costs worldwide and hitting stocks and bonds."
+    },
+    {
+     "headline": "Russia and Ukraine hold nearly 4 hours of US-mediated talks in Abu Dhabi",
+     "sentiment": 1,
+     "why": "Zelenskiy says he is pleased with US envoys' messages, keeping a ceasefire path open."
+    },
+    {
+     "headline": "Hegseth defends his record and the Iran war as impeachment vote looms; Trump stands by him",
+     "sentiment": -1,
+     "why": "A fight over war powers adds to US political instability after the midterm rout."
+    },
+    {
+     "headline": "Houthis say they attacked Saudi Arabia's King Khalid International Airport",
+     "sentiment": -1,
+     "why": "Gulf violence continues even as US-Iran hostilities ease."
+    }
+   ]
+  },
+  {
+   "region": "china",
+   "mood": -1,
+   "mood_word": "guarded",
+   "summary": "On the domestic hot lists, users clicked mostly on the Golden Rooster film awards, plus a People's Daily warning on cat loans, an elder-care supplement scam exposed by CCTV, a suspected collapse of the Whale app, and a Toutiao item on PLA pilots scrambling at 4am against foreign aircraft; Baidu's pinned item is official messaging. The China edition of Google News stresses CIIE deals of US$85.45 billion, Belt and Road and Wang Yi urging France to help China-EU trade. Foreign coverage focuses on China's trade surplus topping US$1 trillion, PLA 'area denial' drills reported by Taiwan, and the Nvidia spy affair.",
+   "top_stories": [
+    {
+     "headline": "China's trade surplus tops US$1 trillion for a second year, a month earlier than in 2025",
+     "sentiment": 0,
+     "why": "Foreign coverage: AI-driven exports are booming, while Zhihu users ask why exports beat forecasts despite a stronger yuan."
+    },
+    {
+     "headline": "Taiwan says China is conducting 'area denial' drills in the Western Pacific; G7 diplomats speak out",
+     "sentiment": -1,
+     "why": "Foreign coverage of rising military pressure around Taiwan, echoed domestically by a Toutiao story on PLA pilots scrambling against foreign aircraft."
+    },
+    {
+     "headline": "Ninth CIIE intended deals reach a record US$85.45 billion",
+     "sentiment": 1,
+     "why": "State-media lens: an import-expo success story, with 54 Singapore companies attending."
+    },
+    {
+     "headline": "China keeps 24% extra tariff on US goods suspended for two more months, retaining 10%",
+     "sentiment": 1,
+     "why": "Domestic Zhihu discussion of the tariff truce, which lowers the near-term risk of a US-China trade shock."
+    },
+    {
+     "headline": "Qiushi article on the 'strong supply, weak demand' problem in China's economy",
+     "sentiment": -1,
+     "why": "Zhihu users read the party journal's admission of weak demand as a policy signal, alongside worries about pensions and social insurance contributions."
+    }
+   ]
+  }
+ ],
+ "themes": [
+  {
+   "key": "war",
+   "intensity": 8,
+   "proximity": 3,
+   "trend": "easing",
+   "how_it_reaches_sg": "The US-Iran war reaches Singapore through oil and LNG prices, Gulf and Red Sea shipping, and market swings.",
+   "evidence": "Trump says more US attacks on Iran are 'highly unlikely' and Rubio sees no need for major operations, but Iran reports two tankers on fire in Hormuz, Houthis claim an attack on Saudi Arabia's King Khalid airport, and the US moved aircraft from a British base amid Iran threats. Russia-Ukraine talks continue in Abu Dhabi."
+  },
+  {
+   "key": "regional_flashpoint",
+   "intensity": 7,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "Taiwan Strait and South China Sea tension would hit Singapore through sea lanes, regional trade and ASEAN cohesion; for now it is drills and diplomacy.",
+   "evidence": "Taiwan reports PLA 'area denial' drills in the Western Pacific and G7 diplomats spoke out on Taiwan; Japan is giving the Philippines coastal radar and drones; Marcos wants the South China Sea code of conduct finalised at the ASEAN summit."
+  },
+  {
+   "key": "oil_energy",
+   "intensity": 7,
+   "proximity": 4,
+   "trend": "easing",
+   "how_it_reaches_sg": "About 95% of Singapore's electricity comes from imported gas, so oil and LNG prices feed into power tariffs, fuel and transport costs.",
+   "evidence": "Brent is at $92.06 (down 11.1% in 5 days, z -1.3) and reports say it dipped below $90, the lowest since August; Hormuz LNG traffic hit its highest since the war began. But Iran keeps firing on tankers, EIA expects Brent above $100 for the rest of the year and Goldman sees upside to $140."
+  },
+  {
+   "key": "food",
+   "intensity": 7,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "Singapore imports over 90% of its food, so Asian rice prices and El Nino harvest damage show up in grocery and hawker costs.",
+   "evidence": "Rough rice rose 2.7% on the day (z +1.8); the UN says the Iran war is worsening El Nino's impact on food prices; US food prices surged in October; Indonesia's Bulog is building rice reserves for El Nino through 2027. Singapore launched a fund of up to US$500 million for regional agri-food adaptation at COP31."
+  },
+  {
+   "key": "environment",
+   "intensity": 6,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "Transboundary haze from Indonesian fires reaches Singapore's air directly; El Nino adds heat, drought and extreme rain risk to the low-lying, import-dependent city.",
+   "evidence": "PSI is 47-54 across regions; Singapore's haze law changes allow $20m fines and blocked financial services for errant firms; Indonesia will revoke land rights of 8 firms over wildfires; its 2026 fire emissions are on track for a record. A West Coast flash flood hit Singapore, a WHO health emergency over the super El Nino is reported, and 2026 is poised to be the hottest year."
+  },
+  {
+   "key": "migration",
+   "intensity": 4,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "Singapore is not a Refugee Convention party, so displacement reaches it through regional instability and sea routes, such as Rohingya and Myanmar flows.",
+   "evidence": "Nearly 64,000 have fled Nigeria for Niger; Bangladesh confirms talks with the Arakan Army on Rohingya repatriation; the EU released aid for Myanmar and Rohingya refugees; EU asylum restrictions are tightening."
+  },
+  {
+   "key": "financial",
+   "intensity": 8,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "Rate and AI-valuation shocks move the STI, local banks, S-REITs and the US tech holdings Singapore investors own, and higher US rates feed into local borrowing costs.",
+   "evidence": "US CPI came in hot and Fed officials opened the door to a half-point hike; the US 10-year yield rose to 4.98%; Nvidia is heading for a US$470 billion two-day wipeout; Malaysia's Zetrix AI defaulted on a RM25m sukuk; the Nasdaq is at z -2.0 and semiconductors are down 5.7% in 5 days."
+  },
+  {
+   "key": "pandemic",
+   "intensity": 8,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "Outbreaks reach Singapore mainly through travel and imported cases; H9N2 bird flu in China and flu seasons in Taiwan are the nearest signals today.",
+   "evidence": "WHO says cholera has killed more than 3,000 in 2026; IOM detected 71 Ebola cases on DRC routes and warns a funding gap risks the outbreak staying out of control; more H9N2 cases are confirmed in China; Taiwan's CDC is monitoring flu epidemic status; US measles cases continue."
+  },
+  {
+   "key": "shipping",
+   "intensity": 7,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "As a top transshipment and bunkering port on the Strait of Malacca, Singapore feels Gulf and Red Sea disruption in freight costs, rerouting and port volumes.",
+   "evidence": "Iran reports tankers on fire in Hormuz and the US is mulling selling sanctioned VLCCs for Hormuz passage; the EU naval force reports rising piracy between the Red Sea and Indian Ocean; Far East-Middle East rates are climbing on congestion, while an analyst says a Red Sea return could cut container rates 30% next year."
+  }
+ ],
+ "markets": {
+  "mood": -2,
+  "mood_word": "jittery",
+  "summary": "Wall Street fell after October CPI came in hotter than expected and Fed officials opened the door to a half-point hike: the S&P 500 fell 0.4%, the Nasdaq 0.7%, and the 10-year yield rose to 4.98%, while Nvidia's spy-affair slide deepened toward a US$470 billion two-day loss. Earlier, Asian stocks climbed on sliding oil, and Singapore shares rose about 1.5% on tech gains, though the latest STI reading in the indicators is still from Nov 6. Brent near $92 is the main relief.",
+  "top_stories": [
+   {
+    "headline": "Wall Street retreats as hot inflation data and Fed comments fuel rate-hike worries",
+    "sentiment": -2,
+    "why": "A 0.4% CPI rise in October revived bets on larger Fed hikes, pushing yields up and stocks down."
+   },
+   {
+    "headline": "Nvidia heads for a US$470 billion two-day wipeout as CEO affair fallout deepens; Nvidia sued over disclosures",
+    "sentiment": -2,
+    "why": "The AI bellwether's slide is adding to AI jitters and weighing on semiconductors."
+   },
+   {
+    "headline": "Asian stocks climb as sliding oil prices buoy sentiment; Kospi rebounds about 4%",
+    "sentiment": 1,
+    "why": "Lower oil on Iran peace hopes eased inflation fears in the region before the US CPI data."
+   },
+   {
+    "headline": "Singapore shares rise as tech stocks gain ground; STI up 1.5%",
+    "sentiment": 1,
+    "why": "Cooling oil and a tech rebound lifted the home market, while S-REITs drew S$95.4 million in institutional inflows."
+   },
+   {
+    "headline": "Anthropic targets a US$1 trillion IPO valuation; TSMC earmarks up to $1bn for Anthropic and OpenAI shares",
+    "sentiment": 0,
+    "why": "A huge listing tests Wall Street's AI appetite just as AI valuations are under scrutiny."
+   }
+  ],
+  "sg_investor_note": "US tech and chip holdings are the most exposed today, hit by both rate-hike fears and Nvidia's slide, while STI and S-REIT holders benefited from regional gains and REIT inflows but would feel higher-for-longer US rates through yields. CPF and SSB balances don't move with these prices."
+ },
+ "bottom_line": "A Singaporean is about as close to harm as yesterday: the Iran war is winding down and Brent is near $92, but attacks on Hormuz tankers continue and energy costs remain the most direct channel. Today's new pressure is financial, as hot US inflation raises the chance of bigger Fed hikes that would weigh on rates, US tech and REIT valuations, while locally cyberattacks on SPH Media and a school meal app and a West Coast flash flood are the nearer disruptions.",
+ "watch_next": [
+  "Whether Iran stops firing on Hormuz tankers and Brent holds below $90, which could bring oil and energy proximity below 4",
+  "The Fed's response to hot October CPI: a half-point hike would raise financial pressure on Singapore investors",
+  "The STI's next reading after Singapore shares rose about 1.5%",
+  "Rough rice prices (z +1.8) as El Nino preparations spread across Asia",
+  "The first designations under Singapore's tougher haze law and PSI readings as the haze season ends"
+ ]
+}
