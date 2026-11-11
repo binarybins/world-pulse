@@ -1,0 +1,218 @@
+{
+  "regions": [
+    {
+      "region": "singapore",
+      "mood": -1,
+      "mood_word": "Uneasy",
+      "summary": "Local coverage is dominated by a run of data breaches at Minmed, Fullerton Health and Dementia Singapore, plus phishing texts posing as SingHealth Polyclinics, alongside a fatal cyclist accident and HDB fires. Haze remains a background story (schools staying open, runners moving into malls) though today's PSI readings are moderate at 53-59. Offsetting news includes the S$250 Assurance Package payout from Dec 8, strong BTO demand and Airwallex's S$2 billion investment, while SIA's half-year profit fell 44% on fuel costs.",
+      "top_stories": [
+        {
+          "headline": "Minmed, Fullerton Health and Dementia Singapore report cybersecurity incidents exposing personal data",
+          "sentiment": -2,
+          "why": "Three healthcare-related breaches in one news cycle, including migrant workers' data at Fullerton Health, extend the recent run of cyberattacks on Singapore organisations."
+        },
+        {
+          "headline": "SIA's first-half profit falls 43.9% as fuel costs bite despite record S$11.3 billion revenue",
+          "sentiment": -1,
+          "why": "It shows how the Iran-war fuel price spike is still feeding into Singapore's flagship carrier and, by extension, travel costs."
+        },
+        {
+          "headline": "About 3 million Singaporeans to receive up to S$250 from Dec 8 under Assurance Package",
+          "sentiment": 1,
+          "why": "Direct cost-of-living support lands for most households next month."
+        },
+        {
+          "headline": "Nvidia spy scandal exposes Singapore's role in China's AI chip trade",
+          "sentiment": -1,
+          "why": "The FT and ST reporting on Megaspeed's parent listing a Singapore address puts the Republic's role as a chip transit hub under export-control scrutiny."
+        },
+        {
+          "headline": "Three sea robbery cases in the straits of Malacca and Singapore over a week; one crew member injured",
+          "sentiment": -1,
+          "why": "A cluster of robberies in Singapore's own waters is a reminder of security risk on the shipping lanes the economy depends on."
+        }
+      ]
+    },
+    {
+      "region": "world",
+      "mood": -2,
+      "mood_word": "Tense",
+      "summary": "The Iran war is quieter on the battlefield but not over: Iran reportedly attacked shipping navigation systems on Oman's Didamar island, its army warned US bases beyond the region could be targeted, and US Treasury Secretary Bessent was moved to a military base over safety concerns. Russia-Ukraine talks produced a prisoner swap but no breakthrough, Ebola in Congo passed 11,000 cases, and US politics is consumed by the failed Hegseth impeachment and Nvidia's CEO scandal.",
+      "top_stories": [
+        {
+          "headline": "Iran attacks shipping navigation systems on Oman's Didamar island; Iran's army warns US bases beyond the region could be targeted",
+          "sentiment": -2,
+          "why": "Signals the Hormuz area remains contested even as oil output recovers, keeping energy and shipping risk alive."
+        },
+        {
+          "headline": "Bessent moved to a military base over safety concerns amid Iranian threats",
+          "sentiment": -1,
+          "why": "Relocating a cabinet secretary suggests US officials see a credible threat of Iranian action on Western soil."
+        },
+        {
+          "headline": "Russia-Ukraine talks turn to post-war security, agree prisoner swap but end without breakthrough",
+          "sentiment": 0,
+          "why": "Some movement on humanitarian issues, but the war continues, with Ukraine now capturing an Indonesian fighter recruited by Russia."
+        },
+        {
+          "headline": "Ebola tops 11,000 cases in Congo's deadliest outbreak, with 5,387 deaths",
+          "sentiment": -2,
+          "why": "The outbreak keeps growing, though Kenya has released its last patient and started a 42-day countdown."
+        },
+        {
+          "headline": "Nvidia stock slides after reports of a second Jensen Huang affair and board moves to oust him",
+          "sentiment": -1,
+          "why": "Governance turmoil at the most important AI chip company is now a market and export-control story, not just a scandal."
+        }
+      ]
+    },
+    {
+      "region": "china",
+      "mood": -1,
+      "mood_word": "Cautious",
+      "summary": "On the domestic hot lists, the pinned item promotes APEC ('Asia-Pacific tide, sailing together'), while users click on Nvidia's troubles, a frugal 'Double 11' with middle-class bargain-hunting, and the offshore-trust tax haul. State-media Google News stresses diplomacy (Wang Yi's call with Rubio, APEC week, criticism of Japanese remilitarisation) and Party discipline. Foreign coverage frames China as an industrial threat to Europe and notes Beijing's most aggressive tax enforcement in decades.",
+      "top_stories": [
+        {
+          "headline": "Wang Yi holds phone call with US Secretary of State Rubio",
+          "sentiment": 1,
+          "why": "State media and Baidu both carry it, signalling Beijing wants steady US ties ahead of APEC."
+        },
+        {
+          "headline": "Offshore trust tax filings top 160 billion yuan, driving a 90% jump in October personal income tax; China plans to tighten individual tax collection",
+          "sentiment": -1,
+          "why": "Zhihu users debate the clampdown, which foreign coverage (ST) calls Beijing's most aggressive tax enforcement in decades, a sign of fiscal strain."
+        },
+        {
+          "headline": "Middle class's next target for thrift: Super Double 11",
+          "sentiment": -1,
+          "why": "Baidu and Toutiao both frame the shopping festival around penny-pinching, a domestic-lens signal of weak consumer confidence."
+        },
+        {
+          "headline": "EU manufacturers could give up on competing with China by 2030, warns commerce chief",
+          "sentiment": -1,
+          "why": "Foreign coverage points to rising trade friction with Europe, echoed on Zhihu by reports of a raid on BYD's Dutch office."
+        },
+        {
+          "headline": "China blocks SoftBank's purchase of ABB's robotics business",
+          "sentiment": -1,
+          "why": "Discussed on Zhihu as a move that tightens control over industrial technology and data flows."
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "key": "war",
+      "intensity": 8,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "The US-Iran war reaches Singapore through oil and LNG prices, Gulf and Red Sea shipping, and market swings; Russia's foreign recruitment now also touches Southeast Asians.",
+      "evidence": "Trump defended the Iran war in his Veterans Day speech; Iran attacked navigation systems on Oman's Didamar island and warned US bases beyond the region could be targeted; Bessent moved to a military base; Ghalibaf says Hormuz will 'never return' to pre-war status. Russia-Ukraine talks ended without breakthrough; Ukraine captured its first Indonesian POW."
+    },
+    {
+      "key": "regional_flashpoint",
+      "intensity": 7,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "South China Sea and Taiwan Strait tension would hit Singapore through sea lanes, regional trade and ASEAN cohesion; today it is diplomacy and rhetoric.",
+      "evidence": "China and ASEAN made progress on a South China Sea code of conduct but missed the year-end deadline; Li Qiang will attend the Manila ASEAN summit despite tensions; China used the Sun Yat-sen anniversary to push unification and warned against crossing the Taiwan 'red line'."
+    },
+    {
+      "key": "oil_energy",
+      "intensity": 7,
+      "proximity": 4,
+      "trend": "steady",
+      "how_it_reaches_sg": "About 95% of Singapore's electricity comes from imported gas, so oil and LNG prices and any Indonesian pipeline supply cuts feed directly into power tariffs, fuel and transport costs.",
+      "evidence": "Brent at $92.63, up 1.2% on the day but down 2.1% over 5 days; OPEC+ output near pre-war levels led by Saudi Arabia; a strike on a VLCC in Hormuz injured four seafarers; Hormuz LNG traffic highest since the war began; SIA profit fell 44% on fuel; commentary headlines say Indonesia has cut gas exports to Singapore amid the haze row."
+    },
+    {
+      "key": "food",
+      "intensity": 7,
+      "proximity": 3,
+      "trend": "rising",
+      "how_it_reaches_sg": "Singapore imports over 90% of its food, so Asian rice prices and El Nino crop damage show up in grocery and hawker costs.",
+      "evidence": "Rough rice up 2.3% on the day and 3.7% over 5 days (z +1.9); EU warns exceptional El Nino and high energy costs are main risks to farm output; Ivory Coast cocoa could fall 25%; food prices pushed US inflation above forecasts; famine fears in Sudan."
+    },
+    {
+      "key": "environment",
+      "intensity": 6,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "Transboundary haze from Indonesian fires reaches Singapore's air directly; El Nino adds heat, drought and extreme rain risk to the low-lying, import-dependent city.",
+      "evidence": "Singapore schools stay open despite haze; runners move into malls; Indonesia's fires burned nearly 2.9 million hectares; haze law amendments coming at the next Parliament sitting; PSI today moderate at 53-59; WMO says 2026 could be the hottest year as El Nino intensifies."
+    },
+    {
+      "key": "migration",
+      "intensity": 4,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "Singapore is not a Refugee Convention party, so displacement reaches it through regional instability and sea routes, such as Rohingya and Myanmar flows.",
+      "evidence": "Bangladesh reports 1.5 million Rohingya refugees and detained 38 fleeing Myanmar; Ethiopian refugees in Kenya face shortages; migrants trek north through Mexico."
+    },
+    {
+      "key": "financial",
+      "intensity": 8,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "Rate and AI-valuation shocks move the STI, local banks, S-REITs and the US tech holdings Singapore investors own, and higher US rates feed into local borrowing costs.",
+      "evidence": "US October CPI rose 0.4%, above expectations; US 10-year yield at 5.00%; Nvidia governance turmoil and an after-hours slide; KOSPI volatility hit 1.5 times financial-crisis level; foreign investors pulled $50 billion from Asian equities in October. Offsetting: S&P 500 +1.3%, VIX -10%."
+    },
+    {
+      "key": "pandemic",
+      "intensity": 8,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "Outbreaks reach Singapore mainly through travel and imported cases; bird flu in Japan is the nearest signal today.",
+      "evidence": "Ebola in Congo passed 11,000 cases and 5,387 deaths; Kenya started a 42-day countdown; suspected bird flu at a Kyoto farm and housing orders in England and Scotland; US measles surge risks elimination status; new COVID variant PJ.2.1 reported."
+    },
+    {
+      "key": "shipping",
+      "intensity": 7,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "As a top transshipment and bunkering port on the Strait of Malacca, Singapore feels Gulf and Red Sea disruption in freight costs, rerouting and port volumes, and piracy in its own straits.",
+      "evidence": "Three sea robberies in the straits of Malacca and Singapore in a week; tanker incident and VLCC strike in Hormuz; Iran attacked navigation systems on Oman's Didamar island; return to Suez transits raises Red Sea port congestion fears; Hapag-Lloyd raised guidance on strong freight rates while transpacific rates eased."
+    }
+  ],
+  "markets": {
+    "mood": 0,
+    "mood_word": "Mixed",
+    "summary": "US stocks rebounded as CoreWeave results eased AI-spending worries: the S&P 500 rose 1.3%, the Nasdaq 1.6% and semiconductors 5.7%, while the VIX fell 10%. But the US 10-year yield sits at 5.00% after hot October CPI, and Nvidia fell about 9% after hours on reports of a second Jensen Huang affair and a possible ouster. Singapore shares rose 1.5% on Nov 10 led by tech, and Anthropic's IPO is reported multiple times oversubscribed.",
+    "top_stories": [
+      {
+        "headline": "US stocks end higher as CoreWeave results ease AI spending worries",
+        "sentiment": 2,
+        "why": "CoreWeave's results and Anthropic's IPO demand revived the AI trade, lifting chips 5.7%."
+      },
+      {
+        "headline": "Nvidia falls 9% after hours on second-affair report and talk of ousting Jensen Huang",
+        "sentiment": -2,
+        "why": "The scandal has already cut about US$190 billion from Nvidia's value and adds export-risk questions for Asian chipmakers."
+      },
+      {
+        "headline": "US consumer prices rise above expectations in October; 10-year yield at 5%",
+        "sentiment": -1,
+        "why": "Hot inflation keeps Fed hike fears alive, weighing on rate-sensitive assets."
+      },
+      {
+        "headline": "Singapore shares rise with Venture leading the way; STI up",
+        "sentiment": 1,
+        "why": "Local stocks followed the tech bounce and lower fuel prices, though the STI is still below its recent range (z -1.9)."
+      },
+      {
+        "headline": "CDL flags 'significantly weaker' H2 2026 and possible impairments; Sea misses estimates as AI costs climb",
+        "sentiment": -1,
+        "why": "Two big Singapore-listed names warned on earnings, a drag on local property and tech sentiment."
+      }
+    ],
+    "sg_investor_note": "US tech holdings bounced but face Nvidia-specific risk and 5% Treasury yields, which also pressure S-REIT valuations; STI exposure gained on the tech rally but CDL's warning weighs on property names. CPF and SSB balances are unaffected by these price swings."
+  },
+  "bottom_line": "A Singaporean is about as close to harm as yesterday: energy remains the most direct channel, with Brent near $93, SIA's profit cut by fuel costs and reports of Indonesian gas export cuts, while Iran's attacks around Hormuz keep the risk live. Nearer to home, a string of healthcare data breaches and three sea robberies in local waters are today's tangible disruptions, and haze lingers at moderate levels.",
+  "watch_next": [
+    "Whether Indonesia's reported gas export cuts to Singapore are confirmed or extended, which would push power tariffs",
+    "Further Iranian strikes on Hormuz shipping or US bases, and whether Vance opens direct talks",
+    "PSI moving above 100 as Indonesian fires continue",
+    "The next Fed signal after hot October CPI, with the US 10-year at 5%",
+    "Rice price momentum and El Nino harvest losses in Asia"
+  ]
+}
