@@ -1,0 +1,218 @@
+{
+  "regions": [
+    {
+      "region": "singapore",
+      "mood": -1,
+      "mood_word": "Uneasy",
+      "summary": "Local coverage is still dominated by data breaches, now with AIC reporting that data of over 4,000 healthcare and community care staff may have been accessed, and IRAS warning of tax-refund phishing e-mails. MHA says Alice Huang, linked to the Nvidia scandal, was barred from re-entering Singapore while investigations into Megaspeed and six individuals continue, and a second fatal cycling accident in a week happened in Changi. Offsetting news includes Mastercard hiring 250 more staff, the S$250 Assurance Package payout from Dec 8 and SIA's Q2 net profit quadrupling.",
+      "top_stories": [
+        {
+          "headline": "AIC becomes latest to report cybersecurity incident; data of over 4,000 healthcare and community care staff potentially accessed",
+          "sentiment": -2,
+          "why": "It extends the run of healthcare-linked breaches, and ST commentary says AI is speeding up the discovery of system vulnerabilities, though MOH says patient care was not compromised."
+        },
+        {
+          "headline": "Alice Huang barred from re-entering Singapore after giving inaccurate information to police; probes into Megaspeed and 6 individuals ongoing",
+          "sentiment": -1,
+          "why": "Singapore is now directly entangled in the Nvidia chip-export scandal, with ST also tracing an Alibaba-Megaspeed financing link through Singapore and Malaysia units."
+        },
+        {
+          "headline": "Cyclist, 24, dies after tipper truck crash in Changi; second fatal cycling accident this week",
+          "sentiment": -1,
+          "why": "A repeat road-safety tragedy within days keeps attention on cyclists sharing roads with heavy vehicles."
+        },
+        {
+          "headline": "About 3 million eligible Singaporeans to receive up to S$250 from Dec 8 under Assurance Package",
+          "sentiment": 1,
+          "why": "Direct cost-of-living support lands for most households next month as Budget 2027 consultations open until Jan 6."
+        },
+        {
+          "headline": "Mastercard to hire 250 more staff in Singapore by end-2029; HSBC explores bolstering Singapore to balance China reliance",
+          "sentiment": 1,
+          "why": "Two global finance firms are expanding in Singapore, supporting jobs in AI, payments and banking."
+        }
+      ]
+    },
+    {
+      "region": "world",
+      "mood": -2,
+      "mood_word": "Tense",
+      "summary": "Iran says four tankers were struck by explosions in the Strait of Hormuz and attacks have now hit 50 ships in 45 days, while Trump says the US does not need an Iran deal and told Vance to focus on domestic corruption. Putin took a hard line in talks with US envoys though both sides agreed to continue, an Israeli strike hit a Gaza hospital during the ceasefire, and Nvidia's Jensen Huang resigned as CEO. In the US, a Brooklyn building collapse killed eight and a D.C. shooting killed one.",
+      "top_stories": [
+        {
+          "headline": "Four tankers struck by explosions in Strait of Hormuz, Iran says; attacks hit 50 ships in 45 days",
+          "sentiment": -2,
+          "why": "The 'no war, no peace' standoff is still hitting shipping, pushing oil up and keeping escalation risk alive."
+        },
+        {
+          "headline": "Trump says US does not need Iran deal, directs Vance to focus on domestic corruption",
+          "sentiment": -1,
+          "why": "It lowers the odds of a negotiated end to the Iran war while Tehran vows not to give up nuclear material."
+        },
+        {
+          "headline": "Nvidia CEO Jensen Huang resigns amid deepening scandal; CFO named interim chief",
+          "sentiment": -1,
+          "why": "Leadership turmoil at the leading AI chip firm is shaking global tech stocks and its Asian supply chain."
+        },
+        {
+          "headline": "Putin takes hard line in US talks, rejects foreign troops in Ukraine; envoys agree to continue talks",
+          "sentiment": -1,
+          "why": "Diplomacy continues but without a breakthrough, as Ukraine reports Starlink disrupted again."
+        },
+        {
+          "headline": "Israeli airstrike hits Gaza's Nasser Hospital during ceasefire; UN 'deeply alarmed'",
+          "sentiment": -2,
+          "why": "A strike on a hospital strains the Gaza ceasefire."
+        }
+      ]
+    },
+    {
+      "region": "china",
+      "mood": -1,
+      "mood_word": "Cautious",
+      "summary": "On the domestic hot lists (Zhihu unavailable today), Baidu's pinned item is a Party unity slogan, while users click on a 'zero-yuan noodle shop' whose neighbours say they can't pay mortgages, a quiet Double 11, a jobless man who stopped mortgage payments, a fuel price cut and China-US talks on reciprocal tariff cuts. State-media Google News marks Sun Yat-sen's 160th birth anniversary, APEC in Shenzhen and Party self-cultivation, and reports Nvidia and gold falling. Foreign coverage centres on G7 criticism of China's actions east of Taiwan and the Megaspeed-Alibaba chip-financing link.",
+      "top_stories": [
+        {
+          "headline": "China and US keep in close contact on 30 billion reciprocal tariff cuts",
+          "sentiment": 1,
+          "why": "On Baidu's hot list, it signals both sides are working to keep trade ties steady around APEC."
+        },
+        {
+          "headline": "Why is Double 11 getting quieter? Selling AI tokens is the hot item",
+          "sentiment": -1,
+          "why": "Baidu and Toutiao both frame the shopping festival as subdued, a domestic-lens sign of weak consumer spending."
+        },
+        {
+          "headline": "Shops near 'zero-yuan noodle shop' say they can't even pay their mortgages; jobless man stops mortgage payments, court holds off auction",
+          "sentiment": -1,
+          "why": "Hot-list stories about small-business and household debt stress point to financial strain at street level."
+        },
+        {
+          "headline": "China tells G7 to mind its own business after G7 says China's actions east of Taiwan threaten stability",
+          "sentiment": -1,
+          "why": "Toutiao carries Beijing's rebuttal while foreign coverage (ST) carries the G7 statement, showing rising Taiwan-related friction."
+        },
+        {
+          "headline": "Sun Yat-sen 160th birth anniversary commemoration held in Beijing",
+          "sentiment": 0,
+          "why": "State media's lead item, used alongside a Taipei 'cross-strait peace' event on Toutiao to push the unification narrative."
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "key": "war",
+      "intensity": 8,
+      "proximity": 3,
+      "trend": "rising",
+      "how_it_reaches_sg": "The US-Iran war reaches Singapore through oil and LNG prices, Gulf shipping and market swings; Russia-Ukraine adds to energy and sanctions pressure.",
+      "evidence": "Four tankers struck in Hormuz and attacks on Saudi energy sites; Trump says the US does not need an Iran deal; Iran vows not to give up nuclear material; Putin rejects foreign troops in Ukraine as talks continue; Israeli strike on a Gaza hospital during the ceasefire."
+    },
+    {
+      "key": "regional_flashpoint",
+      "intensity": 7,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "South China Sea and Taiwan Strait tension would hit Singapore through sea lanes, regional trade and ASEAN cohesion; today it is diplomacy and rhetoric.",
+      "evidence": "G7 foreign ministers say China's actions east of Taiwan threaten stability and China tells the G7 to mind its own business; South China Sea code of conduct reported 70% agreed but not finished this year; Philippines buying more Indian missiles and new US-built USVs."
+    },
+    {
+      "key": "oil_energy",
+      "intensity": 8,
+      "proximity": 4,
+      "trend": "rising",
+      "how_it_reaches_sg": "About 95% of Singapore's electricity comes from imported gas, so oil and LNG prices feed directly into power tariffs, fuel and transport costs.",
+      "evidence": "Brent at $95.77, up 3.2% on the day (5d -2.6%); oil settled $3 higher on attacks on Saudi energy sites and Hormuz disruptions; EIA raised its 2026-27 oil price forecasts; ASEAN secretary-general calls for a regional oil reserve; China Aviation Oil profit fell 48.7% on energy supply hitches."
+    },
+    {
+      "key": "food",
+      "intensity": 7,
+      "proximity": 3,
+      "trend": "rising",
+      "how_it_reaches_sg": "Singapore imports over 90% of its food, so Asian rice prices, export curbs and El Nino crop damage show up in grocery and hawker costs.",
+      "evidence": "Rough rice up 3.8% on the day and 4.0% over 5 days (z +2.1); India may reimpose broken rice export restrictions; global rice export prices rising across origins; World Bank says conflicts and El Nino are tightening grain supplies; India's October food prices up nearly 9%."
+    },
+    {
+      "key": "environment",
+      "intensity": 6,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "Transboundary haze from Indonesian fires reaches Singapore's air directly; El Nino adds heat, drought and flood risk to the low-lying, import-dependent city.",
+      "evidence": "Singapore PSI 56-65 (moderate); study finds climate heat and El Nino drought worsened Indonesia's haze; US forecaster puts over 79% odds on a strong-to-very-strong El Nino in Jan-Mar; PUB trials a flood-pump rover ahead of the year-end rainy season; AMOC study records 10% weakening."
+    },
+    {
+      "key": "migration",
+      "intensity": 4,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "Singapore is not a Refugee Convention party, so displacement reaches it through regional instability and sea routes, such as Rohingya and Myanmar flows.",
+      "evidence": "Malaysia to start a second phase of Myanmar refugee registration; Rohingya hopes rest on the ICJ verdict; UNHCR warns nearly 90 million displaced people face severe climate risks; OECD says migration to developed countries fell for a second year."
+    },
+    {
+      "key": "financial",
+      "intensity": 8,
+      "proximity": 3,
+      "trend": "rising",
+      "how_it_reaches_sg": "Rate, currency and AI-valuation shocks move the STI, banks, S-REITs and the US tech holdings Singapore investors own, and higher US rates feed into local borrowing costs.",
+      "evidence": "Jensen Huang resigned and Nvidia's default risk nears a record high; Treasury selloff accelerates with the US 10-year at 5.10%; dollar at a 19-month high on Fed hike bets; rupiah at a record low prompting BI intervention; yen nears 160; Nikkei bear market deepens; US home sales lowest since 2010; gold down 3.0%."
+    },
+    {
+      "key": "pandemic",
+      "intensity": 8,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "Outbreaks reach Singapore mainly through travel and imported cases; bird flu in Japan is the nearest signal today.",
+      "evidence": "MSF says Congo's Ebola outbreak is still out of control after six months, with attacks on health workers and missing funds; Japan confirms first bird flu of the season in Kyoto, culling 200,000 birds; bird flu spreads to Oregon dairy cattle; US measles worst in 35 years; Florida dengue outbreak."
+    },
+    {
+      "key": "shipping",
+      "intensity": 7,
+      "proximity": 3,
+      "trend": "rising",
+      "how_it_reaches_sg": "As a top transshipment and bunkering port on the Strait of Malacca, Singapore feels Gulf disruption in freight costs and rerouting, and piracy in its own strait.",
+      "evidence": "Four tankers struck in Hormuz and 50 ships attacked in 45 days; IMO urges crackdown on false-flag ships in Hormuz; ReCAAP issues alert over Singapore Strait as robberies spike after months of decline; Soren Toft says port congestion has become the new normal; Hapag-Lloyd profit hits $1bn on high freight rates."
+    }
+  ],
+  "markets": {
+    "mood": -2,
+    "mood_word": "Shaken",
+    "summary": "Jensen Huang's resignation as Nvidia CEO hit AI stocks globally: the S&P 500 and Nasdaq each fell 0.4% and semiconductors 0.5%, though the S&P recovered intraday and energy stocks gained. A Treasury selloff took the US 10-year yield to 5.10%, the dollar hit a 19-month high and gold fell 3.0%, while the rupiah hit a record low and the Nikkei's bear market deepened. Asian stocks were fragile and the STI slipped 0.1%, with CDL shares down 6.7% after its profit warning.",
+    "top_stories": [
+      {
+        "headline": "Nvidia CEO Jensen Huang resigns; global AI stocks sink and Nvidia's market cap falls below $4 trillion",
+        "sentiment": -2,
+        "why": "Losing its CEO puts the AI trade's main stock in question, with default protection near record highs and its Asian supply chain bracing for change."
+      },
+      {
+        "headline": "Treasury selloff accelerates, dollar hits 19-month high as Fed hike bets grow",
+        "sentiment": -2,
+        "why": "A 5.10% US 10-year yield pressures equity valuations, emerging-market currencies and rate-sensitive assets such as REITs."
+      },
+      {
+        "headline": "Rupiah's drop to record low spurs Bank Indonesia intervention; MSCI to remove Barito Pacific from its indexes",
+        "sentiment": -1,
+        "why": "Pressure on Indonesia's currency and market status is a regional risk for Singapore investors with ASEAN exposure."
+      },
+      {
+        "headline": "CDL shares fall 6.7% after warning of significantly weaker H2; STI down 0.1%",
+        "sentiment": -1,
+        "why": "Persistent inflation and high rates are delaying property deals, weighing on a major Singapore-listed developer."
+      },
+      {
+        "headline": "Oil rises on Iran war uncertainty; gold slides below $3,900",
+        "sentiment": -1,
+        "why": "Energy stocks gained on higher crude while gold fell 3.0% as the dollar and yields rose."
+      }
+    ],
+    "sg_investor_note": "US tech holdings face Nvidia leadership risk and 5.1% Treasury yields, which also pressure S-REIT and property valuations such as CDL; a strong US dollar lifts the SGD value of US assets but weighs on regional currencies like the rupiah. CPF and SSB balances are unaffected by these price swings."
+  },
+  "bottom_line": "A Singaporean is slightly closer to being affected than yesterday: energy is still the most direct channel, with Brent up 3.2% to near $96 after four tankers were struck in Hormuz, and rice prices are climbing as India weighs export curbs. Close to home, another healthcare data breach at AIC, a ReCAAP robbery alert for the Singapore Strait and moderate haze are today's tangible concerns, while the Nvidia shake-up and 5.1% US yields hit investment portfolios.",
+  "watch_next": [
+    "Further tanker strikes in Hormuz or on Saudi energy sites pushing Brent toward $100, which would feed power and fuel costs",
+    "Whether India reimposes broken rice export restrictions",
+    "More sea robberies in the Singapore Strait following the ReCAAP alert",
+    "US 10-year yield and dollar moves after the Treasury selloff, and pressure on the rupiah",
+    "PSI moving above 100 as El Nino strengthens"
+  ]
+}
