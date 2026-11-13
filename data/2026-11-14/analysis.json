@@ -1,0 +1,218 @@
+{
+  "regions": [
+    {
+      "region": "singapore",
+      "mood": -1,
+      "mood_word": "rattled",
+      "summary": "Local coverage is dominated by tech disruption: the global Microsoft outage hit government, MAS and bank e-mails (Singpass, emergency and core banking services were not affected), the CSA says reported cyber incidents have tripled, and a fifth suspect was handed 41 charges in the Nvidia chips case. Offsetting this, about 3 million Singaporeans will get $100-$250 Assurance Package payouts in December, and ST Engineering, SIA and Singtel reported strong results. MOM flags slower hiring and 'job hugging' despite low unemployment.",
+      "top_stories": [
+        {
+          "headline": "Global Microsoft Outlook/Teams outage hits Singapore government, MAS and banks; Singpass, emergency and core banking not affected",
+          "sentiment": -1,
+          "why": "Shows how much daily public and business operations depend on one foreign cloud provider, though critical services held up."
+        },
+        {
+          "headline": "CSA urges all organisations to beef up cyberdefences as reported incidents triple; PDPC sees no clear link between recent data breaches",
+          "sentiment": -1,
+          "why": "A sustained rise in cyber incidents and consumer data breaches touches ordinary residents' personal data directly."
+        },
+        {
+          "headline": "Man handed 41 charges in Nvidia chips case as Singapore's AI chip probe widens",
+          "sentiment": -1,
+          "why": "Puts Singapore at the centre of the US-China AI chip fight, with headlines saying it received little US help in the probe."
+        },
+        {
+          "headline": "About 3 million Singaporeans to receive $100-$250 Assurance Package cash payouts in December",
+          "sentiment": 1,
+          "why": "Direct cost-of-living support for most households ahead of year-end."
+        },
+        {
+          "headline": "MOM plans more support for mid-career workers and PMETs, longer traineeships for graduates, citing slower hiring",
+          "sentiment": 0,
+          "why": "Signals the government sees a softening job market even with low unemployment."
+        }
+      ]
+    },
+    {
+      "region": "world",
+      "mood": -2,
+      "mood_word": "jittery",
+      "summary": "The US is absorbing several shocks at once: an FAA nationwide ground stop over 'extraordinary circumstances', a Microsoft 365 outage with no recovery timeline, and fallout from Jensen Huang's exit from Nvidia amid a spy scandal. In the Gulf, Iran targeted a US military site for the first time in two months as hopes for a deal fade and Israel presses Trump to resume the war. Russia is reviving demands that NATO retrench as Europe joins Ukraine peace talks.",
+      "top_stories": [
+        {
+          "headline": "Iran targets US military site in Gulf for first time in two months as hopes for a deal fade; Israel presses Trump to resume war",
+          "sentiment": -2,
+          "why": "Renewed escalation threatens Hormuz flows that set Asian energy prices."
+        },
+        {
+          "headline": "FAA issues nationwide ground stop due to 'extraordinary circumstances'",
+          "sentiment": -1,
+          "why": "Grounding of US flights, attributed in trend headlines to an air traffic control communication issue, is a major disruption to the world's largest aviation market."
+        },
+        {
+          "headline": "Microsoft 365 outage continues with no timeline for recovery; Microsoft rules out malicious cyber or AI activity",
+          "sentiment": -1,
+          "why": "Hit governments and businesses worldwide, including Japan's government switching to phones."
+        },
+        {
+          "headline": "Nvidia's CEO is ousted after spy affair; US lawmakers summon Jensen Huang and Trump advisers clash over Lutnick's handling",
+          "sentiment": -1,
+          "why": "Leadership turmoil at the AI bellwether is tied to US-China chip policy and wiped hundreds of billions off market value."
+        },
+        {
+          "headline": "Russia revives demand that NATO retrench to secure Ukraine deal; EU bodies and five nations to join peace talks",
+          "sentiment": 0,
+          "why": "Talks are moving but Moscow's terms suggest a deal remains distant."
+        }
+      ]
+    },
+    {
+      "region": "china",
+      "mood": -1,
+      "mood_word": "guarded",
+      "summary": "Official media (China edition) project Xi leading the Asia-Pacific 'family', Wang Yi diplomacy with South Korea and the US, and Premier Li Qiang's upcoming trip to Thailand and the China-ASEAN summit in the Philippines. Domestic hot lists mix a pinned Xi instruction on SOE party-building and a 200 billion yuan PBOC outright reverse repo with consumer worries (beef prices up 27%, DJI price rises, diabetes among young people) and a debunked Datong earthquake rumour. Foreign coverage (BBC) highlights Chinese online memes about Huang's spy scandal, while Hang Seng Tech fell 6.5% on the week.",
+      "top_stories": [
+        {
+          "headline": "Premier Li Qiang to visit Thailand and attend China-ASEAN leaders' meeting in the Philippines (official media)",
+          "sentiment": 1,
+          "why": "Beijing's regional diplomacy runs alongside South China Sea code talks reported 70% complete."
+        },
+        {
+          "headline": "PBOC launches 200 billion yuan outright reverse repo; total social financing stock up 7.2% (domestic hot list / official media)",
+          "sentiment": 0,
+          "why": "Steady liquidity support suggests policymakers are still leaning against weak credit growth, with yuan loans up only 4.7%."
+        },
+        {
+          "headline": "Chinese online reaction to Jensen Huang's resignation: 'spy' memes, election theories and a stock 'black swan' (BBC, foreign lens; Zhihu asks if he was a midterm casualty)",
+          "sentiment": -1,
+          "why": "The Nvidia affair goes to the heart of China's access to US AI chips."
+        },
+        {
+          "headline": "China blocks SoftBank's acquisition of ABB's robotics business (Zhihu hot list)",
+          "sentiment": -1,
+          "why": "Beijing is using deal reviews as a tool in tech competition, raising friction with foreign investors."
+        },
+        {
+          "headline": "Datong mining-subsidence 'earthquake' claim debunked as rumour; 15 arrested over Peace Hotel bill fraud (Baidu/Toutiao)",
+          "sentiment": 0,
+          "why": "The hot lists today are about policing rumours and fraud more than any big domestic shock."
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "key": "war",
+      "intensity": 8,
+      "proximity": 3,
+      "trend": "rising",
+      "how_it_reaches_sg": "Through energy prices and Hormuz shipping (Asia is turning back to Mideast oil), jet fuel costs for SIA, and inflation and rate expectations that move SGD and local borrowing costs.",
+      "evidence": "Iran targets US military site in Gulf for first time in two months as hopes for a deal fade; Mossad chief in Washington as Netanyahu presses Trump to resume war; UN Security Council says fragile Gulf calm tested; US Treasury warns of an Iran-war energy 'shock'; Ukraine claims record 3,000 Russian casualties in one day."
+    },
+    {
+      "key": "regional_flashpoint",
+      "intensity": 7,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "South China Sea and Taiwan Strait tension sits on Singapore's sea lanes; the US-China AI chip fight is now playing out in Singapore's courts and in its diplomatic balancing.",
+      "evidence": "ASEAN-China South China Sea code of conduct reported 70% complete but unlikely to be finalised this year; Australia and Philippines to sign defence deal; Japan think tank says China eyes South China Sea control for a Taiwan invasion; headlines call Singapore a US-China AI chip battleground."
+    },
+    {
+      "key": "oil_energy",
+      "intensity": 8,
+      "proximity": 4,
+      "trend": "steady",
+      "how_it_reaches_sg": "About 95% of Singapore's electricity comes from imported gas including LNG, so Hormuz LNG and crude disruptions feed electricity tariffs, pump prices and airline fuel costs.",
+      "evidence": "Brent 96.08 (1d +0.3%, 5d -2.3%); Iran says an LNG ship hit a mine and exploded in Hormuz; Hormuz tanker crossings lowest in over two months; oil settled $3 higher on attacks on Saudi energy sites; IEA says global supply back in surplus; SIA, JAL and ANA face expiring jet fuel hedges."
+    },
+    {
+      "key": "food",
+      "intensity": 7,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "Singapore imports over 90% of its food, so rice export prices in Thailand, Vietnam and India and El Nino crop damage pass into hawker and grocery prices.",
+      "evidence": "Rough rice 18.38 (5d +3.0%, z +1.8); rice export prices rise in India, Thailand and Vietnam; World Bank says conflicts and El Nino tighten grain supplies; Sudan famine deepening; USD/SGD z +2.2 makes dollar-priced imports dearer."
+    },
+    {
+      "key": "environment",
+      "intensity": 6,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "Transboundary haze from Indonesian peat fires, worsened by El Nino, affects Singapore's air quality.",
+      "evidence": "PSI 24h 54-78 (moderate, highest in the west); studies say El Nino and climate change supercharged Indonesia fires, with burned area 18 times the size of London; Prabowo attends ASEAN talks amid haze pressure; Shanmugam expects companies to cooperate with the haze investigation."
+    },
+    {
+      "key": "migration",
+      "intensity": 4,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "Mainly through regional instability such as Myanmar and Rohingya displacement by sea, not direct arrivals.",
+      "evidence": "US Supreme Court to consider Trump's asylum ban; Rohingya refugees face food shortages; ICJ case on Rohingya; ASEAN summit has Myanmar in focus."
+    },
+    {
+      "key": "financial",
+      "intensity": 8,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "US yields above 5% and Fed rate-hike bets pull on SORA-linked mortgages and REIT valuations; a strong dollar and AI-stock volatility hit regional equities and CPF-adjacent investment portfolios.",
+      "evidence": "US 10-year 5.15% (5d +6.1%); Fed's Waller, Bowman and Goolsbee keep rate-hike bets alive; dollar heads for its biggest weekly gain in two months; US home sales lowest since the Great Recession; trucking recession; STI down about 1% on Nvidia jitters."
+    },
+    {
+      "key": "pandemic",
+      "intensity": 8,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "Through travel and hub connectivity; bird flu in Japan and Australia could affect poultry and egg imports.",
+      "evidence": "US measles cases top 5,400 with 10 deaths; DR Congo Ebola response hampered by armed groups six months in; Japan culls 40,000 chickens in its second bird flu outbreak; highly pathogenic bird flu in a nature reserve (SCMP)."
+    },
+    {
+      "key": "shipping",
+      "intensity": 7,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "As a top transshipment and bunkering port on the Strait of Malacca, Singapore feels freight rates, Hormuz rerouting and piracy in its own strait.",
+      "evidence": "CMA CGM profit triples as freight rates surge; Hormuz vessel attacks continue; ReCAAP alert as Singapore Strait robberies spike after months of decline; Singapore fuel oil stocks up 4%; a Singapore-registered ship came into contact with a US bridge."
+    }
+  ],
+  "markets": {
+    "mood": -2,
+    "mood_word": "shaken",
+    "summary": "Nvidia's leadership turmoil drove a sharp tech sell-off: the Philadelphia semiconductor index fell 3.4% and the Nasdaq 0.9%, though Wall Street still logged a winning week. US 10-year yields rose to 5.15% on Fed rate-hike bets and the dollar strengthened, while gold slid to a 13-month low. In Asia, the STI fell nearly 1% with Genting Singapore at a one-year low, and Hang Seng Tech lost 6.5% on the week.",
+    "top_stories": [
+      {
+        "headline": "Nasdaq in red as Nvidia wipes out $650 billion; global AI stocks sink after CEO's exit",
+        "sentiment": -2,
+        "why": "The AI bellwether's leadership vacuum hit chipmakers including SK Hynix, AMD and Broadcom."
+      },
+      {
+        "headline": "Fed officials keep rate-hike bets alive; US 10-year at 5.15% and dollar set for biggest weekly gain in two months",
+        "sentiment": -1,
+        "why": "Higher-for-longer US rates pressure equities, REITs and Asian currencies."
+      },
+      {
+        "headline": "STI drops nearly 1% tracking regional losses; Genting Singapore hits one-year low as high rollers play less",
+        "sentiment": -1,
+        "why": "Singapore stocks followed the Nvidia jitters and rate-hike worries."
+      },
+      {
+        "headline": "Singtel lifts FY2027 guidance, ST Engineering order book hits record $37.7b, SIA net profit quadruples",
+        "sentiment": 1,
+        "why": "Solid earnings from Singapore blue chips provide some support for the local market."
+      },
+      {
+        "headline": "Applied Materials and Cisco lift forecasts on strong AI demand; Anthropic IPO reportedly six times oversubscribed",
+        "sentiment": 1,
+        "why": "Demand for AI hardware and capital remains strong despite the Nvidia shock."
+      }
+    ],
+    "sg_investor_note": "Exposures to US tech and AI chip stocks took the biggest hit this week, while STI and REIT holdings face pressure from US yields above 5% and a stronger dollar. CPF and SSB balances don't move with these price swings."
+  },
+  "bottom_line": "A Singaporean is touched today mostly through infrastructure and prices: the Microsoft outage disrupted government and bank e-mail, cyber incidents have tripled, and energy costs stay exposed to fresh Iran-US escalation and an LNG ship explosion in Hormuz. Haze is moderate (PSI 54-78) and rice prices are firming. December's Assurance Package payouts offer some relief.",
+  "watch_next": [
+    "Whether Iran-US strikes resume in the Gulf, or LNG and tanker traffic through Hormuz falls further",
+    "US inflation data and Fed rate-hike decisions with the 10-year above 5%",
+    "Nvidia's CEO succession and any change to US chip export rules affecting Singapore's chip probe",
+    "PSI readings and Indonesian fire hotspots as El Nino persists",
+    "ASEAN-China summit outcomes on the South China Sea code of conduct"
+  ]
+}
