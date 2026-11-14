@@ -1,0 +1,218 @@
+{
+  "regions": [
+    {
+      "region": "singapore",
+      "mood": -1,
+      "mood_word": "wary",
+      "summary": "Data security leads local coverage: about 140,000 migrant worker records were exposed in Fullerton Health's breach, at least $31,000 was lost to iMessage phishing scams in two weeks, and the CSA says reported cyber incidents have tripled. The Microsoft outage is over, with GovTech saying government Outlook is fully restored, and about 3 million Singaporeans will get $100-$250 Assurance Package payouts in December. PM Wong is in Manila for the ASEAN Summit, where ASEAN signed a region-wide digital economy pact, while the Jensen Huang affair is framed as a headache for business-friendly Singapore.",
+      "top_stories": [
+        {
+          "headline": "Records of about 140,000 migrant workers exposed in Fullerton Health's data breach; new server planned",
+          "sentiment": -1,
+          "why": "One of the largest recent personal-data exposures in Singapore, coming as the CSA says reported cyber incidents have tripled."
+        },
+        {
+          "headline": "Microsoft Outlook services for Singapore Government fully restored, says GovTech; banks' e-mail back after more than 24 hours of global disruption",
+          "sentiment": 1,
+          "why": "Ends a disruption that hit government, MAS and bank communications, though it showed reliance on one foreign provider."
+        },
+        {
+          "headline": "Nvidia: How the Jensen Huang scandal exposed a headache for business-friendly Singapore (BBC); Singapore authorities contradict Super Micro's cooperation claims",
+          "sentiment": -1,
+          "why": "Keeps Singapore in the middle of the US-China AI chip fight, with a fake Zaobao report about Huang also circulating."
+        },
+        {
+          "headline": "ASEAN signs world's first region-wide digital economy pact as PM Wong attends the 49th ASEAN Summit in Manila",
+          "sentiment": 1,
+          "why": "The framework, taking effect from early 2027, supports the trade and digital services Singapore's economy depends on."
+        },
+        {
+          "headline": "About 3 million Singaporeans to receive $100-$250 Assurance Package cash payouts in December",
+          "sentiment": 1,
+          "why": "Direct cost-of-living support for most households ahead of year-end."
+        }
+      ]
+    },
+    {
+      "region": "world",
+      "mood": -2,
+      "mood_word": "uneasy",
+      "summary": "The US is cleaning up after Friday's nationwide flight ground stop, which cancelled thousands of flights, while Netanyahu says it is time to remove the Iran threat 'once and for all' and Iran says three tankers caught fire after hitting mines in Hormuz. Zelensky says the US floated Ukraine ceding Donbas in exchange for NATO membership, and the US has lost its measles elimination status. Brighter notes: Microsoft services are fully restored, all passengers were rescued after a New Orleans cruise ship collision, and SpaceX caught a Starship upper stage for the first time.",
+      "top_stories": [
+        {
+          "headline": "Netanyahu says it's time to remove Iran threat 'once and for all'; Iran says three tankers on fire after hitting mines in Hormuz",
+          "sentiment": -2,
+          "why": "Fresh escalation signals around the Strait of Hormuz threaten the energy flows that set Asian fuel and power prices."
+        },
+        {
+          "headline": "Thousands of flights cancelled after Friday's US nationwide ground stop; Trump says air traffic control failure unrelated to a cyberattack",
+          "sentiment": -1,
+          "why": "A system failure in the world's largest aviation market stranded travellers and put the White House under pressure."
+        },
+        {
+          "headline": "US has floated Ukraine ceding Donbas for NATO membership, Zelensky says; EU bodies and five nations to join peace talks",
+          "sentiment": 0,
+          "why": "Peace terms are being discussed but Zelensky says Putin does not support a ceasefire."
+        },
+        {
+          "headline": "The US has lost measles elimination status as Pennsylvania and Wisconsin report more deaths",
+          "sentiment": -1,
+          "why": "A marker of eroding public health defences in a major travel hub."
+        },
+        {
+          "headline": "Nvidia board urged by two major investors to consider Jensen Huang's return; senator says Lutnick 'must go'",
+          "sentiment": -1,
+          "why": "Leadership uncertainty at the AI bellwether is now a political fight over US chip policy."
+        }
+      ]
+    },
+    {
+      "region": "china",
+      "mood": -1,
+      "mood_word": "subdued",
+      "summary": "Official media (China edition) focus on building an Asia-Pacific community at APEC, party plenum study tours, and a state media line that Huang's departure does not change China's direction; Iran's claim to have downed a US MQ-1 drone also features. Domestic hot lists (Baidu pinned item on Xi and APEC) mix the national football team's 2-0 win over Malaysia and a CAR-T cancer drug entering the national insurance list with signs of weak prices and credit: pork at a 10-year low, 'meat cheaper than vegetables' and a 1.46 trillion yuan fall in household loans in the first ten months. Foreign coverage (Nikkei) says China sees Huang's swift downfall as a political hit.",
+      "top_stories": [
+        {
+          "headline": "Pork prices hit a 10-year low and household loans fell 1.46 trillion yuan in the first ten months (Toutiao/Zhihu hot lists)",
+          "sentiment": -1,
+          "why": "Falling food prices and shrinking household borrowing point to weak consumer demand."
+        },
+        {
+          "headline": "2026 national medical insurance list adds 107 drugs, including a 1.29 million yuan CAR-T cancer therapy (official media and Toutiao)",
+          "sentiment": 1,
+          "why": "Brings very expensive cancer treatment within reach of ordinary insured patients."
+        },
+        {
+          "headline": "Official media: Huang's exit will not change China's direction; Nikkei says Beijing sees his downfall as a political hit (official and foreign lenses)",
+          "sentiment": -1,
+          "why": "The Nvidia affair touches China's access to US AI chips and its tech ambitions."
+        },
+        {
+          "headline": "Xi's remarks on Asia-Pacific cooperation pinned atop Baidu as official media promote an Asia-Pacific community at APEC; White House confirms US-China-Russia talks on Apec sidelines",
+          "sentiment": 0,
+          "why": "Beijing is projecting regional leadership while great-power talks take place on the summit sidelines."
+        },
+        {
+          "headline": "CSRC chief Wu Qing says China's A-share market conditions are 'unique in the world'; ICBC, ABC and PICC get approval for about 275 billion yuan share placements (hot lists)",
+          "sentiment": 0,
+          "why": "Regulators are talking up the stock market while big state financial firms raise capital."
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "key": "war",
+      "intensity": 8,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "Through energy prices and Hormuz shipping, jet fuel costs for Asian airlines, and inflation and rate expectations that move SGD and local borrowing costs; Myanmar's conflict sits in the region.",
+      "evidence": "Netanyahu says it's time to remove the Iran threat 'once and for all'; Iran says it shot down a US MQ-1 drone (China edition); UN says 25 seafarers killed in and around Hormuz since the war began; Myanmar airstrike on a displaced persons camp kills 12; US floated Ukraine ceding Donbas for NATO membership; Russian casualties reported at 450,000."
+    },
+    {
+      "key": "regional_flashpoint",
+      "intensity": 7,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "South China Sea and Taiwan Strait tension sits on Singapore's sea lanes; the US-China AI chip fight is playing out in Singapore's investigations and diplomatic balancing.",
+      "evidence": "ASEAN-China South China Sea code of conduct reported 77-90% complete with 'sticking points' remaining; Philippines, US, Japan and Australia agree a joint defence coordination centre; Trump to join ASEAN leaders in Manila on Nov 17; White House confirms US-China-Russia trilateral talks at Apec."
+    },
+    {
+      "key": "oil_energy",
+      "intensity": 8,
+      "proximity": 4,
+      "trend": "steady",
+      "how_it_reaches_sg": "About 95% of Singapore's electricity comes from imported gas including LNG, so Hormuz disruptions feed electricity tariffs, pump prices and airline fuel costs.",
+      "evidence": "Iran says three tankers caught fire after hitting mines in Hormuz; ASEAN summit framed by an energy crisis, with the ASEAN Secretary-General calling for regional oil reserves and the Philippines seeking emergency oil access; EIA raises oil price forecasts as stockpiles drain; but Brent 95.84 (5d -2.5%) and oil heads for a second weekly drop on supply surplus; jet fuel hedge expiries pressure Asian airlines."
+    },
+    {
+      "key": "food",
+      "intensity": 7,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "Singapore imports over 90% of its food, so El Nino crop damage, regional rice prices and fertiliser flows through Hormuz pass into hawker and grocery prices.",
+      "evidence": "Rough rice 18.02 (1d -1.5%, 5d +1.0%, z +1.5); UN says global food prices eased on cheaper grains, dairy and meat; ESA says El Nino 2026 has begun, with 'super El Nino' talk; Brazil's 2027 grain output forecast to fall 2.6%; India's rabi sowing lags 11%; UN urges Iran and US to let fertilisers through Hormuz; USD/SGD z +2.1."
+    },
+    {
+      "key": "environment",
+      "intensity": 6,
+      "proximity": 3,
+      "trend": "easing",
+      "how_it_reaches_sg": "Transboundary haze from Indonesian peat fires, worsened by El Nino, affects Singapore's air quality.",
+      "evidence": "PSI 24h 35-52, down from 54-78 yesterday; Indonesia says Malaysia and Singapore 'welcome' eased haze; nearly 3 million hectares burnt in Indonesia this year, mostly blamed on El Nino; ASEAN fast-tracks a regional haze control centre; data centres in Batam and Johor straining water and power."
+    },
+    {
+      "key": "migration",
+      "intensity": 4,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "Mainly through regional instability such as Myanmar's conflict and displacement, not direct arrivals.",
+      "evidence": "Myanmar airstrike on a displaced persons camp kills 12; Sudan humanitarian crisis worsens as aid falls; US Supreme Court to hear Trump's asylum ban; Singapore launches a network to deliver Gaza aid."
+    },
+    {
+      "key": "financial",
+      "intensity": 8,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "US yields above 5% and Fed rate-hike bets pull on SORA-linked mortgages and REIT valuations; a strong dollar and AI-stock and crypto volatility hit regional equities and retail portfolios.",
+      "evidence": "US 10-year 5.15% (5d +6.1%); Asian bond yields rise on Fed hike expectations; bitcoin fell below $68,000, lowest since August, as the crypto sell-off deepens; Binance targets reopening withdrawals after $6.3 billion stolen in October; China household loans down 1.46 trillion yuan in ten months."
+    },
+    {
+      "key": "pandemic",
+      "intensity": 8,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "Through travel and hub connectivity; bird flu spreading in Europe and elsewhere could affect poultry and egg imports.",
+      "evidence": "US loses measles elimination status with more deaths in Pennsylvania and Wisconsin; WHO verifies 81 attacks on Congo health facilities during the Ebola outbreak; bird flu risk rises sharply across Europe; avian flu at a Canadian poultry show; Newcastle disease in Sweden."
+    },
+    {
+      "key": "shipping",
+      "intensity": 7,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "As a top transshipment and bunkering port on the Strait of Malacca, Singapore feels freight rates, Hormuz and Red Sea rerouting, and vessel incidents.",
+      "evidence": "Tankers hit mines in Hormuz; UN warns of rising maritime attacks in Hormuz and the Red Sea; Saudis reportedly plan an assault on the Houthis to break the Red Sea chokehold; Drewry WCI down 1.9% but transpacific rates lofty as US imports top pandemic peak; Singapore-registered ship came into contact with a US bridge."
+    }
+  ],
+  "markets": {
+    "mood": -2,
+    "mood_word": "shaken",
+    "summary": "Markets were closed for the weekend, so Friday's moves stand: Nvidia uncertainty pushed the Philadelphia semiconductor index down 3.4% and the Nasdaq 0.9%, while US 10-year yields rose to 5.15% on Fed rate-hike expectations and the dollar climbed. The STI fell 1.0% on bank losses and Nvidia jitters and the Hang Seng 1.5%, with Hang Seng Tech down 6.5% on the week, though Jakarta rose 1.8%. Bitcoin hit its lowest since August and gold is at a 13-month low.",
+    "top_stories": [
+      {
+        "headline": "S&P 500 and Nasdaq end lower as Nvidia uncertainty weighs on tech; investors urge board to consider Huang's return",
+        "sentiment": -2,
+        "why": "The AI bellwether has no succession plan, and reports say it approached Arm's Rene Haas, keeping chip stocks volatile."
+      },
+      {
+        "headline": "Asian bond yields rise on growing expectations of a Fed rate hike; dollar climbs with US yields",
+        "sentiment": -1,
+        "why": "Higher-for-longer US rates pressure equities, REITs and Asian currencies."
+      },
+      {
+        "headline": "Singapore stocks slide nearly 1% as banking losses and Nvidia jitters weigh; Hang Seng Tech plunges 6.5% in a week",
+        "sentiment": -1,
+        "why": "Regional markets are absorbing the AI supply chain shock and rate worries."
+      },
+      {
+        "headline": "Bitcoin falls below $68,000, lowest since August, as crypto sell-off deepens",
+        "sentiment": -1,
+        "why": "Speculative assets are being sold alongside tech."
+      },
+      {
+        "headline": "Goldman Sachs sees 19% return for Asia ex-Japan stocks in 2027; Anthropic IPO reportedly six times oversubscribed",
+        "sentiment": 1,
+        "why": "Demand for AI capital and a bullish regional outlook offset some of the gloom."
+      }
+    ],
+    "sg_investor_note": "STI, bank and REIT exposures face pressure from US yields above 5% and a stronger dollar, while US tech and AI chip holdings remain volatile on Nvidia's leadership vacuum. CPF and SSB balances don't move with these price swings."
+  },
+  "bottom_line": "A Singaporean is touched today mainly through personal data and prices: 140,000 migrant worker records were exposed in the Fullerton Health breach and phishing scams continue, while energy costs stay exposed to tanker mine strikes in Hormuz and Israeli talk of finishing off the Iran threat. Haze has eased (PSI 35-52) and the Microsoft outage is over. December's Assurance Package payouts offer some relief.",
+  "watch_next": [
+    "Further tanker mine strikes or Israel-Iran escalation affecting LNG and crude flows through Hormuz",
+    "ASEAN Summit outcomes in Manila, including Trump's Nov 17 meeting and the South China Sea code of conduct",
+    "Fed rate-hike signals with the US 10-year above 5%, and the STI and REITs' reaction",
+    "Nvidia's CEO succession and any US chip export changes touching Singapore's investigations",
+    "PSI readings and Indonesian hotspots as El Nino takes hold"
+  ]
+}
