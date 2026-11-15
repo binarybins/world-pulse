@@ -1,0 +1,75 @@
+{
+ "regions": [
+  {
+   "region": "singapore",
+   "mood": -1,
+   "mood_word": "uneasy",
+   "summary": "Local coverage is mixed: Indonesia's President Prabowo apologised to Singapore and Malaysia over transboundary haze while PM Wong pushed at the Manila ASEAN Summit for a regional haze platform and deeper integration, and around 3 million Singaporeans will get Assurance Package payouts in December. Against that sit a run of road deaths (a fourth fatality in four days, including national triathlete Russell Lee), the Fullerton Health breach of 140,000 migrant worker records, iMessage phishing losses, and the Nvidia leadership scandal touching Singapore-based Megaspeed.",
+   "top_stories": [
+    {"headline": "Indonesia's Prabowo apologises to Singapore and Malaysia over transboundary haze; PM Wong calls for an ASEAN-wide haze platform", "sentiment": 1, "why": "A rare public apology and a push to widen the Singapore-Indonesia task force bear directly on the air Singaporeans breathe each fire season."},
+    {"headline": "Singapore to inherit unfinished ASEAN-China South China Sea code of conduct talks as incoming ASEAN chair", "sentiment": 0, "why": "The Philippines says finishing the code is now 'in Singapore's hands', with key issues unresolved, putting Singapore at the centre of the region's main security negotiation."},
+    {"headline": "Megaspeed says Alice Huang left in August 2025 and opens internal probe into China chip supply claims", "sentiment": -1, "why": "A Singapore-based firm is caught up in the Nvidia scandal and US national security concerns over chip controls."},
+    {"headline": "140,000 migrant worker records hit in Fullerton Health cyberbreach; police warn of iMessage delivery phishing losing over $31k", "sentiment": -1, "why": "Data exposure and scams remain the most direct everyday risks to people in Singapore."},
+    {"headline": "About 3 million Singaporeans to receive $100-$250 Assurance Package cash payouts in December", "sentiment": 1, "why": "Direct cost-of-living support arrives as energy and food prices stay elevated."}
+   ]
+  },
+  {
+   "region": "world",
+   "mood": -2,
+   "mood_word": "tense",
+   "summary": "The Iran conflict escalated again: Iran struck Bahrain twice claiming retaliation against the US, launched new drone attacks, and says tankers hit mines near Hormuz with one supertanker sinking. In the US, thousands of flights were cancelled or delayed after a nationwide grounding, the US lost measles elimination status, and Africa CDC says Congo's Ebola outbreak is still out of control; Zelenskyy says the US suggested Kyiv cede land for NATO membership.",
+   "top_stories": [
+    {"headline": "Iran targets Bahrain twice and raises stakes with new drone attacks; says it won't stay in 'neither war nor peace'", "sentiment": -2, "why": "Renewed strikes on a Gulf state hosting US forces widen the war that is already disrupting energy flows."},
+    {"headline": "Iran says two oil tankers hit mines near the Strait of Hormuz and a supertanker carrying 2 million barrels sank", "sentiment": -2, "why": "Mine strikes on tankers are a direct threat to the world's key oil chokepoint."},
+    {"headline": "US suggested Kyiv cede land to Russia in exchange for joining NATO, Zelenskyy says, as Russia launches mass attack on Odesa", "sentiment": -1, "why": "Peace terms remain contested while fighting continues on both sides."},
+    {"headline": "Africa CDC says Congo Ebola outbreak still out of control after six months, with 11,145 cases and 5,437 deaths reported", "sentiment": -2, "why": "A large, uncontrolled Ebola outbreak alongside US measles resurgence shows public health systems under strain."},
+    {"headline": "Thousands of US flights cancelled or delayed after nationwide grounding; two planes collide on taxiway in Miami", "sentiment": -1, "why": "A major US air traffic disruption, with Trump urging Congress to fund an air traffic control overhaul (China edition)."}
+   ]
+  },
+  {
+   "region": "china",
+   "mood": -1,
+   "mood_word": "guarded",
+   "summary": "The official lens (China edition of Google News) focuses on APEC preparations in Shenzhen, Li Qiang arriving in Manila for China-ASEAN talks, rail freight growth, and the PBOC raising the FX deposit reserve ratio to 6%; it also reports Iran attacking a US base and a tanker hitting a mine east of Hormuz. The domestic hot list (Toutiao only; Baidu and Zhihu failed) is mostly lifestyle and esports, with fuel price adjustments, a slowing shift of household deposits, and a Chinese envoy saying war in the Gulf must be stopped. Foreign coverage centres on whether Nvidia 'goosed' earnings with suspect China chip sales and on unfinished South China Sea code talks.",
+   "top_stories": [
+    {"headline": "ASEAN and China fail to conclude South China Sea code of conduct; provisional agreement on about 80% of text (foreign and regional coverage)", "sentiment": -1, "why": "The end-2026 target is missed and the Philippines-China rift is reported to be deepening."},
+    {"headline": "Li Qiang arrives in Manila for China-ASEAN leaders' meeting; Shenzhen wraps up APEC preparations (official lens)", "sentiment": 1, "why": "Beijing's narrative stresses regional diplomacy and hosting APEC."},
+    {"headline": "PBOC raises foreign-exchange deposit reserve ratio to 6% (official lens)", "sentiment": 0, "why": "A currency-management step reported in state-linked financial media."},
+    {"headline": "US Treasury's Bessent questions whether Nvidia 'goosed' earnings with suspect China chip sales (foreign coverage)", "sentiment": -1, "why": "The Nvidia scandal is turning into scrutiny of chip exports to China."},
+    {"headline": "Fuel prices to be adjusted at midnight on Nov 26; household deposit shift slows (domestic hot list, Toutiao)", "sentiment": 0, "why": "What Chinese users click on is mostly everyday costs and entertainment, not geopolitics."}
+   ]
+  }
+ ],
+ "themes": [
+  {"key": "war", "intensity": 8, "proximity": 3, "trend": "rising", "how_it_reaches_sg": "The Iran war reaches Singapore through oil and LNG prices, Gulf shipping risk and regional energy security, which dominated the ASEAN Summit agenda.", "evidence": "Iran targets Bahrain twice after months of quiet; new Iranian drone attacks; Iran vows to find two US Navy officers; Houthis advance in Yemen and release 600 detainees; Russia mass attack on Odesa Oblast while Ukraine strikes a Russian airfield; Zelenskyy says US suggested ceding land for NATO entry."},
+  {"key": "regional_flashpoint", "intensity": 7, "proximity": 2, "trend": "steady", "how_it_reaches_sg": "Singapore becomes ASEAN chair and inherits the South China Sea code talks; tension in sea lanes next to Singapore affects trade and regional stability.", "evidence": "ASEAN and China fail to conclude the code of conduct, with provisional agreement on about 77-80%; 'We leave it up to Singapore'; Australia and Philippines sign a defence pact; rift deepens between the Philippines and China."},
+  {"key": "oil_energy", "intensity": 8, "proximity": 4, "trend": "rising", "how_it_reaches_sg": "Singapore imports nearly all its energy, with ~95% of electricity from imported gas including LNG, so Gulf supply shocks feed into electricity tariffs, pump prices and costs.", "evidence": "Iran says two tankers hit mines near Hormuz and a 2-million-barrel supertanker sank; Poland's Orlen cancels Qatar LNG deal after months of force majeure; ASEAN summit opens 'amid energy crisis'; South Korea extends oil price cap; Brent 95.84 (5d -2.5%, z -0.8)."},
+  {"key": "food", "intensity": 7, "proximity": 3, "trend": "rising", "how_it_reaches_sg": "Singapore imports over 90% of its food, so rising wholesale and rice prices and El Nino crop damage pass through to grocery and hawker prices.", "evidence": "Rough rice 18.39 (5d +3.1%, z +1.9); wholesale food prices rising in the US; rising food prices push India's inflation to a two-year high; Philippines raises El Nino disaster fund as drought threatens 82 provinces; 'super El Nino' warnings; Houthi siege sparks famine fears in Yemen; bird flu could send food prices soaring."},
+  {"key": "environment", "intensity": 6, "proximity": 3, "trend": "steady", "how_it_reaches_sg": "Transboundary haze from Indonesian fires and El Nino-driven drought and flooding in the region affect Singapore's air quality and supply chains.", "evidence": "Prabowo apologises to Singapore and Malaysia over haze (Kompas reports him saying the smoke is not Indonesia's fault); PM Wong calls for an ASEAN-wide haze platform; PSI 24h 41-53, similar to yesterday's 35-52; super El Nino could bring severe flooding to Bangkok."},
+  {"key": "migration", "intensity": 4, "proximity": 2, "trend": "steady", "how_it_reaches_sg": "Reaches Singapore through regional instability such as the Rohingya crisis and Myanmar conflict, and through Malaysia's refugee policy, not mass arrivals.", "evidence": "ICJ to rule on whether Myanmar committed genocide against Rohingya; Malaysian plan to let refugees work; record arrivals in Spain's Canary Islands; Sudan aid falling; ASEAN falls short on Myanmar crisis."},
+  {"key": "financial", "intensity": 8, "proximity": 3, "trend": "steady", "how_it_reaches_sg": "Higher global yields, a tech sell-off and crypto losses hit Singaporean portfolios, the STI and borrowing costs.", "evidence": "US 10-year 5.15% (5d +6.1%); Asian bond yields rise on Fed hike expectations; ECB's Nagel says another hike 'highly probable'; data centre construction stocks lose $4.2tn as the AI trade unravels; bitcoin at a three-month low, down about 25% since Oct 21; Binance targets reopening withdrawals after a US$6.3bn theft; STI z -1.9."},
+  {"key": "pandemic", "intensity": 8, "proximity": 2, "trend": "steady", "how_it_reaches_sg": "Would reach Singapore through travel and as a regional hub; for now these outbreaks are far away or in animals.", "evidence": "Congo Ebola outbreak out of control after six months, 11,145 cases and 5,437 deaths; US loses measles elimination status; reported bird flu case under investigation (BBC) and H5N1 culling in Cuddalore, India; diphtheria kills 1,126 in Nigeria."},
+  {"key": "shipping", "intensity": 7, "proximity": 3, "trend": "steady", "how_it_reaches_sg": "As a top transshipment and bunkering port on the Strait of Malacca, Singapore is exposed to chokepoint disruptions and freight cost swings.", "evidence": "Tanker mine strikes near Hormuz; Saudi-backed Yemeni forces retreat from the Red Sea coast in a win for the Houthis; Japan's ONE transits the Red Sea for the first time in three years; Baltic Dry Index above 3,000."}
+ ],
+ "markets": {
+  "mood": -2,
+  "mood_word": "shaken",
+  "summary": "The Nvidia leadership crisis knocked tech: the Philadelphia semiconductor index fell 3.4% on Nov 13 and the Nasdaq 0.9%, while the Hang Seng dropped 1.5% with its tech index down 3%. The STI fell 1.0% (z -1.9) and the US 10-year yield rose to 5.15% on Fed hike expectations; Jakarta (+1.8%) and Korea's rebound were the exceptions.",
+  "top_stories": [
+   {"headline": "Jensen Huang's ousting sends tech stocks tumbling; he discusses a comeback with allies, FT reports", "sentiment": -2, "why": "Nvidia has no succession plan, and the scandal drove the semiconductor index down 3.4% in a day."},
+   {"headline": "Hang Seng drops 1.55% to 23,637.60 as tech index sinks 3% on Nvidia fallout", "sentiment": -1, "why": "The chip shock spread into Hong Kong tech names led by Alibaba."},
+   {"headline": "Asian bond yields rise on growing expectations of a Fed rate hike; Kansas City Fed says inflation work remains", "sentiment": -1, "why": "The US 10-year at 5.15% (5d +6.1%) raises discount rates for equities and REITs."},
+   {"headline": "Data centre construction stocks lose $4.2tn as the AI trade unravels", "sentiment": -1, "why": "The AI build-out trade that led the market is now reversing."},
+   {"headline": "Bitcoin falls to a three-month low as liquidations accelerate; Binance targets full reopening of withdrawals", "sentiment": -1, "why": "Bitcoin is down about 25% since Oct 21 and crypto stress is adding to risk-off sentiment."}
+  ],
+  "sg_investor_note": "STI and REIT holders face a falling index (z -1.9) and higher yields that weigh on REIT valuations, while US tech and semiconductor exposure is swinging on the Nvidia leadership crisis. CPF and SSB balances don't move with these prices."
+ },
+ "bottom_line": "A Singaporean is touched today mainly through energy and prices: Iran says tankers hit mines near Hormuz and one supertanker sank, Iran struck Bahrain again, and rice prices are elevated. Haze is steady at moderate PSI levels and Indonesia's president apologised, while Singapore now inherits the unfinished South China Sea code talks. Data breaches and phishing remain the most personal risks; December's Assurance Package payouts offer some relief.",
+ "watch_next": [
+  "Further tanker sinkings or mine strikes near Hormuz, or Iran's proposed two-day plan to reopen the strait, which would move oil_energy proximity",
+  "Brent moving back above 100 or LNG supply cuts feeding into Singapore electricity tariffs",
+  "PSI readings above 100 in any region, or follow-through on an ASEAN haze platform",
+  "Trump's arrival at the ASEAN Summit and any tariff or trade-war moves aimed at the region",
+  "Nvidia board decision on its CEO and whether the STI keeps falling as US yields rise"
+ ]
+}
