@@ -1,0 +1,218 @@
+{
+  "regions": [
+    {
+      "region": "singapore",
+      "mood": -1,
+      "mood_word": "pressured",
+      "summary": "Singapore's coverage is split between a confident start to its 2027 ASEAN chairmanship, with PM Wong pushing a single market and energy and digital links, and pressure from new US AI chip export rules that now require licences for imports into Singapore. Local stocks fell, with the STI down 1.4% and data centre REITs sliding, and an SIA jet was diverted for a second cabin-smoke incident in a week.",
+      "top_stories": [
+        {
+          "headline": "US hits Asia data centres with AI chip curbs; Singapore studying rules and seeking 'trusted access' for legitimate firms (Josephine Teo)",
+          "sentiment": -2,
+          "why": "Firms in Singapore will need US licences to import AI chips, a direct hit to the data centre and AI build-out and to related listed stocks."
+        },
+        {
+          "headline": "Singapore takes over ASEAN chair, to push single market and closer energy and digital links: PM Wong",
+          "sentiment": 1,
+          "why": "Sets Singapore's regional agenda for 2027, including inheriting the unfinished South China Sea code-of-conduct talks and haze cooperation."
+        },
+        {
+          "headline": "PM Wong to meet Xi Jinping and Li Qiang after APEC in China; China-ASEAN upgraded trade pact takes effect Dec 1",
+          "sentiment": 1,
+          "why": "High-level access to Beijing and an upgraded trade pact matter for a trade-dependent economy squeezed between US and China."
+        },
+        {
+          "headline": "Singapore stocks fall even as exports surge; STI down 1.4%, data centre REITs slide",
+          "sentiment": -1,
+          "why": "The AI chip curbs and global tech jitters reached local portfolios directly through the STI and REITs."
+        },
+        {
+          "headline": "SIA jet diverted to Australian airport again after second cabin smoke incident in a week",
+          "sentiment": -1,
+          "why": "A repeat incident on the same aircraft raises safety questions for the national carrier."
+        }
+      ]
+    },
+    {
+      "region": "world",
+      "mood": -2,
+      "mood_word": "fraught",
+      "summary": "A two-month lull in the Iran war ended with Iran's third strike on US targets in Bahrain and US retaliation on Qeshm Island in the Strait of Hormuz, while Ukraine's strike partly collapsed the Kerch bridge to Crimea. Health news is grim, with Congo's Ebola outbreak spreading at a record pace and the US losing measles elimination status, and Wall Street had its weakest close since July ahead of Nvidia's results.",
+      "top_stories": [
+        {
+          "headline": "Iran strikes US targets in Bahrain after two-month lull; US hits Qeshm Island in Strait of Hormuz",
+          "sentiment": -2,
+          "why": "Renewed exchanges at the Hormuz chokepoint, alongside tanker fires and drone attacks on Kuwait, raise risk to oil and shipping."
+        },
+        {
+          "headline": "Ukraine missile strike partly collapses Russia's Kerch bridge to Crimea",
+          "sentiment": -1,
+          "why": "A major escalation in the Ukraine war, which a Pentagon official says will likely last through winter despite mediation."
+        },
+        {
+          "headline": "Trump in Asia ahead of APEC in China, where Xi-Trump-Putin talks raise fears of a great-power 'stitch-up'",
+          "sentiment": -1,
+          "why": "The first Trump-Xi-Putin trilateral could reshape terms for smaller states, per Bloomberg and CNA coverage."
+        },
+        {
+          "headline": "Congo's Ebola outbreak spreading and killing at a record pace; WHO convenes third emergency committee",
+          "sentiment": -2,
+          "why": "An outbreak described as defying control after six months, driven by travel, war and hunger."
+        },
+        {
+          "headline": "US loses measles elimination status amid worst outbreak since 1991",
+          "sentiment": -1,
+          "why": "A historic public health setback in the world's largest economy."
+        }
+      ]
+    },
+    {
+      "region": "china",
+      "mood": -1,
+      "mood_word": "staged",
+      "summary": "State media (China edition of Google News) and the domestic hot lists are dominated by APEC in Shenzhen: Putin's arrival, Xi meeting Canada's Carney and Chile's president (pinned on Baidu), and civic pride stories about Shenzhen. Underneath, domestic lists show Nvidia's results and Jensen Huang's bid to return, Rongsheng Development falling below 1 yuan with delisting risk, DeepSeek limiting free use and questions about a struggling restaurant trade, while foreign coverage focuses on Xi courting middle powers and new US chip curbs.",
+      "top_stories": [
+        {
+          "headline": "Putin arrives in Shenzhen for APEC; Trump announces visit and Xi-Trump-Putin talks",
+          "sentiment": 0,
+          "why": "Hot lists and state media frame APEC as a diplomatic showcase; foreign coverage worries about a great-power deal."
+        },
+        {
+          "headline": "Xi meets Canadian PM Carney; China and Canada slash tariffs",
+          "sentiment": 1,
+          "why": "Foreign coverage (FT) reads it as China courting middle powers amid US rivalry; state media reports the meeting."
+        },
+        {
+          "headline": "US tightens AI chip export curbs aimed at China's access via Southeast Asia",
+          "sentiment": -1,
+          "why": "Foreign coverage says the rules deepen tech decoupling, while a domestic list notes SMIC nearing second place in global foundry rankings."
+        },
+        {
+          "headline": "Rongsheng Development flags delisting risk as shares fall below 1 yuan par value",
+          "sentiment": -1,
+          "why": "State financial media shows property-sector distress continuing; Baidu also lists a developer fined for misusing funds to pay migrant workers' wages."
+        },
+        {
+          "headline": "Spot gold hits year low, gold jewellery price per gram down over 540 yuan (Zhihu)",
+          "sentiment": -1,
+          "why": "Domestic users discuss paper losses on gold holdings, alongside threads on the restaurant trade getting harder."
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "key": "war",
+      "intensity": 8,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "Through oil and LNG prices, since about 95% of Singapore's electricity comes from imported gas, plus shipping insurance and rerouting on Middle East routes; Ukraine reaches Singapore mainly through energy and grain markets.",
+      "evidence": "Iran's third strike on US targets in Bahrain ended a two-month lull and the US hit Qeshm Island (AP, ST); Kuwait air defences responding to drones; Houthis claim attack on a Saudi pipeline; US Navy chief says the Iran war has strained maritime forces; Ukraine partly collapsed the Kerch bridge."
+    },
+    {
+      "key": "regional_flashpoint",
+      "intensity": 7,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "South China Sea tension would hit trade and sea lanes through regional markets and sentiment; Singapore now chairs ASEAN and inherits the code-of-conduct talks.",
+      "evidence": "ASEAN summit ended without a South China Sea code of conduct; Marcos says most issues are agreed and China's premier commits to early conclusion; Singapore takes the chair; Asia Times on a Taiwan J-10C missile upgrade; Xi-Trump-Putin talks at APEC."
+    },
+    {
+      "key": "oil_energy",
+      "intensity": 8,
+      "proximity": 4,
+      "trend": "steady",
+      "how_it_reaches_sg": "Singapore imports nearly all its energy, so Brent and LNG prices pass through to electricity tariffs, fuel and transport costs; Hormuz disruption hits LNG and crude flows to Asia.",
+      "evidence": "Brent at 93.07, up 0.7% on the day and 1.7% over 5 days; tanker fire and an LPG carrier explosion in the Strait of Hormuz; Iran blames sea mines; Russell column says Asia's physical crude market is buckling; OPEC+ output at an 8-month high and surplus forecasts cap prices."
+    },
+    {
+      "key": "food",
+      "intensity": 7,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "Singapore imports over 90% of its food, so El Nino crop losses and higher rice, palm oil and sugar prices show up in grocery and hawker prices.",
+      "evidence": "Rough rice 18.49, up 3.3% over 5 days (z +1.9); El Nino lifts crop prices across India and Southeast Asia (Nikkei Asia); GAPKI projects a 3 million tonne palm oil loss in 2027; Indonesia mobilises rice reserves; India food inflation jumps; famine warnings in Ta'izz and Gaza."
+    },
+    {
+      "key": "environment",
+      "intensity": 6,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "Transboundary haze from Indonesian fires, plus El Nino-driven heat and heavy rain on a low-lying island.",
+      "evidence": "PSI 41-51 across regions, in the good-to-moderate range; ASEAN chief notes unusually extensive haze talks; Prabowo apologised to Singapore and Malaysia over haze; tougher Singapore haze law; El Nino coverage worldwide and a Zhihu thread on the cryosphere passing safe limits."
+    },
+    {
+      "key": "migration",
+      "intensity": 4,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "Mainly through regional instability such as Myanmar and through sea routes, not mass arrivals, since Singapore isn't party to the Refugee Convention.",
+      "evidence": "ICJ ruling on Myanmar genocide against the Rohingya due soon; fresh Rohingya arrivals in Bangladesh; UNHCR warns of deaths at sea; five EU countries plan a Rwanda deportation hub."
+    },
+    {
+      "key": "financial",
+      "intensity": 8,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "Through the STI, REITs, regional currencies and US tech holdings; a US equity or bond shock feeds Singapore's trade-heavy economy and wealth effects.",
+      "evidence": "VIX 25.46, up 30.8% over 5 days (z +3.1); S&P 500 at its lowest close since July (z -3.3); Dow down 1.67%; European stocks' worst day in eight months; Kospi at a 9-month low and Nikkei near a bear market; Gallup economic optimism at Great Recession lows; HSBC sold a troubled data centre loan at a steep discount; US 10-year at 5.10%."
+    },
+    {
+      "key": "pandemic",
+      "intensity": 8,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "Via travel through Changi and imported poultry and eggs if bird flu spreads in supplier countries; for now it shows up mainly as distant outbreaks.",
+      "evidence": "Congo's Ebola (Bundibugyo) outbreak spreading at a record pace, with WHO's third IHR emergency committee meeting; US loses measles elimination status; southern Indian state culls birds after bird flu detection."
+    },
+    {
+      "key": "shipping",
+      "intensity": 7,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "As a top transshipment and bunkering port on the Strait of Malacca, Singapore feels chokepoint disruption through rerouting, freight rates and insurance, and trade curbs through its role in regional supply chains.",
+      "evidence": "Tanker fire and LPG carrier explosion in the Strait of Hormuz; US Navy chief says maritime forces are strained; Brazil-China freight rates up to 65% higher; US chip export curbs rattle Southeast Asia's AI supply chain."
+    }
+  ],
+  "markets": {
+    "mood": -3,
+    "mood_word": "jittery",
+    "summary": "Wall Street fell ahead of Nvidia's first results since Jensen Huang's exit, with the Dow down 1.67% and the S&P 500 at its lowest close since July, while the VIX jumped to 25.5. Nvidia then beat estimates and raised guidance, lifting AI hardware after hours, but Asia was already hit by new US AI chip curbs: the STI fell 1.4%, Kospi hit a 9-month low and the Nikkei neared a bear market.",
+    "top_stories": [
+      {
+        "headline": "Nvidia beats estimates and raises guidance in first report since Huang's exit; board says it won't reinstate him",
+        "sentiment": 1,
+        "why": "Revenue of $115.8 billion and doubled sales eased fears of an AI slowdown, with AMD, Broadcom and TSMC rising after the report."
+      },
+      {
+        "headline": "Wall Street ends lower ahead of Nvidia earnings and Anthropic debut; S&P 500 at lowest close since July",
+        "sentiment": -2,
+        "why": "AI jitters and the Huang leadership saga drove a broad sell-off, with the VIX up 11% on the day."
+      },
+      {
+        "headline": "US tightens AI chip export curbs on Asia; Singapore and Malaysia grapple with licence rules",
+        "sentiment": -2,
+        "why": "Data centre REITs and Asian tech stocks fell as the rules target chip flows through Southeast Asia."
+      },
+      {
+        "headline": "European stocks mark worst day in eight months on AI jitters; Kospi at 9-month low, Nikkei near bear market",
+        "sentiment": -2,
+        "why": "The AI sell-off has spread globally, with Kioxia, Samsung and SoftBank falling sharply."
+      },
+      {
+        "headline": "Anthropic's Nasdaq IPO approved, debut in focus",
+        "sentiment": 0,
+        "why": "Commentary calls the valuation one of the riskiest bets in finance, making the debut a test of AI sentiment."
+      }
+    ],
+    "sg_investor_note": "STI and REIT holders, especially data centre REITs, are directly exposed to the new US chip curbs and the regional tech sell-off, while US tech holdings swing on Nvidia and AI sentiment. USD/SGD at 1.29 is near the top of its recent range; CPF and SSB balances don't move with these prices."
+  },
+  "bottom_line": "For a Singaporean today, energy is still the closest pressure: Iran and the US traded strikes again around Bahrain and the Strait of Hormuz, with tanker fires there and Brent at 93. Markets are the fastest-moving risk, as new US AI chip curbs hit Singapore's data centre sector and the STI fell 1.4%, while haze readings are moderate.",
+  "watch_next": [
+    "Whether Iran-US strikes around Bahrain and Hormuz continue, and any move in Brent above recent highs",
+    "Details of Singapore's response to US AI chip licence rules and any 'trusted access' arrangement",
+    "Market reaction to Nvidia's results and Anthropic's debut, and whether the VIX stays above 25",
+    "Outcome of Trump-Xi-Putin talks at APEC and PM Wong's meetings with Xi and Li",
+    "Rice and palm oil prices as El Nino forecasts for 2027 harden"
+  ]
+}
