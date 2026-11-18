@@ -1,0 +1,218 @@
+{
+  "regions": [
+    {
+      "region": "singapore",
+      "mood": -1,
+      "mood_word": "uneasy",
+      "summary": "PM Wong is at APEC in Shenzhen, where he is meeting leaders and is due to see Xi Jinping and Li Qiang. He is pitching deeper ASEAN integration, and President Tharman hosted Princess Aiko to mark the Singapore-Japan Strategic Partnership. Behind that, US chip curbs are hurting Singapore's data centre sector: Business Times warns billions in loans are at risk, NTT DC REIT fell 5.89% and the STI fell 1.1%. Locally, a UN panel says Penguin International broke the Libya arms embargo, and 13 people were charged in a 'phantom workers' CPF scheme.",
+      "top_stories": [
+        {
+          "headline": "'Data centre financing may hit the brakes': US chip clampdown puts billions in loans at risk",
+          "sentiment": -2,
+          "why": "Banks have paused a US$480 million ByteDance-linked chip loan and data centre REITs fell, so the curbs are now reaching Singapore's AI build-out and investors' holdings."
+        },
+        {
+          "headline": "PM Wong to meet Xi Jinping and Li Qiang after APEC; says deeper integration can double ASEAN economy",
+          "sentiment": 1,
+          "why": "High-level access to Beijing during the Xi-Trump-Putin summit matters for a trade-dependent country that is about to chair ASEAN."
+        },
+        {
+          "headline": "S'pore-Japan Strategic Partnership a commitment to work together in an uncertain world: President Tharman",
+          "sentiment": 1,
+          "why": "Princess Aiko's state visit upgrades ties with a key partner while great-power diplomacy is shifting."
+        },
+        {
+          "headline": "UN says Singapore's Penguin International broke Libya arms embargo; company disputes findings",
+          "sentiment": -1,
+          "why": "A reputational hit for a listed Singapore shipbuilder. The company says the vessels it sold were commercial and delivered without weapons."
+        },
+        {
+          "headline": "S'pore unveils AI missions to fight financial crime, improve SME financing and enable safe AI payments; PayNow Gen 2 roadmap set",
+          "sentiment": 1,
+          "why": "Announced at the FinTech Festival, these are concrete changes to how ordinary people and small businesses will pay and borrow."
+        }
+      ]
+    },
+    {
+      "region": "world",
+      "mood": -2,
+      "mood_word": "tense",
+      "summary": "Trump has landed in China, and he, Xi and Putin are about to hold their first three-way meeting in Shenzhen. Meanwhile the US and Iran have stepped up tit-for-tat strikes, Gulf states and tankers are under fire, and an Adnoc tanker was hit for a second time in the Strait of Hormuz. Israel launched a rare ground operation in central Gaza despite the ceasefire, Ukraine is still hitting Russian refineries after the Kerch bridge strike, and the US recorded an eighth measles death in Pennsylvania.",
+      "top_stories": [
+        {
+          "headline": "Gulf states and tankers under fire as US and Iran ramp back up tit-for-tat strikes; Adnoc tanker hit again in Hormuz, one crew missing",
+          "sentiment": -2,
+          "why": "Attacks are continuing at the main Gulf oil and LNG chokepoint, even as Vance says Iran won't become a 'forever war'."
+        },
+        {
+          "headline": "Trump, Xi and Putin to sit down together for the first time at APEC in Shenzhen",
+          "sentiment": 0,
+          "why": "A meeting that could reset terms on Ukraine, trade and Asia. The NYT argues it won't be like Yalta, but smaller states are watching closely."
+        },
+        {
+          "headline": "Israeli military launches rare ground operation in central Gaza beyond the Yellow Line, despite ceasefire",
+          "sentiment": -2,
+          "why": "Israeli tanks are moving into central Gaza for the first time since the ceasefire began, and Hamas says it breaks the deal."
+        },
+        {
+          "headline": "Ukraine drones strike two Russian oil refineries after Kerch bridge attack",
+          "sentiment": -1,
+          "why": "The Ukraine war is escalating on energy targets, while Trump says Ukraine is losing."
+        },
+        {
+          "headline": "US loses measles elimination status; Pennsylvania confirms eighth measles-related death",
+          "sentiment": -1,
+          "why": "Public health in the largest economy is going backwards, alongside Congo's Ebola emergency and new US bird flu culls."
+        }
+      ]
+    },
+    {
+      "region": "china",
+      "mood": -1,
+      "mood_word": "showcase",
+      "summary": "In the China edition of Google News (state media), APEC in Shenzhen is a triumph: Xi's keynote, a 'historic' China-Russia-US leaders' meeting, and talks on the second phase of the China-Korea free trade deal concluded. The domestic hot lists share that pride, with images of Putin and Trump shaking hands, Trump's motorcade and Shenzhen crowds. They also carry anxieties: China's response to Nvidia halting H200 chip supply, whether gold's slide signals a financial storm, beef prices and a debunked pension rumour. Foreign coverage says Xi wants to look 'neutral' on Ukraine while helping Putin.",
+      "top_stories": [
+        {
+          "headline": "China, Russia and US leaders meet together in Shenzhen at APEC; Xi gives keynote to business summit",
+          "sentiment": 1,
+          "why": "Pinned items and state media present it as China at the centre of world diplomacy. Zhihu asks why it is happening now."
+        },
+        {
+          "headline": "China responds to Nvidia halting H200 chip supply to China (Toutiao)",
+          "sentiment": -1,
+          "why": "The domestic lists show the US chip curbs are noticed. Foreign coverage says Tencent expects slower model training but no hit to cloud revenue."
+        },
+        {
+          "headline": "Is gold's continued slide a precursor to a financial storm? Spot gold breaks below US$3,800 (Toutiao, Zhihu)",
+          "sentiment": -1,
+          "why": "Domestic users are worried about losses on gold, a popular household store of value."
+        },
+        {
+          "headline": "Commerce ministry: second phase of China-Korea FTA negotiations substantially completed",
+          "sentiment": 1,
+          "why": "State media is pairing the summit with trade wins with neighbours."
+        },
+        {
+          "headline": "Taiwan Affairs Office responds to '2032 cross-strait unified currency' claim",
+          "sentiment": 0,
+          "why": "A cross-strait item on Baidu and Toutiao. It shows how sensitive the Taiwan narrative stays even during the summit."
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "key": "war",
+      "intensity": 8,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "Mainly through oil and LNG prices, since about 95% of Singapore's electricity comes from imported gas, and through shipping insurance on Gulf routes. Gaza and Ukraine reach Singapore mainly via energy markets and sentiment.",
+      "evidence": "CBS: Gulf states and tankers under fire as US and Iran ramp back up tit-for-tat strikes. US struck Qeshm Island. Iran attacks on Kuwait and Bahrain (state media lens). Israeli ground operation in central Gaza despite ceasefire. Ukraine drones hit two Russian refineries after the Kerch bridge strike. The Economist says the Iran war is affecting Asian food supplies."
+    },
+    {
+      "key": "regional_flashpoint",
+      "intensity": 7,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "South China Sea tension would reach Singapore through sea lanes, regional trade and sentiment. Singapore takes the ASEAN chair and inherits the unfinished code-of-conduct talks.",
+      "evidence": "Satellite images suggest China is building a new runway in the Paracels. ASEAN expects the code-of-conduct talks to conclude next year, but no new deadline is set (Anwar). Trump says he is not concerned about the South China Sea and is expanding defence ties with the Philippines. Taiwan Affairs Office comment on a 'unified currency' claim."
+    },
+    {
+      "key": "oil_energy",
+      "intensity": 7,
+      "proximity": 4,
+      "trend": "easing",
+      "how_it_reaches_sg": "Singapore imports nearly all its energy, so Brent and LNG prices pass through to electricity tariffs, fuel and transport costs. Hormuz attacks threaten crude and LNG flows to Asia.",
+      "evidence": "Brent fell 4.2% to 89.21 (5d -3.8%, z -1.7). WSJ: oil eases on hopes of a resolution to the Iran conflict, and OPEC output is near prewar levels. ING says the supply recovery is holding back any price rebound. Hormuz risk remains: an Adnoc tanker was hit a second time and a crew member is missing, and a tanker fire was reported (ST). Long-term LNG deals were signed (Trafigura-Woodside, China Gas-Venture Global)."
+    },
+    {
+      "key": "food",
+      "intensity": 7,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "Singapore imports over 90% of its food, so El Nino crop losses and higher rice and palm oil prices show up in grocery and hawker prices.",
+      "evidence": "Rough rice 18.43 (5d +2.7%, z +1.8). The Economist says the Iran war is affecting Asian food supplies. India's food inflation is jumping amid El Nino and biofuel pressures. Iloilo has set a January rice harvest deadline ahead of El Nino. IFPRI warns El Nino and the fuel shock could push about 905,000 more Ethiopians into poverty. Famine warnings in Tigray."
+    },
+    {
+      "key": "environment",
+      "intensity": 6,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "Transboundary haze from Indonesian fires, plus El Nino-driven heat, rain and water stress on a low-lying island that gets part of its water from Johor.",
+      "evidence": "PSI 43-55 across regions. ST: subsidy schemes to be implemented as haze persists (Ong Ye Kung). NEA has appointed an expert panel on Bumitama Agri's links to haze. Malaysian politicians are asking Indonesia to pay for haze losses. El Nino flooding in south Florida, and water curbs in South African cities."
+    },
+    {
+      "key": "migration",
+      "intensity": 4,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "Mainly through regional instability such as Myanmar and through sea routes, not mass arrivals, since Singapore isn't party to the Refugee Convention.",
+      "evidence": "The ICJ is set to rule on the Rohingya genocide case against Myanmar. Bangladesh voices 'deep concern' over a deteriorating Rakhine. Japan is funding jobs for Myanmar refugees in Thailand. The plan by Denmark, Germany and the Netherlands for a migrant hub in Rwanda faces backlash."
+    },
+    {
+      "key": "financial",
+      "intensity": 8,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "Through the STI, REITs, regional currencies and US tech holdings. Tighter US rates and a strong dollar pressure Asian currencies and borrowing costs in a trade-heavy economy.",
+      "evidence": "VIX 24.69 (5d +41%, z +2.6). S&P 500 down for a fifth day (5d -4.1%, z -3.3). Fed minutes: 'almost all' policymakers saw further rate hikes as likely. Dollar near a 19-month high, with Indonesia raising rates to defend the rupiah. Kospi down 46% from its peak and the Nikkei in a bear market. Banks paused a US$480 million chip loan, and data centre loans are at risk. S&P sees the Asia-Pacific default rate rising to 2.25% by September 2027."
+    },
+    {
+      "key": "pandemic",
+      "intensity": 8,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "Through travel via Changi, and through imported poultry and eggs if bird flu spreads in supplier countries. For now these are mostly distant outbreaks.",
+      "evidence": "WHO says Congo's Ebola outbreak remains a public health emergency of international concern. US loses measles elimination status, with an eighth death in Pennsylvania. The largest US egg producer is culling 1.8 million birds over bird flu. A Washington dairy worker died of bird flu."
+    },
+    {
+      "key": "shipping",
+      "intensity": 7,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "As a top transshipment and bunkering port on the Strait of Malacca, Singapore feels chokepoint disruption through rerouting, freight rates and insurance. It feels trade curbs through its role in regional tech supply chains.",
+      "evidence": "Adnoc tanker struck a second time in Hormuz. NorthStandard's results were lifted by war risk business. ZIM reports freight rates up 55%. US chip curbs hit Southeast Asian data centre shares. Singapore's October non-oil exports rose 79.8% on tech shipments."
+    }
+  ],
+  "markets": {
+    "mood": -3,
+    "mood_word": "fragile",
+    "summary": "Nvidia's beat and higher forecast did not calm markets. The Dow fell 1.12% and the S&P 500 fell for a fifth day after Fed minutes showed almost all policymakers expect further rate hikes, keeping the dollar near a 19-month high and the VIX near 25. In Asia, a brief tech rally faded: the STI closed down 1.1%, data centre REITs fell on the chip curbs, Kospi is 46% off its peak and the Nikkei is in a bear market, with Anthropic's US$83 IPO pricing the next test of AI sentiment.",
+    "top_stories": [
+      {
+        "headline": "Fed minutes: 'almost all' policymakers saw further rate hikes as likely; dollar near 19-month high",
+        "sentiment": -2,
+        "why": "Higher US rates pressure equities, REITs and Asian currencies. Indonesia has already resumed rate hikes to defend the rupiah."
+      },
+      {
+        "headline": "Stocks slide despite bumper Nvidia profits; board quashes Huang's return",
+        "sentiment": -1,
+        "why": "Strong results failed to soothe nerves over Nvidia's leadership crisis, which weighed on Asian markets."
+      },
+      {
+        "headline": "US chip curbs put data centre financing at risk; NTT DC REIT sinks 5.89%, banks pause ByteDance chip loan",
+        "sentiment": -2,
+        "why": "The curbs now reach Singapore-listed REITs and bank lending to the regional data centre build-out."
+      },
+      {
+        "headline": "Anthropic said to price IPO at US$83, above range, raising at least US$68 billion",
+        "sentiment": 0,
+        "why": "Its debut will test whether investors still have an appetite for AI after the recent rout."
+      },
+      {
+        "headline": "Kospi down 46% from peak and Goldman cuts target again; Nikkei bear market deepens",
+        "sentiment": -2,
+        "why": "The selloff in Asian tech is now deep enough to hit consumer spending in South Korea."
+      }
+    ],
+    "sg_investor_note": "STI and REIT holders, especially in data centre REITs, are directly exposed to the US chip curbs and to higher-for-longer US rates. US tech holdings are swinging on Nvidia and the Anthropic debut. With USD/SGD at 1.29 (z +2.3), US-dollar assets are worth more in Singapore dollars. CPF and SSB balances don't move with these prices."
+  },
+  "bottom_line": "Energy is still the closest pressure for a Singaporean. Attacks on tankers in Hormuz continue, but Brent fell to 89 on hopes of de-escalation and the recovery in OPEC supply. The fastest-moving risk is financial: hawkish Fed minutes, a strong dollar and US chip curbs are hitting the STI, data centre REITs and regional lenders. Haze readings are moderate, but the government is rolling out haze subsidies.",
+  "watch_next": [
+    "Outcome of the Trump-Xi-Putin meeting in Shenzhen and PM Wong's talks with Xi and Li",
+    "Further attacks on tankers in Hormuz, and whether Brent holds below 90",
+    "Anthropic's trading debut and whether the VIX stays near 25 after hawkish Fed minutes",
+    "Whether data centre loan pauses spread to more Singapore-linked projects or REITs",
+    "PSI readings and the rollout of Singapore's haze subsidy schemes"
+  ]
+}
