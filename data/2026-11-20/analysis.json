@@ -1,0 +1,218 @@
+{
+ "regions": [
+  {
+   "region": "singapore",
+   "mood": -1,
+   "mood_word": "wary",
+   "summary": "PM Wong closed APEC by warning that Asia-Pacific must resist splitting into competing economic blocs and that ASEAN must 'shape its own destiny' amid US-China rivalry. At home the news is mostly crime and courts: work pass fraud with workers deployed at Changi Airport, 235 people helping police in scams worth $4.2 million, and a woman arrested over fires at a Punggol HDB block. The market slide and the MAS chief's warning about giving AI agents bank logins add a cautious tone.",
+   "top_stories": [
+    {
+     "headline": "Asia-Pacific must resist becoming divided into competing economic blocs: PM Wong (CNA)",
+     "sentiment": 0,
+     "why": "For a trade-dependent Singapore, the main message from APEC is that bloc politics is the risk to watch."
+    },
+    {
+     "headline": "Straits Times Index falls 1.1% on 18 Nov, down 4.4% over five days",
+     "sentiment": -1,
+     "why": "The US chip and AI selloff is spilling into local shares that many Singaporeans hold directly or through CPF-linked investments."
+    },
+    {
+     "headline": "235 people assisting police in scam investigations involving $4.2 million",
+     "sentiment": -1,
+     "why": "Scams remain the most direct financial threat to ordinary residents, with more than 536 cases linked."
+    },
+    {
+     "headline": "7 people, company charged over false work pass declarations; some workers deployed at Changi Airport (CNA)",
+     "sentiment": -1,
+     "why": "It raises questions about screening of workers at critical infrastructure."
+    },
+    {
+     "headline": "Don't give AI agents your financial account login details, warns MAS chief Chia Der Jiun",
+     "sentiment": 0,
+     "why": "The regulator is flagging a new consumer risk as AXS, Visa and Mastercard launch AI-agent bill payments."
+    }
+   ]
+  },
+  {
+   "region": "world",
+   "mood": -2,
+   "mood_word": "uneasy",
+   "summary": "Trump, Xi and Putin ended their Shenzhen summit with a declaration against nuclear war but no breakthroughs, and Putin said Russia won't negotiate a limited ceasefire after the Crimea bridge strike. The US Senate blocked a resolution to curb Trump's Iran war powers, Israel's PM reportedly calls renewed war with Iran 'unavoidable' while Trump says he is not rushing, and US trends show a Houthi attack on a tower in Riyadh. The ICJ ruled that Myanmar committed genocide against the Rohingya, and Wall Street fell sharply.",
+   "top_stories": [
+    {
+     "headline": "Trump, Xi and Putin hold rare 3-way talks on nuclear risks but deliver no breakthroughs (AP News)",
+     "sentiment": 1,
+     "why": "Lower nuclear rhetoric helps sentiment, but none of the active wars changed course."
+    },
+    {
+     "headline": "Senate rejects resolution to block Trump from striking Iran; Israel's PM reportedly says renewed war 'unavoidable'",
+     "sentiment": -2,
+     "why": "Removes a check on US escalation in the Gulf just as Israel presses for new strikes."
+    },
+    {
+     "headline": "Putin says Russia won't negotiate limited ceasefire with Ukraine after bridge strike (CBS News)",
+     "sentiment": -1,
+     "why": "The Ukraine war looks set to continue despite the summit."
+    },
+    {
+     "headline": "Top UN court finds Myanmar committed genocide against Rohingya",
+     "sentiment": 0,
+     "why": "A historic ruling against a state that matters for refugee flows in Southeast Asia."
+    },
+    {
+     "headline": "Wall Street ends sharply lower: Dow falls 1,102 points as Anthropic's debut fails to revive AI fervour",
+     "sentiment": -1,
+     "why": "Global risk appetite is weakening, with the VIX jumping to 28."
+    }
+   ]
+  },
+  {
+   "region": "china",
+   "mood": 0,
+   "mood_word": "proud",
+   "summary": "State media (China edition of Google News) presents Xi chairing the China-Russia-US leaders' meeting and an APEC joint statement on an Asia-Pacific community. The domestic hot lists are dominated by the pinned 'China-Russia-US peace declaration', Trump praising Shenzhen as 'nearly perfect' and Trump saying the US does not support 'Taiwan independence' (Toutiao, Zhihu). Smaller worries also appear: why beef suddenly got pricier, the US tightening chip curbs on Chinese overseas foundry work again, and a debunked rumour about funds reporting AI exposure.",
+   "top_stories": [
+    {
+     "headline": "Xi chairs China-Russia-US leaders' meeting; peace declaration says nuclear war cannot be won (People's Daily, Baidu pinned)",
+     "sentiment": 1,
+     "why": "The official and domestic lenses both frame the summit as a diplomatic triumph for China."
+    },
+    {
+     "headline": "Trump says the US does not support 'Taiwan independence' (Toutiao, Zhihu)",
+     "sentiment": 1,
+     "why": "Chinese users read it as a signal of easing tension over Taiwan."
+    },
+    {
+     "headline": "US again tightens chip curbs on Chinese overseas foundry work (Toutiao)",
+     "sentiment": -1,
+     "why": "Tech restrictions continue despite the summit's warm tone; Tencent says model training may slow."
+    },
+    {
+     "headline": "Why has beef suddenly become more expensive? (Toutiao)",
+     "sentiment": -1,
+     "why": "Household price worries remain on the domestic lists."
+    },
+    {
+     "headline": "Alibaba beats revenue estimates as AI cloud revenue jumps 53% (foreign coverage, Straits Times)",
+     "sentiment": 1,
+     "why": "Shows Chinese tech growth even as US chip controls limit its AI ambitions."
+    }
+   ]
+  }
+ ],
+ "themes": [
+  {
+   "key": "war",
+   "intensity": 8,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "A Gulf war drives fuel and electricity prices through Singapore's imported gas and oil, and raises shipping and insurance costs for a port and trading economy.",
+   "evidence": "The US Senate blocked the Iran war powers resolution. The Times of Israel reports Israel's PM told aides renewed war with Iran is 'unavoidable', and Trump says he is 'not rushing' and is looking to next year. US trends show a Houthi attack hit a tower in Riyadh. Putin will not negotiate a limited ceasefire after the Crimea bridge strike. Israel ended its ground operation in Gaza. The Trump-Xi-Putin summit denounced nuclear war but produced no breakthroughs."
+  },
+  {
+   "key": "regional_flashpoint",
+   "intensity": 7,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "Tension in the South China Sea or the Taiwan Strait threatens the sea lanes Singapore's trade depends on and could split the region into blocs.",
+   "evidence": "The ASEAN summit in the Philippines failed to agree the South China Sea code of conduct and missed its deadline. Analysts say Beijing is building a new island runway. Trump said the US does not support 'Taiwan independence' (Chinese hot lists). PM Wong warned against competing economic blocs."
+  },
+  {
+   "key": "oil_energy",
+   "intensity": 7,
+   "proximity": 4,
+   "trend": "steady",
+   "how_it_reaches_sg": "About 95% of Singapore's electricity comes from imported gas, so oil and LNG prices feed into electricity tariffs, transport and food costs.",
+   "evidence": "Brent fell 2.1% to 90.05 (5d -6.0%, z -1.6) on a global surplus. Hormuz tanker crossings slipped to their lowest in more than two months (gCaptain), a cargo ship reported a suspected attack while crossing Hormuz, and vessel attacks in the Persian Gulf are surging. The IEA calls the Middle East crisis the 'largest threat' to energy security ever. Shell started Rosmari-Marjoram gas production, adding to Malaysia's LNG supply."
+  },
+  {
+   "key": "food",
+   "intensity": 7,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "Singapore imports over 90% of its food, so El Nino crop losses and high fuel costs show up in import prices.",
+   "evidence": "Rough rice 18.56 (5d +1.5%, z +1.9). The World Bank warns of overlapping shocks and upside risks to 2027 food prices. India Today warns of a 'Godzilla' El Nino threatening food security in 2027. Vietnam faces historic drought and saltwater intrusion. Loblaw warns food prices could rise next year on high fuel costs. Sudan's Communist Party calls for a famine declaration. No Singapore-linked food headlines today."
+  },
+  {
+   "key": "environment",
+   "intensity": 6,
+   "proximity": 3,
+   "trend": "easing",
+   "how_it_reaches_sg": "Transboundary haze from Sumatra and Kalimantan fires affects Singapore's air quality; El Nino drought raises fire risk.",
+   "evidence": "PSI 35-51 across regions, lower than yesterday. Prabowo apologised to Singapore and Malaysia for haze during the ASEAN summit. Singapore plans to strengthen the regional haze framework as ASEAN chair in 2027. Fiji declared a state of disaster over El Nino drought. NEA is in contact with Malaysia over illegal waste dumping in Pontian. A scientist puts the risk of AMOC collapse at 50%."
+  },
+  {
+   "key": "migration",
+   "intensity": 4,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "Singapore is not party to the Refugee Convention, so Myanmar's crisis reaches it through regional instability and sea routes, not arrivals.",
+   "evidence": "The ICJ ruled that Myanmar committed genocide against the Rohingya, the first such ruling against a state. AsiaOne reports UNHCR has halted refugee registration in Malaysia. New Mandala warns of online hate endangering the Rohingya after the ruling."
+  },
+  {
+   "key": "financial",
+   "intensity": 8,
+   "proximity": 3,
+   "trend": "rising",
+   "how_it_reaches_sg": "Global selloffs hit the STI, REITs and US tech that Singaporeans hold, and a strong US dollar and higher rates keep mortgage and borrowing costs high.",
+   "evidence": "VIX 28.44 (1d +15.8%, 5d +52%, z +3.7). S&P 500 -2.0% (5d -5.5%, z -4.2). The Dow fell 1,102 points. STI -1.1% (5d -4.4%, z -2.5). USD/SGD 1.29 (z +2.5). Gold fell 3.0% to a one-year low. Private credit defaults nearly doubled in Q3. Australia's jobless rate hit a five-year high, with talk of 'one foot in recession'. JPMorgan, Visa and Mastercard say third-party vendors were hit in a cyberattack."
+  },
+  {
+   "key": "pandemic",
+   "intensity": 8,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "Singapore is a travel hub; bird flu also affects egg and poultry imports.",
+   "evidence": "France raised its bird flu alert to the highest level as infections spread across Europe. Japan confirmed a bird flu outbreak in Hokkaido. Oregon reported its first human bird flu case of 2026, and Cal-Maine halted egg production at a Florida plant. Direct Relief sent aid to a record Ebola outbreak in DR Congo. Pennsylvania reported an eighth measles death. Singapore confirmed two new Zika cases."
+  },
+  {
+   "key": "shipping",
+   "intensity": 7,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "As a top transshipment and bunkering port on the Strait of Malacca, Singapore feels Gulf disruption and global congestion through freight costs and port volumes.",
+   "evidence": "Hormuz tanker crossings are at their lowest in more than two months, and a cargo ship reported a suspected attack. The MSC chief says port congestion is the new normal, and the pre-Lunar New Year Asia-Europe peak is hit by poor reliability. Hoegh Autoliners is weighing a return to the Red Sea. Somalia ordered the UAE ambassador out, citing an 'invasion'. APEC leaders reaffirmed supply chain resilience."
+  }
+ ],
+ "markets": {
+  "mood": -4,
+  "mood_word": "fearful",
+  "summary": "Selling deepened: the Dow fell 1,102 points (2.2%) and the S&P 500 lost 2.0% as Anthropic's record IPO, which closed 17% above its offer price, failed to lift AI sentiment. The VIX jumped to 28.4 and gold fell 3% to a one-year low. In Asia, chip-related selling spread, the STI fell 1.1% (down 4.4% over five days) and the Hang Seng fell 0.9%, while Indonesia resumed rate hikes to defend the rupiah.",
+  "top_stories": [
+   {
+    "headline": "Wall Street ends sharply lower as Anthropic's debut fails to revive AI fervour",
+    "sentiment": -2,
+    "why": "The Dow fell 1,102 points and the S&P 500 fell 2% (5.5% over five days), showing AI enthusiasm is no longer holding up markets."
+   },
+   {
+    "headline": "Anthropic IPO raises US$81.3 billion, tops SpaceX's record debut; closes 17% above offer",
+    "sentiment": 1,
+    "why": "A record listing showed demand for AI, but it did not turn the broader market."
+   },
+   {
+    "headline": "Asian equities drop as U.S. chip selloff spills over (WSJ)",
+    "sentiment": -1,
+    "why": "Regional tech and data centre shares are hit, with US chip curbs adding pressure on Southeast Asian data centres."
+   },
+   {
+    "headline": "Gold's bad year is getting worse; SGX gold-linked counters hit as metal hits one-year low",
+    "sentiment": -1,
+    "why": "Gold fell 3% in a day and 6.6% over five days, so even the traditional safe haven is losing value."
+   },
+   {
+    "headline": "Indonesia resumes rate hikes to defend rupiah, more tightening seen",
+    "sentiment": -1,
+    "why": "A strong dollar is squeezing emerging Asian currencies, with the rupiah the worst performer in the region."
+   }
+  ],
+  "sg_investor_note": "STI and REIT holdings are down about 4% in a week, with data centre REITs and chip-linked regional shares hit hardest, and US tech exposure is falling with the Nasdaq (5d -5.9%). A stronger US dollar (USD/SGD 1.29) softens losses on unhedged US holdings in SGD terms; CPF and SSB balances are unaffected."
+ },
+ "bottom_line": "Money is the closest pressure today: the S&P 500, STI and gold fell sharply together and the VIX jumped to 28, so Singaporeans with shares, REITs or gold are seeing their savings shrink. Energy remains a direct channel even though Brent dropped to 90, because Hormuz tanker crossings are at a two-month low and attacks continue. The Trump-Xi-Putin summit calmed nuclear rhetoric but did not stop the wars in the Gulf or Ukraine, and haze readings are easing.",
+ "watch_next": [
+  "Whether the US or Israel resumes strikes on Iran after the Senate vote, and any new attacks on Hormuz shipping",
+  "Brent holding near 90 versus a rebound if Hormuz crossings fall further",
+  "Whether the VIX stays above 25 and the STI keeps sliding, especially data centre REITs hit by US chip curbs",
+  "PSI readings and fire hotspots in Sumatra and Kalimantan as El Nino strengthens",
+  "Rice prices and El Nino crop warnings in Vietnam, Thailand and India"
+ ]
+}
