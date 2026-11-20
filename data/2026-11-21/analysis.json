@@ -1,0 +1,138 @@
+{
+ "regions": [
+  {
+   "region": "singapore",
+   "mood": -1,
+   "mood_word": "uneasy",
+   "summary": "Local news is mostly routine (court cases, a Choa Chu Kang flat fire, library and port openings), but the global AI sell-off has reached Singapore: the STI fell 2.1% and slipped below 5,000, and Singapore-based DayOne paused its US IPO. Energy security is in focus, with METI confirming Indonesia's piped gas was fully restored on Nov 12 (EMA says the cut was under 2% of gas needs) and Tan See Leng stressing supplier diversification. Work started on the largest Tuas Port extension, and KLA and Mistral expanded here.",
+   "top_stories": [
+    {"headline": "Singapore stocks fall with the regional downturn; STI down 2.1% and below 5,000", "sentiment": -2, "why": "The global AI rout is hitting local portfolios and REIT-heavy STI holdings directly."},
+    {"headline": "Indonesia's piped gas supply to Singapore fully restored on Nov 12, says METI", "sentiment": 1, "why": "Removes a small but direct risk to electricity supply; EMA says the cut was under 2% of gas needs."},
+    {"headline": "Tan See Leng: diversifying energy sources and suppliers is critical; ASEAN Power Grid could bring in trillions", "sentiment": 0, "why": "Signals long-term policy on Singapore's gas dependence, though Indonesia has reservations about exporting power."},
+    {"headline": "Work begins on largest extension of Tuas Port, operating from 2028", "sentiment": 1, "why": "Strengthens Singapore's transshipment role as shipping routes stay disrupted elsewhere."},
+    {"headline": "MAS chief warns against giving AI agents financial account logins", "sentiment": 0, "why": "Regulator flags consumer and stability risks as AI agents enter financial services."}
+   ]
+  },
+  {
+   "region": "world",
+   "mood": -3,
+   "mood_word": "rattled",
+   "summary": "Russian missiles landed in Poland during European drills, which NATO called a violation, while Russia hit three Kyiv bridges in one of the war's largest attacks, even as Trump seeks a Ukraine deal before January after the US-China-Russia summit. The Iran war continues to strain US forces with new strikes under consideration, and tankers keep being hit in Hormuz. US stocks fell into correction and tech into a bear market, with Anthropic sliding after its record IPO.",
+   "top_stories": [
+    {"headline": "Russian missiles land in Poland as Europe holds drills nearby; NATO calls it a violation", "sentiment": -2, "why": "Raises the risk of the Ukraine war spilling onto NATO territory."},
+    {"headline": "Russia strikes three Kyiv bridges in massive aerial assault; at least 9 dead", "sentiment": -2, "why": "One of the largest attacks of the war, days after a three-power peace declaration."},
+    {"headline": "S&P 500 and Dow close in correction; Nasdaq erases 2026 gain as AI rout deepens", "sentiment": -2, "why": "The worst tech week since the Covid crisis is spreading to banks and global markets."},
+    {"headline": "Trump considering new Iran strikes as US military warns of strain on forces", "sentiment": -1, "why": "The Gulf war that drives oil and Hormuz shipping risk shows no end."},
+    {"headline": "Trump threatens to ban US firms from building AI data centres overseas", "sentiment": -1, "why": "Would hit data-centre hubs like Singapore and adds to tech uncertainty."}
+   ]
+  },
+  {
+   "region": "china",
+   "mood": 0,
+   "mood_word": "triumphal",
+   "summary": "Official narrative (China Google News, Baidu's pinned item) celebrates Xi's APEC Shenzhen role and the 'historic' China-Russia-US summit, which Wang Yi called a 'peace summit'. Domestic hot lists mix APEC pride, Japan friction over PM Takaichi's Taiwan remarks and her cool reception, and consumer worries (falling gold, a failing mall, U17 football loss, Anthropic's slide). Foreign coverage focuses on the Nvidia chip scandal, US chip curbs and a lawsuit over Alibaba's alleged ties to a suspected spy.",
+   "top_stories": [
+    {"headline": "'Why the two historic photos were taken in China' (Baidu pinned; Xi's APEC Shenzhen activities, Xinhua)", "sentiment": 1, "why": "Official messaging frames China as host and broker of the three-power summit."},
+    {"headline": "Wang Yi calls the China-Russia-US leaders' meeting a 'peace summit' and a historic landmark (Zhihu)", "sentiment": 1, "why": "Users debate what the peace declaration means for the Russia-Ukraine war."},
+    {"headline": "China responds to Takaichi's Taiwan remarks in Shenzhen; commentator says Japan should retract them (Toutiao, Baidu)", "sentiment": -1, "why": "China-Japan friction stays high, and Japan is studying nuclear submarines (People's Daily)."},
+    {"headline": "US Congress lists Chinese firms seeking Nvidia chips; Asian stocks fall as US tightens chip curbs (foreign coverage)", "sentiment": -1, "why": "Tech decoupling pressure on China is rising despite the summit."},
+    {"headline": "Spot gold falls below USD 3,600: where is support? (Zhihu)", "sentiment": -1, "why": "Household savers who bought gold are feeling the sell-off."}
+   ]
+  }
+ ],
+ "themes": [
+  {
+   "key": "war",
+   "intensity": 8,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "Through oil and LNG prices from the Iran war, through market sentiment, and through shipping costs; no direct military threat to Singapore.",
+   "evidence": "Russian missiles landed in Poland (NATO calls it a violation); Russia struck three Kyiv bridges, at least 9 dead; Trump weighs new Iran strikes as the US military warns of strain; Saudi airstrikes killed at least 41 in Yemen. Against that: US-China-Russia peace declaration rejecting nuclear war, and Trump seeks a Ukraine deal before January."
+  },
+  {
+   "key": "regional_flashpoint",
+   "intensity": 7,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "Through South China Sea shipping lanes and ASEAN diplomacy, which Singapore chairs from 2027.",
+   "evidence": "Prabowo and Xi discuss South China Sea 'joint development'; Marcos says the code of conduct is '80% done' and China wants it; a report says Beijing builds another South China Sea base; China-Japan friction over Takaichi's Taiwan remarks; Malaysia eyes drones for South China Sea surveillance."
+  },
+  {
+   "key": "oil_energy",
+   "intensity": 7,
+   "proximity": 4,
+   "trend": "easing",
+   "how_it_reaches_sg": "About 95% of Singapore's electricity comes from imported gas, so Gulf disruption reaches pump prices and electricity tariffs; pipeline gas from Indonesia is the other channel.",
+   "evidence": "Brent 89.87, down 6.2% in 5 days (z -1.7), set for a third weekly drop on expected surplus. But tankers are still being hit in Hormuz (two supertankers reportedly struck mines) and Houthis attacked Saudi energy sites. Indonesia's piped gas to Singapore fully restored on Nov 12 (the cut was under 2% of gas needs)."
+  },
+  {
+   "key": "food",
+   "intensity": 7,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "Singapore imports over 90% of its food, so rice and grocery prices follow world prices, El Niño harvests and regional export policy.",
+   "evidence": "Rough rice 18.56, up 3.0% in 5 days (z +1.8); Indian rice export prices at a 19-month high; JPMorgan warns El Niño will hurt crops, and Malaysia steps up food stockpiling; Business Times says Southeast Asia's price controls are getting harder to sustain."
+  },
+  {
+   "key": "environment",
+   "intensity": 6,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "Transboundary haze from Sumatra and Kalimantan peat fires, plus El Niño drought risk to regional crops and Johor water.",
+   "evidence": "24h PSI 39-55 (good to moderate) across Singapore. Indonesia revoked an APRIL Group unit's Riau permits over peatland fires; Prabowo apologised to Singapore and Malaysia for the haze. The global environment feed failed today, so worldwide coverage is not visible."
+  },
+  {
+   "key": "migration",
+   "intensity": 4,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "Through regional instability and sea routes around Myanmar and Bangladesh, not mass arrivals.",
+   "evidence": "ICJ ruled Myanmar responsible for Rohingya genocide; Myanmar and China object. Malaysia announced, then removed, a plan to resettle 10,000 Rohingya in Turkey."
+  },
+  {
+   "key": "financial",
+   "intensity": 9,
+   "proximity": 3,
+   "trend": "rising",
+   "how_it_reaches_sg": "Through STI, REIT and US-tech holdings and through jobs in finance and tech; CPF and SSB balances don't move with prices.",
+   "evidence": "S&P 500 -3.7% in a day (z -5.6), Nasdaq -5.3%, semiconductors -10.7%; VIX 35.9 (z +5.5); US tech in a bear market; bank stocks headed for their worst week since April 2025; Nvidia SEC accounting probe reported; STI down 2.1% and below 5,000; Asia's worst week since 2020; gold -8.9% in 5 days. The financial theme feed failed today; this rests on the market feeds and indicators."
+  },
+  {
+   "key": "pandemic",
+   "intensity": 8,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "Through travel and the hub airport if an outbreak spreads, and through egg and poultry imports if bird flu widens.",
+   "evidence": "DR Congo Ebola outbreak proving hard to contain, with Uganda and South Sudan on alert; France raised bird flu alert to maximum; new H5N1 case in a US dairy worker; US measles at a 35-year high with an eighth death in Pennsylvania. The Singapore-linked feed failed today."
+  },
+  {
+   "key": "shipping",
+   "intensity": 7,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "Trade is over 3x GDP and Singapore is a top transshipment and bunkering port, so Gulf and Red Sea disruption shows up in freight costs and port volumes.",
+   "evidence": "Tanker attacks in Hormuz continue; Houthis warn of attacks on Saudi Red Sea ports; global container rates fell 3% to USD 4,176; Nvidia server suppliers halted Southeast Asia shipments over US curbs; Tuas Port extension began. The Singapore-linked feed failed today."
+  }
+ ],
+ "markets": {
+  "mood": -5,
+  "mood_word": "panicked",
+  "summary": "The AI sell-off became a global rout: the S&P 500 and Dow fell into correction, the Nasdaq erased its 2026 gain, semiconductors dropped 10.7% in a day and the VIX jumped to 35.9. Anthropic's record IPO failed to steady sentiment and its shares slid, while reports of an Nvidia SEC accounting probe and tighter US chip curbs added pressure. Asia had its worst week since 2020; the STI fell 2.1% below 5,000, and gold and Treasury yields fell too.",
+  "top_stories": [
+   {"headline": "S&P 500 and Dow close in correction; Nasdaq erases 2026 gain as AI rout picks up steam", "sentiment": -2, "why": "S&P -3.7% and Nasdaq -5.3% in a day as doubts about AI payoffs spread."},
+   {"headline": "Nasdaq slide deepens after report of Nvidia SEC accounting probe", "sentiment": -2, "why": "Semiconductors fell 10.7% as the Nvidia scandal widened to accounting questions."},
+   {"headline": "Anthropic shares slip after record IPO, nearing the offer price", "sentiment": -1, "why": "The biggest IPO ever failed to revive AI enthusiasm, a sign of buyer exhaustion."},
+   {"headline": "Worst week since 2020: Asian stocks take full force of AI jitters; STI down 2.1%", "sentiment": -2, "why": "US chip curbs and the tech rout hit Kospi, Nikkei and Singapore."},
+   {"headline": "Gold set for worst week since March on hawkish Fed and AI sell-off", "sentiment": -1, "why": "Gold fell 4% in a day, so even havens offered little shelter."}
+  ],
+  "sg_investor_note": "STI and REIT holders are seeing the regional sell-off directly, and US tech and semiconductor exposure has taken the heaviest losses, with volatility near crisis levels. CPF and SSB balances don't move with these prices."
+ },
+ "bottom_line": "Today the risk closest to you is in your portfolio: a global AI sell-off pushed the STI below 5,000 and US tech into a bear market, so investment accounts and possibly tech and finance jobs are where it lands. Energy pressure is easing a little, with Brent near USD 90 and Indonesian piped gas restored, though tankers are still being hit in Hormuz. Haze is low, and the wars in Ukraine and the Middle East reach Singapore only through prices.",
+ "watch_next": [
+  "VIX staying above 35 or a further leg down in semiconductors; STI and REITs holding near 5,000",
+  "Any escalation from the Russian missiles that landed in Poland, or a Ukraine deal before January",
+  "New tanker hits or a closure in the Strait of Hormuz pushing Brent back above USD 95",
+  "Rice futures staying above +2σ, or El Niño export restrictions by India, Thailand or Vietnam",
+  "Whether Trump's threatened ban on US firms building data centres overseas becomes policy"
+ ]
+}
