@@ -1,0 +1,138 @@
+{
+ "regions": [
+  {
+   "region": "singapore",
+   "mood": -1,
+   "mood_word": "watchful",
+   "summary": "Local news is mostly routine: court cases, pre-school abuse cases, an escalator safety guide and community stories. Diplomacy stands out. PM Wong met Li Qiang, says Singapore and China will conclude over 20 deliverables, and argues that Singapore still has room to manoeuvre even if some US-China bifurcation is inevitable; Vice-Premier Ding Xuexiang is coming for the annual JCBC. The market sell-off is still the main worry: Bitcoin is at a two-year low, Singapore-based DayOne paused its US IPO, and 13 people were charged over a 'phantom workers' CPF scheme.",
+   "top_stories": [
+    {"headline": "Singapore and China set to conclude over 20 deliverables at upcoming top-level meeting; Vice-Premier Ding Xuexiang to visit for the JCBC", "sentiment": 1, "why": "Ties with Singapore's largest trading partner are deepening while US-China tension persists."},
+    {"headline": "PM Wong: some US-China bifurcation may be inevitable, but Singapore still has room to navigate", "sentiment": 0, "why": "Frames the main structural risk to Singapore's trade-dependent economy."},
+    {"headline": "STI has its worst session in months as the AI sell-off hits Singapore stocks; DayOne pauses US IPO", "sentiment": -2, "why": "The global tech rout reaches local portfolios and Singapore's data-centre sector."},
+    {"headline": "US Treasury presses Singapore and Malaysia on Iran sanctions compliance; Singapore calls abuse of its position to evade export curbs a 'real concern'", "sentiment": -1, "why": "Singapore's role as a trading and chip-transit hub is under US scrutiny."},
+    {"headline": "13 charged over 'phantom workers' scheme using false CPF declarations in work pass applications", "sentiment": -1, "why": "A sizeable fraud case touching the work-pass system and CPF records."}
+   ]
+  },
+  {
+   "region": "world",
+   "mood": -3,
+   "mood_word": "tense",
+   "summary": "The Iran war is intensifying at sea: attacks in the Strait of Hormuz are at their highest level since the war began, Iran struck two tankers in an hour, and an Iranian attack hit an industrial facility in Bahrain. Diplomacy is moving too, with Qatari mediators in Tehran, Iran saying it will return to a ceasefire if the US does, and Trump saying he wants a 'permanent' deal but that the next move may not come until 2027. In Europe, Ukrainian drones set Russian cargo ships on fire in the Baltic, and von der Leyen says Russian threats are 'less and less hybrid' after an assassination plot in Denmark.",
+   "top_stories": [
+    {"headline": "Strait of Hormuz attacks reach the highest level since the Iran war began; Iran strikes two tankers in an hour", "sentiment": -2, "why": "Hormuz traffic is still about 65% below pre-war levels, keeping oil and shipping risk high."},
+    {"headline": "Qatari delegation in Tehran; Iran says it will return to ceasefire if the US does, Trump wants a 'permanent' deal", "sentiment": 1, "why": "The first visible mediation track in some time, though Trump calls Iran's terms unacceptable."},
+    {"headline": "Iranian attack causes fire at industrial facility in Bahrain, which hosts US bases", "sentiment": -2, "why": "The war is still spreading to Gulf states."},
+    {"headline": "Von der Leyen: Russian threats 'less and less hybrid' after assassination plot in Denmark; Ukraine strikes Russian ships in the Baltic", "sentiment": -1, "why": "Russia-Europe confrontation is drifting closer to open conflict."},
+    {"headline": "Tech stocks suffer worst weekly loss since the pandemic; chip stocks have worst week since September 2001", "sentiment": -2, "why": "The AI sell-off is now a global market event that reaches into crypto and Asian markets."}
+   ]
+  },
+  {
+   "region": "china",
+   "mood": 0,
+   "mood_word": "self-assured",
+   "summary": "Official narrative (China Google News, Baidu's pinned item) still celebrates APEC Shenzhen and the China-Russia-US summit as a path to global stability, and reports Li Qiang's talks with PM Wong. Domestic hot lists mix APEC pride with money worries: falling gold and jewellery prices, banks pausing bond issues, a global PCB shortage and Trump's threat on overseas US data centres; Zhihu discusses a claimed Riemann hypothesis proof and why Anthropic shares fell anyway. Foreign coverage notes a backlash against state media's rebuttal of economic pessimism as Chinese stocks slide.",
+   "top_stories": [
+    {"headline": "'To see fifty years of China, come to Shenzhen' (Baidu pinned); 'What did APEC's China year achieve' (Toutiao)", "sentiment": 1, "why": "Official messaging frames Shenzhen APEC as a landmark for China's global role."},
+    {"headline": "International figures: China-Russia-US summit offers a cooperative path for global strategic stability (China Google News)", "sentiment": 1, "why": "State media presents the three-power summit as a peace breakthrough."},
+    {"headline": "Gold down almost 9% in a week: buy the dip? Brands cut gold jewellery prices (Zhihu, Baidu, Toutiao)", "sentiment": -1, "why": "Households who stored savings in gold are feeling the sell-off."},
+    {"headline": "Several banks pause bond issuance; global PCB supply runs short (Baidu)", "sentiment": -1, "why": "Signals of financial and tech supply strain reach the domestic hot list."},
+    {"headline": "Chinese state media's rebuttal of economic pessimism faces backlash as stocks slide (foreign coverage, Zaobao)", "sentiment": -1, "why": "The official upbeat line is at odds with market moves."}
+   ]
+  }
+ ],
+ "themes": [
+  {
+   "key": "war",
+   "intensity": 8,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "Through oil and LNG prices from the Iran war, through market sentiment, and through shipping costs; no direct military threat to Singapore.",
+   "evidence": "Iranian attack hit an industrial facility in Bahrain; Hormuz attacks at their highest since the war began; Israeli strikes in Gaza killed at least 4 despite the ceasefire; Ukrainian drones set Russian cargo ships on fire in the Baltic; von der Leyen warns after a Denmark assassination plot. Against that: Qatari mediators in Tehran and Iran says it will return to a ceasefire if the US does."
+  },
+  {
+   "key": "regional_flashpoint",
+   "intensity": 7,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "Through South China Sea shipping lanes and ASEAN diplomacy, which Singapore chairs from 2027.",
+   "evidence": "Marcos says China is keen on finalising the South China Sea code; US-Philippine radar drill in Palawan puts Sabah's security in focus; SCMP says a steadier US-China relationship still leaves Southeast Asia on guard; Japan's nuclear-submarine interest criticised by Chinese media; Toutiao reports Trump saying he does not support Taiwan independence."
+  },
+  {
+   "key": "oil_energy",
+   "intensity": 8,
+   "proximity": 4,
+   "trend": "rising",
+   "how_it_reaches_sg": "About 95% of Singapore's electricity comes from imported gas, so Gulf disruption reaches pump prices and electricity tariffs; pipeline gas from Indonesia is the other channel.",
+   "evidence": "Hormuz attacks at the highest level since the war began, six tankers attacked in a week and traffic about 65% below pre-war levels; a tanker caught fire after hitting a mine. Brent 92.57 (1d +0.6%, 5d -3.4%, z -1.3), with oil rising into the weekend on Hormuz risk, though Philippine pump prices are set for a third rollback. The US Treasury is pressing Singapore and Malaysia on Iran sanctions compliance."
+  },
+  {
+   "key": "food",
+   "intensity": 7,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "Singapore imports over 90% of its food, so rice and grocery prices follow world prices, El Niño harvests and regional export policy.",
+   "evidence": "Rough rice 18.57, up 3.0% in 5 days (z +1.8); JPMorgan warns El Niño's aftereffects will hurt crops and water supplies; Philippine farm losses from El Niño pass P10 billion; Zhihu says a record-strength El Niño has formed, though another report says it is not yet living up to 'super' expectations. The Singapore-linked food feed returned nothing."
+  },
+  {
+   "key": "environment",
+   "intensity": 6,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "Transboundary haze from Sumatra and Kalimantan peat fires, plus El Niño drought risk to regional crops and Johor water.",
+   "evidence": "24h PSI 32-45 (good) across Singapore. Zaobao says wetter, windier year-end weather reduces but does not eliminate haze risk; ST looks back on 12 days above 101 PSI, the longest stretch since 2015, and the Singapore links of the companies behind the haze; Singapore plans to strengthen the regional haze framework as ASEAN chair in 2027; Indonesia revoked an APRIL Group unit's Riau permits."
+  },
+  {
+   "key": "migration",
+   "intensity": 4,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "Through regional instability and sea routes around Myanmar and Bangladesh, not mass arrivals.",
+   "evidence": "Rohingya welcome the ICJ genocide ruling against Myanmar but say they want to go home; Thailand keeps ties with Myanmar despite the ruling; Turkey dismisses Malaysia's announced Rohingya resettlement plan, which Malaysia says is still being coordinated."
+  },
+  {
+   "key": "financial",
+   "intensity": 9,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "Through STI, REIT and US-tech holdings and through jobs in finance and tech; CPF and SSB balances don't move with prices.",
+   "evidence": "No trading since Friday: S&P 500 -3.7% on the day (5d -8.6%, z -5.6), Nasdaq -5.3%, semiconductors -10.7% (worst week since September 2001), VIX 35.9 (z +5.5), STI -2.1% (z -2.6). Since then: Bitcoin at a two-year low with USD 2.3 billion of crypto liquidations, KOSPI down 5% and Taiwan taking emergency steps to calm its market, Nvidia 48% off its peak, and recession talk in Australia. India's Nifty bucks the trend."
+  },
+  {
+   "key": "pandemic",
+   "intensity": 8,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "Through travel and the hub airport if an outbreak spreads, and through egg and poultry imports if bird flu widens.",
+   "evidence": "Congo Ebola caseload tops 6,000 and deaths top 5,700 (Bundibugyo strain); a Washington state resident died of bird flu after exposure to infected cattle; H5N9 in South Korea; US measles nears 6,000 cases with Virginia's first death of 2026; illness outbreak on a cruise ship trending in Singapore. Locally, new evidence that specially bred mosquitoes curb dengue."
+  },
+  {
+   "key": "shipping",
+   "intensity": 8,
+   "proximity": 3,
+   "trend": "rising",
+   "how_it_reaches_sg": "Trade is over 3x GDP and Singapore is a top transshipment and bunkering port, so Gulf and Red Sea disruption shows up in freight costs and port volumes.",
+   "evidence": "Hormuz attacks at their highest since the war began and traffic about 65% below pre-war levels; Egypt warns Red Sea militarisation threatens shipping; Saudi-led strikes on the Yemeni capital and port; Red Sea escalation unsettles barley flows. Partly offsetting: Nikkei Asia says global crude exports hit a record despite Hormuz, and Malaysia's October exports were the strongest in 66 months."
+  }
+ ],
+ "markets": {
+  "mood": -5,
+  "mood_word": "battered",
+  "summary": "Markets were closed for the weekend, so the indicators still show Friday's rout: S&P 500 -3.7%, Nasdaq -5.3%, semiconductors -10.7% (their worst week since September 2001), VIX 35.9 and the STI down 2.1%. The weekend headlines add damage elsewhere: Bitcoin at a two-year low with USD 2.3 billion of crypto liquidations, KOSPI down 5% with Samsung and SK Hynix off over 30%, Taiwan taking emergency steps, and Anthropic trading below its debut-day low. India is the exception, with the Nifty near a record on foreign inflows.",
+  "top_stories": [
+   {"headline": "Chip stocks have worst week since September 2001; Nvidia down 48% from its peak", "sentiment": -2, "why": "Doubts about AI payoffs and the Nvidia scandal are unwinding the market's biggest trade."},
+   {"headline": "Anthropic's post-debut stumble delivers a reality check for the AI trade; many AI IPOs pushed to 2027", "sentiment": -1, "why": "The biggest IPO ever failed to revive AI sentiment, and the IPO pipeline is stalling."},
+   {"headline": "Bitcoin falls to a two-year low; crypto crash triggers USD 2.3 billion of liquidations", "sentiment": -2, "why": "The sell-off has spread from stocks to crypto, a sign of forced selling."},
+   {"headline": "KOSPI plunges 5%; Taiwan takes emergency steps to calm its chip-heavy market", "sentiment": -2, "why": "Asia's chip-heavy markets are taking the worst of the AI unwind."},
+   {"headline": "Gold heads for worst week since March, down almost 9%, on a hawkish Fed and the AI sell-off", "sentiment": -1, "why": "Even havens are falling as rate-hike expectations rise."}
+  ],
+  "sg_investor_note": "STI and REIT holdings took their worst session in months on Friday, and US tech and regional chip exposure (Korea, Taiwan) carry the heaviest losses, with volatility near crisis levels going into Monday. CPF and SSB balances don't move with these prices; the latest SSB offers a 2.39% 10-year return."
+ },
+ "bottom_line": "The risk closest to you is still in your portfolio: Friday's global AI rout left the STI at its worst session in months and US and Asian chip stocks deeply down, and crypto fell further over the weekend. Energy risk is creeping back, with Hormuz tanker attacks at their highest since the Iran war began and Brent back above USD 92, which reaches Singapore through electricity and fuel prices. Haze is low and the wars reach Singapore only through prices and shipping.",
+ "watch_next": [
+  "How markets open on Monday: VIX staying above 35, or the STI and REITs falling further below 5,000",
+  "More tanker hits in Hormuz, or whether the Qatari mediation produces a US-Iran ceasefire",
+  "Brent moving back above USD 95 or below USD 90",
+  "Rice futures staying near +2σ, or El Niño export restrictions by India, Thailand or Vietnam",
+  "US pressure on Singapore over Iran sanctions and chip export controls turning into penalties or new rules"
+ ]
+}
