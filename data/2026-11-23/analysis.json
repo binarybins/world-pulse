@@ -1,0 +1,218 @@
+{
+  "regions": [
+    {
+      "region": "singapore",
+      "mood": -1,
+      "mood_word": "uneasy",
+      "summary": "Local coverage is mostly diplomacy and everyday news: Chinese Vice-Premier Ding Xuexiang met PM Wong and DPM Gan ahead of the JCBC, and PM Wong leaves for Australia. The undertone is the market rout, with the STI down 4.9% in its worst week since April, plus health and safety stories such as rising strokes among younger adults and a YMCA data breach. 24h PSI readings of 28-40 are in the good range.",
+      "top_stories": [
+        {
+          "headline": "Chinese Vice-Premier Ding Xuexiang meets PM Wong and DPM Gan; PM Wong says Singapore welcomes genuine Chinese investment but not abuse of its trusted position",
+          "sentiment": 0,
+          "why": "Sets the tone for the JCBC co-chaired with DPM Gan, pairing closer ties with a public warning on misuse of Singapore as a base."
+        },
+        {
+          "headline": "Singapore stocks sink 4.9% in their worst weekly decline since April",
+          "sentiment": -2,
+          "why": "The global AI selloff has reached local savers' STI, bank and REIT holdings."
+        },
+        {
+          "headline": "PM Wong visits Australia from Nov 23 for the annual leaders' meeting, focused on supply chain resilience",
+          "sentiment": 1,
+          "why": "Supply chain cooperation with Australia matters to an import-dependent Singapore while Hormuz shipping is disrupted."
+        },
+        {
+          "headline": "MAS chief warns against giving AI agents financial account logins; MAS proposes 'Know Your Agent' rules",
+          "sentiment": 0,
+          "why": "A direct consumer-protection warning as AI tools start handling payments, alongside an FBI alert on the hijacked AI tool Artex."
+        },
+        {
+          "headline": "More stroke cases in ageing Singapore, with incidence also rising among the young",
+          "sentiment": -1,
+          "why": "A growing health burden, partly offset by news that seniors' vaccination rates have more than doubled in five years."
+        }
+      ]
+    },
+    {
+      "region": "world",
+      "mood": -3,
+      "mood_word": "fraught",
+      "summary": "War at sea dominates: Iran says two supertankers hit mines near Hormuz, attacks there are at their highest since the conflict began, and Saudi Arabia and Bahrain report new strikes. Russian ships were hit by drones in the Gulf of Finland and at Benghazi, and COP31 collapsed over fossil fuels. The AI-led market rout continues. Israel's pullback in Lebanon and European hopes for a Ukraine security deal are the only relief.",
+      "top_stories": [
+        {
+          "headline": "Iran says two supertankers struck naval mines near the Strait of Hormuz; Iranian attacks there are at their highest since the war began",
+          "sentiment": -2,
+          "why": "This is the main threat to oil and LNG flows into Asia, even though Goldman cut its oil forecasts on a deal to reopen the strait."
+        },
+        {
+          "headline": "Russian cargo ships hit by drones in the Gulf of Finland and at Libya's Benghazi port",
+          "sentiment": -2,
+          "why": "The Russia-Ukraine war is spreading to shipping far from the front, and Finland has tightened security."
+        },
+        {
+          "headline": "COP31 climate talks fall apart in final hours over fossil fuels",
+          "sentiment": -2,
+          "why": "No global deal while a super El Niño drives extreme weather across the Asia-Pacific."
+        },
+        {
+          "headline": "Stocks 'on fire sale' as Anthropic IPO fails to calm AI trade jitters; Nasdaq in correction",
+          "sentiment": -2,
+          "why": "A cross-asset selloff (tech, crypto, gold) is hitting retirement and household wealth worldwide."
+        },
+        {
+          "headline": "Lebanese villagers return to wrecked homes as the Israeli army pulls back",
+          "sentiment": 1,
+          "why": "A rare de-escalation in the Middle East, though Netanyahu is reported to be weighing unilateral action against Iran."
+        }
+      ]
+    },
+    {
+      "region": "china",
+      "mood": 0,
+      "mood_word": "defensive",
+      "summary": "Official media (China edition of Google News) stays upbeat on APEC and Asia-Pacific community-building, plus a second domestic cruise ship's maiden voyage. Domestic hot lists are dominated by market stress, with 'Asian markets fight back together', A-share support measures and the gold crash, alongside APEC gossip and everyday topics. Foreign coverage stresses a US$1.7 trillion Chinese AI rout and a US clampdown on chip loopholes.",
+      "top_stories": [
+        {
+          "headline": "Shanghai, Shenzhen and Beijing exchanges cut the minimum margin requirement to 80% from Nov 30 and lower fees",
+          "sentiment": 1,
+          "why": "Hot lists (Baidu, Zhihu) and foreign press both show Beijing moving to stabilise stocks after sharp falls on the mainland and in Hong Kong."
+        },
+        {
+          "headline": "'Three time markers to understand APEC China Year' (pinned on Baidu); state media hails Asia-Pacific community building",
+          "sentiment": 1,
+          "why": "Official messaging presents the Xi-Trump-Putin summitry as a Chinese diplomatic success."
+        },
+        {
+          "headline": "Who got fleeced in the gold crash? Gold shop staff advise against buying to average down",
+          "sentiment": -1,
+          "why": "Toutiao and Baidu users are focused on household losses as gold falls toward USD 3,500."
+        },
+        {
+          "headline": "Over 200 companies, including Sanya Phoenix Airport, barred or suspended from military procurement",
+          "sentiment": -1,
+          "why": "A procurement crackdown that is trending on Toutiao."
+        },
+        {
+          "headline": "Clampdown on China chip loophole puts billions in loans at risk; MOFCOM opposes US plan to bar Chinese carriers from phone number resources",
+          "sentiment": -1,
+          "why": "Foreign and Zhihu coverage shows US-China tech friction continuing despite the summit."
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "key": "war",
+      "intensity": 8,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "Through energy and shipping costs: the Iran war threatens Gulf oil and LNG that Singapore's power and bunkering depend on, and the Russia-Ukraine war is now hitting merchant ships.",
+      "evidence": "Iranian attacks in Hormuz at their highest since the conflict began; Saudi Arabia and Bahrain report new attacks; Netanyahu reportedly weighing unilateral strikes on Iran; Russia fired 165 missiles at Ukraine in a week, with strikes in 20 regions; Russian cargo ships hit by drones in the Gulf of Finland and at Benghazi; Israeli attacks in Gaza kill 3 despite the ceasefire."
+    },
+    {
+      "key": "regional_flashpoint",
+      "intensity": 7,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "South China Sea tension would threaten the sea lanes Singapore's trade runs through; for now it is diplomatic friction over a code of conduct.",
+      "evidence": "China and ASEAN struggle over the South China Sea code of conduct, and a CNA commentary argues a weak code is worse than none; China says the US aims to spark conflict in the South China Sea; Taiwan detects 24 Chinese military aircraft and 11 vessels; PLA anti-submarine ships patrol with the Vietnamese navy."
+    },
+    {
+      "key": "oil_energy",
+      "intensity": 8,
+      "proximity": 4,
+      "trend": "steady",
+      "how_it_reaches_sg": "About 95% of Singapore's electricity comes from imported gas, and fuel and bunker prices track crude, so Hormuz disruption feeds into power tariffs, transport and airfares.",
+      "evidence": "Iran says two supertankers hit mines near Hormuz; a tanker burned after being struck by a projectile (ST); Iranian Hormuz attacks at record levels; jet fuel near $150 as airline hedges expire. Brent 89.95 (1d -2.2%, 5d -6.1%, z -1.7), and Goldman cut its forecasts on a deal to reopen the strait; OPEC output decision awaited."
+    },
+    {
+      "key": "food",
+      "intensity": 7,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "Singapore imports over 90% of its food, so export curbs and El Niño crop losses in Asian rice producers show up in local grocery prices.",
+      "evidence": "Rough rice 18.56 (5d +3.0%, z +1.8); India mulls a duty and minimum export price on non-basmati rice; Iran bans tomato, potato and onion exports; WIRED says the super El Niño will worsen global hunger; El Niño threat grows in the Philippines; famine-threatened Somalia sees more aid-worker kidnappings."
+    },
+    {
+      "key": "environment",
+      "intensity": 6,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "Transboundary haze from Indonesian fires, and El Niño heat and drought affecting regional water and crops.",
+      "evidence": "24h PSI 28-40 (good) across Singapore. ST reports subsidy schemes while haze persists and plans to strengthen the transboundary haze law and the ASEAN framework in 2027; Prabowo apologised for the haze; COP31 collapsed over fossil fuels; Earth saw its most anomalously hot day on record; the Panama Canal caps transits due to El Niño drought."
+    },
+    {
+      "key": "migration",
+      "intensity": 4,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "Through regional instability and sea routes around Myanmar and the Bay of Bengal, not mass arrivals.",
+      "evidence": "The ICJ finds Myanmar guilty of genocide against the Rohingya; Malaysia to engage the UN, OIC and ASEAN; disputed claims of 10,000 Rohingya being resettled (Turkey denies agreeing); Rohingya life in exile in Cox's Bazar continues."
+    },
+    {
+      "key": "financial",
+      "intensity": 9,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "Through STI, bank and REIT holdings, regional equities and US tech exposure; SGD stability and CPF and SSB balances cushion households.",
+      "evidence": "Markets closed since Friday: S&P 500 -3.7% (5d -8.6%, z -5.6), Nasdaq -5.3%, semiconductors -10.7%, VIX 35.9 (z +5.5); STI 4975 (5d -4.9%, worst week since April); gold -4.6%; Bitcoin at a 2-year low. Korea readies a stabilisation fund, Taiwan bans short-selling, China cuts margin requirements, and Australia recession warnings grow."
+    },
+    {
+      "key": "pandemic",
+      "intensity": 8,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "A travel hub could import cases, but current outbreaks are distant: Ebola in Congo and bird flu in poultry in Europe and the US.",
+      "evidence": "Congo Ebola outbreak at 11,645 cases with deaths near 5,700, and fighting disrupting the response (WHO); bird flu in UK, Dutch and Florida poultry; a child in Virginia died of measles; Air Force flu outbreak prompts recruit flu shots."
+    },
+    {
+      "key": "shipping",
+      "intensity": 8,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "As a top transshipment and bunkering port, Singapore feels Gulf, Red Sea and canal disruptions through freight costs, rerouting and fuel demand.",
+      "evidence": "Two supertankers mined near Hormuz and attacks there at record levels; Russian cargo ships hit by drones in the Baltic and at Benghazi; Egypt, Sudan and Eritrea call for Red Sea security; the Panama Canal caps transits due to drought; Durban port congestion."
+    }
+  ],
+  "markets": {
+    "mood": -5,
+    "mood_word": "rout",
+    "summary": "No new US or Singapore closes since Friday's crash: the S&P 500 fell 3.7%, the Nasdaq 5.3% and chip stocks 10.7%, with the VIX at 35.9, and the STI ended its worst week since April. Asian authorities are fighting back, with China cutting margin requirements, Taiwan banning short-selling and Korea readying a stabilisation fund, while gold and Bitcoin have also slumped. Strategists are split between 'fire sale' and 'deeper reckoning'.",
+    "top_stories": [
+      {
+        "headline": "Stocks 'on fire sale' as Anthropic IPO fails to calm AI trade jitters; Nvidia plunges 14% in its longest weekly losing streak since 2008",
+        "sentiment": -2,
+        "why": "A weak debut for a flagship AI listing has pushed many AI and infrastructure IPOs into 2027 and deepened the tech selloff."
+      },
+      {
+        "headline": "Singapore stocks sink 4.9% in their worst weekly decline since April",
+        "sentiment": -2,
+        "why": "The STI fell below 5,000 as the global selloff hit local markets on Nov 20."
+      },
+      {
+        "headline": "Asian authorities fight back against the AI selloff: China cuts margin requirements, Taiwan bans short-selling, Korea readies a stabilisation fund",
+        "sentiment": 0,
+        "why": "Policy support may slow the fall, but Taiwan had its worst week since 1990 and Korea's market cap has shrunk sharply."
+      },
+      {
+        "headline": "Gold tumbles toward USD 3,500 and Bitcoin falls to a two-year low as Fed hike fears grow",
+        "sentiment": -2,
+        "why": "Traditional hedges are falling alongside stocks, which is typical of forced deleveraging."
+      },
+      {
+        "headline": "Correction or deeper reckoning? Investors seek signs US selling will abate; Goldman traders see an entry point but warn of risks",
+        "sentiment": -1,
+        "why": "Monday's open will show whether the selloff deepens or stabilises."
+      }
+    ],
+    "sg_investor_note": "STI, bank and REIT holdings are down about 5% over the week, and US tech and regional (Taiwan, Korea, Hong Kong) exposures took larger hits. Gold and crypto have not served as hedges, while CPF and SSB balances don't move with prices."
+  },
+  "bottom_line": "Your money is the closest risk: Friday's AI-led crash left the STI down nearly 5% for the week, US tech much lower, and Monday's Asian open will show whether government support measures hold. Energy risk remains, with two supertankers mined near Hormuz and attacks there at record levels, which reaches Singapore through electricity and fuel prices even though Brent has slipped below USD 90. The air is clean and the wars still reach Singapore only through prices and shipping.",
+  "watch_next": [
+    "Monday's open: the STI holding near 5,000 and the VIX easing from 36, or a further slide",
+    "More tanker strikes or mines in Hormuz, or real progress on the reported deal to reopen the strait",
+    "Brent back above USD 95, or the OPEC output decision",
+    "India imposing a duty or minimum export price on non-basmati rice",
+    "Outcomes of the Singapore-China JCBC and PM Wong's Australia visit on supply chain resilience"
+  ]
+}
