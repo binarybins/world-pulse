@@ -1,0 +1,218 @@
+{
+  "regions": [
+    {
+      "region": "singapore",
+      "mood": 0,
+      "mood_word": "mixed",
+      "summary": "Local coverage tilts constructive: 29 Singapore-China deals and an FTA upgrade, a one-off 2027 property tax rebate with higher social-support thresholds, core inflation easing to 1.5%, and PM Wong landing first at the new Sydney airport. Against that, local shares extended last week's decline, the COP31 failure clouds climate planning, Bloomberg flags collateral damage in Asia from US AI chip curbs, and high tides raise flash-flood risk on Nov 26-28. Crime and court stories round out a routine local news day.",
+      "top_stories": [
+        {
+          "headline": "Singapore and China reach 29 deals at top bilateral forum, agree major FTA upgrade and financial cooperation",
+          "sentiment": 2,
+          "why": "The highest number of deals in recent years deepens Singapore's trade and finance links with its largest partner (CNA, ST)."
+        },
+        {
+          "headline": "Singapore's core inflation eases to 1.5% in October; price pressures expected to pick up in Q1 2027",
+          "sentiment": 1,
+          "why": "Slower services and electricity price rises ease household costs for now and give MAS room to hold policy, though economists see a rebound early next year."
+        },
+        {
+          "headline": "One-off property tax rebate for owner-occupied homes in 2027; annual value thresholds for social support raised",
+          "sentiment": 1,
+          "why": "Direct relief for homeowners and wider eligibility for support schemes."
+        },
+        {
+          "headline": "High tides raise flash flood risk from Nov 26 to 28, over Christmas and in late January",
+          "sentiment": -1,
+          "why": "With the north-east monsoon setting in, a dated, concrete disruption risk for residents this week."
+        },
+        {
+          "headline": "Singapore hopes setback from COP31 failure will not pull nations apart: Grace Fu",
+          "sentiment": -1,
+          "why": "The collapse of climate talks with no deal could affect items like Singapore's 2028-2030 carbon tax rate, per ST."
+        }
+      ]
+    },
+    {
+      "region": "world",
+      "mood": -3,
+      "mood_word": "tense",
+      "summary": "Security news stays grim even as markets rally: Moscow says Estonia is on the 'verge of triggering open war', NATO is sending early-warning aircraft to Poland after Russian missiles hit the country, and Ukraine struck Russian ships off Libya. Iranian attacks in the Strait of Hormuz are reported at their highest since the conflict began, and Trump says strikes on Iran may resume in 2027 if talks fail. COP31 ended with no deal and the DRC Ebola outbreak is described as growing exponentially, while Nvidia's reinstatement of Jensen Huang drove Wall Street's best day since April 2025.",
+      "top_stories": [
+        {
+          "headline": "Russia threatens 'hostile' Estonia with 'open war'; NATO sends early-warning aircraft to Poland after Russian missiles hit country",
+          "sentiment": -2,
+          "why": "Direct threats against a NATO member plus missile strikes on Poland raise the risk of a wider European war (Al Jazeera, Reuters, NBC)."
+        },
+        {
+          "headline": "Iranian attacks in the Strait of Hormuz reach highest level since the conflict began; more tankers struck off Oman",
+          "sentiment": -2,
+          "why": "Escalating attacks on the world's key oil chokepoint, alongside a US naval blockade that Iran vows to counter 'by all available means'."
+        },
+        {
+          "headline": "Nvidia reinstates Jensen Huang as CEO; Dow gains 1,450 points and S&P 500 has its best day since April 2025",
+          "sentiment": 1,
+          "why": "Sharp relief rally after last week's 7-10% plunge in major indices, recovering about half the losses (AP, MarketWatch)."
+        },
+        {
+          "headline": "COP31 climate summit ends with no deal",
+          "sentiment": -2,
+          "why": "Failure of the annual climate talks leaves emission commitments in limbo as a super El Nino builds (NPR, VOA)."
+        },
+        {
+          "headline": "DRC Ebola outbreak 'growing exponentially', UN says",
+          "sentiment": -2,
+          "why": "Described as the fastest-growing Ebola outbreak on record (Scientific American, DW)."
+        }
+      ]
+    },
+    {
+      "region": "china",
+      "mood": 0,
+      "mood_word": "assertive",
+      "summary": "State media (China edition of Google News) frames APEC in Shenzhen as a showcase of Xi's leadership and an 'Asia-Pacific community', with the first full leaders' group photo in nearly a decade. On domestic hot lists (Toutiao, Zhihu), Huang's return to Nvidia, Trump's Shenzhen arrival, a viral fried-chicken meme, falling gold prices, the 055 destroyer opening to the public and a ministry official sentenced to death for espionage dominate. Foreign coverage notes Beijing barring young red-chip firms from listing abroad and Asian markets still falling despite Chinese support measures.",
+      "top_stories": [
+        {
+          "headline": "Xi gives Trump rare honour as leaders gather for APEC in Shenzhen; state media hails 'building an Asia-Pacific community'",
+          "sentiment": 1,
+          "why": "Official narrative (People's Daily) and foreign coverage (SCMP, DW) both centre Xi as host steering the summit."
+        },
+        {
+          "headline": "Beijing to bar young 'red-chip' firms from listing outside mainland China, sources say",
+          "sentiment": -1,
+          "why": "Foreign coverage (ST) expects a drop in Hong Kong IPOs; Lianhe Zaobao reports some Chinese firms exploring direct SGX listings instead."
+        },
+        {
+          "headline": "Toutiao: Ministry cadre sentenced to death for stealing more than 100 intelligence documents",
+          "sentiment": -1,
+          "why": "Domestic hot-list item reflecting the ongoing spy and discipline campaign, alongside a female department-level official placed under investigation."
+        },
+        {
+          "headline": "Toutiao/Zhihu: Jensen Huang 'honoured to return to Nvidia'; users debate whether market confidence can recover",
+          "sentiment": 1,
+          "why": "Domestic lens shows heavy interest in the AI-chip story that also drives China's access to Nvidia chips (Washington Post: Huang 'won a path to China')."
+        },
+        {
+          "headline": "Foreign Ministry: dialogue and negotiation the only viable way to resolve the Ukraine crisis",
+          "sentiment": 0,
+          "why": "Official narrative positions China as a neutral broker while Toutiao users also follow Russia's 'large-scale retaliation' on Ukraine."
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "key": "war",
+      "intensity": 8,
+      "proximity": 3,
+      "trend": "rising",
+      "how_it_reaches_sg": "Through energy and shipping: the Iran conflict sits on the Hormuz oil route that feeds Asian refiners and Singapore's bunkering and refining hub, while a widening Russia-NATO confrontation would hit global markets, trade and fuel prices.",
+      "evidence": "Russia threatens Estonia with 'open war' (Al Jazeera, Reuters); NATO early-warning aircraft to Poland after Russian missiles hit the country (NBC); Ukraine naval drones strike Russian ships off Libya (Guardian); Toutiao: Russia launches large-scale retaliation on Ukraine; Trump signals he may resume war on Iran in 2027 (Business Times); Israel launches new operation in central Gaza despite ceasefire."
+    },
+    {
+      "key": "regional_flashpoint",
+      "intensity": 7,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "South China Sea and Taiwan Strait tensions threaten the sea lanes Singapore's trade depends on and test ASEAN unity as Singapore prepares to chair ASEAN in 2027.",
+      "evidence": "US and Chinese military planes come inadvertently close over the South China Sea; China expands nuclear submarine fleet (Nikkei Asia); China and ASEAN struggle over a code of conduct (DW); US offers the Philippines US$2.4b for self-defence (SCMP); Taiwan reports PLA activity; no direct incident near Singapore."
+    },
+    {
+      "key": "oil_energy",
+      "intensity": 8,
+      "proximity": 4,
+      "trend": "steady",
+      "how_it_reaches_sg": "About 95% of Singapore's electricity comes from imported gas and its refining and bunkering hub prices off Middle East crude, so Hormuz disruption flows into fuel, electricity and transport costs.",
+      "evidence": "Iranian attacks in Hormuz at highest level since the conflict began; three tankers struck in Hormuz plus another Gulf of Oman incident; Iran claims it shot down a US drone; Japan launches an Asian oil task force over Gulf supply disruptions. Offsetting: Brent fell 6.3% to US$86.72 (z -2.1) on supply-surplus and equity-selloff headlines, and Indonesia reaffirms gas export commitments to Singapore (ANTARA, Tempo)."
+    },
+    {
+      "key": "food",
+      "intensity": 7,
+      "proximity": 3,
+      "trend": "rising",
+      "how_it_reaches_sg": "Singapore imports over 90% of its food; Indian rice export duties and El Nino crop losses feed through to import prices, which economists expect to lift core inflation in Q1 2027.",
+      "evidence": "India considering raising rice export duty to 30% as domestic prices rise (CNA, TradingView); rough rice futures +1.3% to US$18.80 (z +2.0); S&P says El Nino will drive Indian food prices higher; Thailand flood losses with farmers facing a fresh El Nino threat; Singapore core inflation 1.5% now but expected to rise in Q1 2027. Diversification: chilled pork, poultry and eggs from Hainan approved for import."
+    },
+    {
+      "key": "environment",
+      "intensity": 6,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "Monsoon high tides threaten low-lying areas now, and a developing super El Nino raises the risk of a severe 2027 haze season from Sumatra and Kalimantan fires.",
+      "evidence": "ST: high tides raise flash-flood risk Nov 26-28; COP31 ends with no deal; US$3m El Nino Resilience Fund for South-east Asia; 'Haze, El Nino threaten RM1.5bil monthly losses' (NST); Singapore to strengthen ASEAN haze framework in 2027. PSI 31-39 across regions today (good)."
+    },
+    {
+      "key": "migration",
+      "intensity": 4,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "Mainly through regional instability around Myanmar and Rohingya sea movements in the Andaman Sea and Bay of Bengal rather than arrivals in Singapore.",
+      "evidence": "ICJ rules Myanmar committed genocide against the Rohingya; UK sanctions Myanmar's president and military figures; 14 countries acknowledge the ruling; UNHCR says 6.6m Afghans returned from Iran and Pakistan in three years."
+    },
+    {
+      "key": "financial",
+      "intensity": 8,
+      "proximity": 3,
+      "trend": "easing",
+      "how_it_reaches_sg": "Through STI, REIT and regional equity holdings, the strong US dollar (USD/SGD z +2.2), and recession risk among trading partners such as Australia.",
+      "evidence": "Huang's return lifted the S&P 500 4.7% and Nasdaq 6.5% (US stocks recover about half of last week's plunge), Philadelphia semiconductors +14%, VIX -25.8% to 26.6. But the STI fell 2.1% on Nov 20 (5d -4.9%, z -2.6) and Hang Seng 5d -5.2%; Asian stocks kept falling despite support measures in China, South Korea and Taiwan; Seoul readies a stock stabilisation fund for the first time since 2008; EM stocks set to erase 2026 gains; Australia recession risk 'high and rising'."
+    },
+    {
+      "key": "pandemic",
+      "intensity": 8,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "Through travel and air-hub exposure if outbreaks spread; for now visible mainly as global health headlines and poultry import restrictions.",
+      "evidence": "DRC Ebola outbreak 'growing exponentially' (UN via DW) and the fastest-growing on record (Scientific American); bird flu outbreaks in France and across UK poultry farms; Hong Kong suspends poultry imports from affected regions; US measles deaths (Virginia child, Pennsylvania toll at nine); Senegal diphtheria outbreak."
+    },
+    {
+      "key": "shipping",
+      "intensity": 8,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "As a top transshipment and bunkering port, Singapore feels Gulf and Red Sea disruptions through rerouted vessels, higher freight and insurance costs, and bunker demand swings.",
+      "evidence": "Two more tankers hit off Oman and Houthis threaten Saudi Red Sea ports (Maritime Executive); tankers attacked in Gulf of Oman and Hormuz over the weekend (Ship & Bunker); VLGC freight rates 'still soaring' (RBN); 'South-east Asia plus one' becomes the new norm as disruption redraws supply chains (Business Times); Singapore LNG bunker prices fall while Europe's rise."
+    }
+  ],
+  "markets": {
+    "mood": -2,
+    "mood_word": "rebounding",
+    "summary": "Wall Street staged its best day since April 2025 after Nvidia reinstated Jensen Huang, with the S&P 500 up 4.7%, Nasdaq up 6.5% and semiconductors up 14%, recovering about half of last week's plunge. Asia had not yet caught up in the data shown: the STI fell 2.1% on Nov 20 (5d -4.9%) and Asian markets extended the AI sell-off despite state support, though Bloomberg expects an Asian rally. Treasury yields rose, crypto kept sliding and the VIX remains elevated at 26.6.",
+    "top_stories": [
+      {
+        "headline": "Nvidia reinstates Jensen Huang as CEO; shares up about 30%, adding nearly US$1T in market value",
+        "sentiment": 2,
+        "why": "Investors read the comeback as restoring confidence in the AI trade after a week of heavy losses (Yahoo Finance, WSJ)."
+      },
+      {
+        "headline": "US stocks surge and recover half of last week's plunge; S&P 500 and Nasdaq post best day since April 2025",
+        "sentiment": 2,
+        "why": "Broad relief rally after major indices dived 7-10% last week (AP, ST)."
+      },
+      {
+        "headline": "Asian stocks keep falling despite support measures in China, South Korea and Taiwan; Seoul readies market fund for first time since 2008",
+        "sentiment": -2,
+        "why": "AI bubble fears dragged the KOSPI down 5% and pushed governments into emergency stabilisation (Reuters, Lianhe Zaobao, KED Global)."
+      },
+      {
+        "headline": "Singapore shares extend decline alongside regional indices; analysts expect MAS to hold as core inflation eases",
+        "sentiment": -1,
+        "why": "STI weakness continued into the week, while softer inflation supports a pause in MAS policy in January (Business Times, Edge Singapore)."
+      },
+      {
+        "headline": "Emerging-market stocks set to erase 2026 gains on AI selloff; crypto selloff deepens",
+        "sentiment": -1,
+        "why": "Risk appetite outside US mega-caps remains weak, and Treasury yields rose after Huang's return (Bloomberg, StoneX, WSJ)."
+      }
+    ],
+    "sg_investor_note": "STI and REIT holdings were still down sharply as of Nov 20 and regional markets had yet to reflect the US rebound, while US tech exposure recovered a large part of last week's losses in one session but remains volatile. CPF and SSB balances are unaffected by these price moves."
+  },
+  "bottom_line": "A Singaporean is not in immediate danger but feels the world through costs and portfolios: the Hormuz conflict keeps energy risk directly relevant even as Brent fell, and India's rice duty talk points to food costs rising into early 2027. Markets got a sharp US relief rally, but local and regional shares had not recovered as of the latest data, and Russia's threats against Estonia and Poland add a new layer of war risk.",
+  "watch_next": [
+    "Whether Asian markets and the STI follow Wall Street's rebound or resume the AI sell-off",
+    "Further tanker attacks in Hormuz or the Gulf of Oman, and Iran's response to the US naval blockade",
+    "India's decision on raising rice export duties to 30%",
+    "Flash-flood warnings during the Nov 26-28 high tides",
+    "Any Russian military move against Estonia or further strikes on Poland"
+  ]
+}
