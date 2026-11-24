@@ -1,0 +1,75 @@
+{
+ "regions": [
+  {
+   "region": "singapore",
+   "mood": 0,
+   "mood_word": "mixed",
+   "summary": "Strong macro news, with GDP forecast raised to about 6% and key exports to 30-32%, sits alongside the US blacklisting of Singapore-based Megaspeed and an Alibaba subsidiary over chip-rerouting risk. PM Wong says Singapore will not be a conduit to get around US export controls and wants to stay open to both the US and China, while 29 Singapore-China deals and two pacts with Australia were signed. Local items are routine: PSLE results, high tides raising flash-flood risk on Nov 26-28, and Seatrium layoffs.",
+   "top_stories": [
+    {"headline": "US blacklists Alibaba-owned Singapore subsidiary and Megaspeed over chip rerouting risks; Singapore investigating", "sentiment": -1, "why": "It puts Singapore's role as a neutral tech hub under US scrutiny, and PM Wong says Singapore is working with the US on enforcement."},
+    {"headline": "Singapore hikes 2026 GDP growth forecast to around 6%, sees 2.5-4.5% in 2027", "sentiment": 2, "why": "AI-driven exports (now forecast +30-32%) make this the strongest year in years, with a slowdown flagged for 2027 as AI investment eases."},
+    {"headline": "Singapore, China reach 29 deals at top bilateral forum; Singapore and Australia expand essential-supplies pact", "sentiment": 1, "why": "Ties are deepening on both sides, including an Australia MOU on food and semiconductors that bears directly on supply security."},
+    {"headline": "High tides raise flash flood risk from Nov 26 to 28", "sentiment": -1, "why": "It is a near-term daily-life disruption risk, and NEA has already flagged flash floods around Bukit Timah and Tanglin."},
+    {"headline": "Seatrium to lay off 2% of Singapore workforce and close one yard by 2028", "sentiment": -1, "why": "It is the first restructuring since the merger, and the stock fell 7% on the news."}
+   ]
+  },
+  {
+   "region": "world",
+   "mood": -3,
+   "mood_word": "volatile",
+   "summary": "The Iran war is still active: three tankers were hit leaving the Strait of Hormuz, a Houthi drone struck a Riyadh tower and injured 11, and a report says the US is weighing targeted killings of Iranian leaders. In the US, Democrats clinched a House majority of at least 259 seats, a CIA/ODNI cyber breach was reported, measles deaths keep climbing, and severe Thanksgiving storms threaten travel. Putin says retaliation is 'inevitable' after Ukraine hit Russian oil plants.",
+   "top_stories": [
+    {"headline": "Three tankers attacked within minutes while exiting the Strait of Hormuz; Iran says 'offending vessel' targeted", "sentiment": -2, "why": "Attacks on commercial shipping at the main Gulf chokepoint keep energy and freight risk high even as oil prices fall."},
+    {"headline": "11 injured in Houthi drone attack on Riyadh tower", "sentiment": -2, "why": "It shows the war is still reaching Gulf capitals, and comes as the Trump administration reportedly weighs targeted killings of Iranian leaders."},
+    {"headline": "Democrats clinch historic House majority of at least 259 seats", "sentiment": 0, "why": "It is the largest House majority since 1990, which reshapes US policy capacity, including Congress's options on the Iran war."},
+    {"headline": "Putin says retaliation 'inevitable' after Ukraine hits Russian oil plants", "sentiment": -1, "why": "It points to further escalation in the Ukraine war, with energy infrastructure as a target."},
+    {"headline": "US measles death toll rises to 14 as national tally nears 6,000; CIA and ODNI suffer cyber breach", "sentiment": -1, "why": "These are public-health and security strains in the US that dominate domestic coverage."}
+   ]
+  },
+  {
+   "region": "china",
+   "mood": 0,
+   "mood_word": "assertive",
+   "summary": "State media (China edition of Google News) frames APEC Shenzhen as building 'a better world', highlights the Shenzhou-24 crew including the first foreign (Pakistani) astronaut, and reports a Trump-Putin-Xi three-way conversation. On the domestic hot lists, the investigation of Shanghai party secretary Chen Jining tops Baidu and Toutiao, alongside the official response to Jensen Huang's reinstatement and Xiaomi's 56.8% profit drop (Zhihu). Foreign coverage reports China halting its critical-minerals ban to keep the truce with the US, and Xi giving Trump a rare honour.",
+   "top_stories": [
+    {"headline": "Shanghai party secretary Chen Jining placed under investigation (Baidu, Toutiao hot lists)", "sentiment": -1, "why": "A probe of a Politburo-level figure who runs China's financial hub is the top domestic story and signals an elite anti-corruption move."},
+    {"headline": "APEC Shenzhen: Xi gives Trump rare honour; China halts critical minerals ban to maintain truce with US (foreign coverage)", "sentiment": 1, "why": "This is de-escalation in US-China trade, though it runs alongside new US chip blacklistings."},
+    {"headline": "Shenzhou-24 crew unveiled, first foreign astronaut to visit Tiangong (state media and hot lists)", "sentiment": 1, "why": "It is a space-programme milestone promoted by state media as China-Pakistan cooperation."},
+    {"headline": "Foreign Ministry responds to Jensen Huang's return to Nvidia; Trump calls Huang a 'national treasure' (hot lists, Zhihu)", "sentiment": 0, "why": "Chinese users are following the Nvidia saga closely as part of US-China tech rivalry."},
+    {"headline": "PBOC to conduct 500 billion yuan 7-day reverse repo, MLF rolled over at a reduced 200 billion yuan (state media)", "sentiment": 0, "why": "This is liquidity management at month-end, aimed at smoothing volatility."}
+   ]
+  }
+ ],
+ "themes": [
+  {"key": "war", "intensity": 8, "proximity": 3, "trend": "steady", "how_it_reaches_sg": "The Iran war reaches Singapore through oil and LNG prices and Gulf shipping; the Ukraine war through energy markets and sanctions-linked trade.", "evidence": "Houthi drone attack on Riyadh tower injures 11; Trump administration reportedly mulls targeted killings of Iranian leaders; Putin says retaliation inevitable after Ukraine hits Russian oil plants; Russian jets trigger an air-raid alert in South Korea."},
+  {"key": "regional_flashpoint", "intensity": 7, "proximity": 2, "trend": "steady", "how_it_reaches_sg": "South China Sea and Taiwan tensions threaten the sea lanes and US-China balance that Singapore's trade depends on; the 2027 ASEAN chairmanship puts Singapore at the centre.", "evidence": "Chinese militia vessel nearly hits a Philippine Coast Guard ship; Chinese vessels in West Philippine Sea rise to 48; ASEAN sec-gen warns of renewed Thai-Cambodian clashes; Taiwan expects a mainland rocket through its ADIZ; Anwar calls Beijing 'extremely reasonable' in SCS talks."},
+  {"key": "oil_energy", "intensity": 8, "proximity": 4, "trend": "steady", "how_it_reaches_sg": "About 95% of Singapore's electricity comes from imported gas (Indonesian pipeline plus LNG), so Hormuz disruption and pipeline outages feed electricity tariffs and fuel prices.", "evidence": "Three tankers hit leaving Hormuz, an LNG carrier damaged earlier is heading to auction, and Iran orders Hormuz closed 'further day by day'; Indonesia says recent gas cuts to Singapore were due to pipeline repairs; Brent 88.50, 5d -5.0%, z -1.9, near a three-month low; Goldman sees Brent upside to $140 and the EIA raises forecasts."},
+  {"key": "food", "intensity": 7, "proximity": 3, "trend": "steady", "how_it_reaches_sg": "Singapore imports over 90% of its food, so El Nino crop damage in Southeast Asia and higher staple prices pass into grocery and hawker costs.", "evidence": "El Nino nears historic peak; BMI says El Nino could push up Malaysia's food prices in 2027; Fiji drought disaster; Thailand floods and El Nino threat to farmers; rough rice 18.79, 5d +2.3%, z +1.9; staple food prices surge as conflicts spread."},
+  {"key": "environment", "intensity": 6, "proximity": 3, "trend": "steady", "how_it_reaches_sg": "High tides and heavy rain bring flash floods in low-lying areas; El Nino drought threatens Johor water supply and data centres; haze risk from regional fires.", "evidence": "High tides raise flash flood risk Nov 26-28; NEA flash-flood advisory for Bukit Timah and Tanglin; BMI says Johor-Singapore-Batam data centre cluster most exposed to El Nino drought risk; PSI 37-49 (good) today."},
+  {"key": "migration", "intensity": 4, "proximity": 2, "trend": "steady", "how_it_reaches_sg": "Myanmar instability and Rohingya displacement reach Singapore through ASEAN diplomacy and regional sea routes, not arrivals.", "evidence": "ICJ finds Myanmar committed genocide against Rohingya, and Singapore says it respects the ruling and is studying implications; Malaysia set to return thousands of Rohingya and 6,803 Burmese refugees after Turkey declines to take them."},
+  {"key": "financial", "intensity": 8, "proximity": 3, "trend": "steady", "how_it_reaches_sg": "Swings in AI and tech stocks hit the STI, regional markets and SGX tech names, and higher US rates weigh on REITs and SGD-denominated savings returns.", "evidence": "AI selloff resumes after one-day Huang rally: SOX 1d -7.9%, Nasdaq -1.5%, S&P z -2.5, VIX z +2.0; Anthropic falls below IPO price; Fed's Williams signals possible hikes; Argentina in technical recession; Australia and France recession risk."},
+  {"key": "pandemic", "intensity": 8, "proximity": 2, "trend": "steady", "how_it_reaches_sg": "As an air hub, Singapore faces imported cases and border measures; Ebola in Congo and H5 bird flu are watched for spread.", "evidence": "Ebola outbreak in DR Congo six months on, with Taiwan extending border controls and Japan running a response drill; US reports bird flu death in Washington state; US measles deaths reach 14; Gaza meningitis epidemic alert."},
+  {"key": "shipping", "intensity": 8, "proximity": 3, "trend": "steady", "how_it_reaches_sg": "As a top transshipment and bunkering port on the Malacca Strait, Singapore feels freight rates and route changes from Gulf and Red Sea disruptions.", "evidence": "Three VLCCs/tankers hit in Hormuz; US probes suspected Iranian role in cyberattacks on dozens of ships; Iran blacklists 26 tugboats in Hormuz; high freight rates lift CMB.Tech profit; Danaos CEO sees Red Sea fully reopening soon; Tuas Port Phase Two begins."}
+ ],
+ "markets": {
+  "mood": -3,
+  "mood_word": "whipsawed",
+  "summary": "Monday's Huang-fuelled rebound (S&P +4.7%, Nasdaq +6.5%) reversed on Tuesday: the Philadelphia semiconductor index fell 7.9%, the Nasdaq 1.5% and the S&P 0.5%, with Anthropic below its IPO price and US chip curbs tightened. The STI (4953.81, 5d -4.4%) and Hang Seng (5d -5.8%) are still down for the week, and Asian headlines point to another slide, including the Kospi down over 3%. The VIX is elevated at 26.36 (z +2.0), and Fed official Williams signals more hikes are possible.",
+  "top_stories": [
+   {"headline": "Nvidia, Anthropic end sharply lower as AI selloff resumes; semiconductor index -7.9%", "sentiment": -2, "why": "The one-day relief rally on Huang's reinstatement faded, and doubts about AI valuations and data-centre costs are back."},
+   {"headline": "Anthropic falls below US$83 IPO price in swift reversal after record listing", "sentiment": -1, "why": "A sharp reversal in the biggest AI listing feeds worries about stretched AI valuations."},
+   {"headline": "Asian stocks fall as US moves to tighten chip curbs; Kospi closes down over 3%", "sentiment": -2, "why": "The Megaspeed and Alibaba entity-list moves hit Asian chip supply chains on top of the AI selloff."},
+   {"headline": "Fed's Williams says inflation still too high, signals more rate hikes possible", "sentiment": -1, "why": "The prospect of higher rates pressures equities and bonds, and bond traders are hedging against hikes stalling the economy."},
+   {"headline": "Singapore shares post slim gain as early Nvidia boost fades; Seatrium falls 7%", "sentiment": 0, "why": "SGX tech stocks rebounded but restructuring news and the fading rally left the STI roughly flat."}
+  ],
+  "sg_investor_note": "STI and REIT holders are exposed to a week-long regional decline and to the possibility of further Fed hikes, which weigh on REIT valuations; US tech and semiconductor holdings are swinging sharply on the Nvidia and AI news. CPF and SSB balances don't move with these prices."
+ },
+ "bottom_line": "A Singaporean is affected now mainly through energy: tanker attacks around Hormuz and recent cuts to Indonesian pipeline gas keep electricity and fuel costs exposed, even with Brent near a three-month low. Beyond that, the near-term risks are local flash floods from high tides on Nov 26-28, and AI-driven market swings plus US chip blacklistings of Singapore-based firms that test the city's position between Washington and Beijing.",
+ "watch_next": [
+  "Further tanker or LNG carrier attacks in Hormuz, or an actual closure, would move oil_energy and shipping proximity up.",
+  "Whether Indonesian pipeline gas supply to Singapore is fully restored after repairs.",
+  "Flash flooding in Singapore during the Nov 26-28 high tides.",
+  "Outcome of Singapore's Megaspeed investigation and any further US entity-list actions on Singapore firms.",
+  "Fed rate-hike signals and whether the AI selloff deepens, which would move financial proximity."
+ ]
+}
