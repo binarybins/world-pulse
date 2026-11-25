@@ -1,0 +1,218 @@
+{
+ "regions": [
+  {
+   "region": "singapore",
+   "mood": -1,
+   "mood_word": "uneasy",
+   "summary": "External pressure dominates: the US is proposing new tariffs on 14 partners including China a week after the Trump-Xi summit, Natixis says US chip controls will hit the ASEAN data-centre boom, and Singapore shares closed lower with the STI down 0.6%. Indonesia says recent gas cuts to Singapore were due to pipeline repairs, and Seatrium shares sank more than 7% after it announced about 220 Singapore job cuts. Local news is mostly routine and mildly positive: a 1.55-month year-end bonus for civil servants, an upgraded HealthHub app, and closer naval cooperation with Japan.",
+   "top_stories": [
+    {
+     "headline": "US proposes new tariffs on 14 partners including China and the EU, a week after the Trump-Xi summit",
+     "sentiment": -2,
+     "why": "Singapore's trade is over 3x GDP, and Asian and Singapore stocks fell as tariff fears returned."
+    },
+    {
+     "headline": "US chip controls to hit ASEAN data centre boom; lenders and China AI players exposed, says Natixis",
+     "sentiment": -1,
+     "why": "It extends this week's Megaspeed blacklisting story into a wider risk for the region's data-centre investment and the banks that fund it."
+    },
+    {
+     "headline": "Indonesia says recent Singapore gas cuts were due to pipeline repairs",
+     "sentiment": -1,
+     "why": "Pipeline gas from Indonesia is part of the imported gas that generates about 95% of Singapore's electricity, so supply interruptions matter even when explained as maintenance."
+    },
+    {
+     "headline": "Seatrium shares sink more than 7% after it announces about 220 Singapore job cuts",
+     "sentiment": -1,
+     "why": "It is a visible local layoff at a major STI-linked marine employer."
+    },
+    {
+     "headline": "Civil servants to get 1.55-month year-end bonus, with up to S$600 extra for junior officers",
+     "sentiment": 1,
+     "why": "It is a direct household-income boost for a large group of workers heading into year-end."
+    }
+   ]
+  },
+  {
+   "region": "world",
+   "mood": -3,
+   "mood_word": "escalating",
+   "summary": "Trump's proposed tariffs on 14 partners, an AI-led stock selloff and a rising Fed inflation gauge ahead of a possible rate hike dominate US coverage, while Thanksgiving storms target over 250 million people. The Iran war continues to spread: the Houthis say they struck a Saudi refinery and finance centre and threaten all Saudi Red Sea ports, a Hong Kong-flagged tanker came under fire in Hormuz, and the Philippines has declared a national energy emergency. In Europe, the WSJ reports a scramble to avert conflict with Russia in the Baltic and Poland plans a no-fly zone near Ukraine's border.",
+   "top_stories": [
+    {
+     "headline": "Trump proposes new tariffs on 14 partners including China and the EU",
+     "sentiment": -2,
+     "why": "It restarts the global trade war a week after the Trump-Xi summit and helped drive world stocks lower."
+    },
+    {
+     "headline": "Houthis say they hit a Saudi refinery and finance centre and threaten all Saudi Red Sea ports",
+     "sentiment": -2,
+     "why": "The Iran war is extending to Saudi energy and Red Sea shipping, with evacuation and attack warnings at ports."
+    },
+    {
+     "headline": "Philippines declares national energy emergency as Asia risks energy crisis amid Iran war",
+     "sentiment": -2,
+     "why": "A Southeast Asian neighbour formally in energy emergency shows the war's supply shock reaching the region."
+    },
+    {
+     "headline": "Inside the scramble to avert conflict with Russia in the Baltic; Poland plans no-fly zone near Ukraine",
+     "sentiment": -1,
+     "why": "It signals a risk of the Ukraine war widening into direct NATO-Russia confrontation."
+    },
+    {
+     "headline": "Fed's preferred inflation gauge climbs ahead of possible rate hike",
+     "sentiment": -1,
+     "why": "Higher US rates would tighten global financial conditions just as AI stocks and credit are under stress."
+    }
+   ]
+  },
+  {
+   "region": "china",
+   "mood": 0,
+   "mood_word": "guarded",
+   "summary": "State media (China edition of Google News) leads with the Shenzhou-24 mission and the space station welcoming a Pakistani astronaut, Xi's instruction on party regulations, and APEC Shenzhen as 'a new chapter' for the Asia-Pacific order, while also reporting the USTR's 301 findings and new US tariffs. Domestic hot lists mix the space-station meet-up with gold's plunge to its 2026 low (crowded gold shops on Toutiao), the investigation of Chen Jining, and the 'warm to absurd' end-of-month weather; Zhihu was unavailable today. Foreign coverage stresses new US tariffs a week after the summit, Huawei rejecting a US conviction, and Xi telling ASEAN leaders deeper AI cooperation is needed.",
+   "top_stories": [
+    {
+     "headline": "US proposes new tariffs on China a week after Trump-Xi summit; USTR 301 findings name China, Taiwan and EU (foreign coverage and state media)",
+     "sentiment": -2,
+     "why": "It undercuts the summit truce and puts US-China trade back on an escalation path."
+    },
+    {
+     "headline": "Chinese and foreign astronauts meet on China's space station as Shenzhou-24 launches (state media, Baidu, Toutiao)",
+     "sentiment": 1,
+     "why": "The first foreign astronaut on the station is the main prestige story across official and domestic lenses."
+    },
+    {
+     "headline": "Gold price falls to its 2026 low and gold shops are crowded with buyers (Baidu, Toutiao hot lists)",
+     "sentiment": 0,
+     "why": "Household attention is on gold as a store of value, with users debating bargain-hunting after the drop."
+    },
+    {
+     "headline": "Chen Jining placed under investigation; Shanghai government party group declares its position (Toutiao hot list)",
+     "sentiment": -1,
+     "why": "The probe of Shanghai's top official stays on the hot lists as part of a widening graft crackdown that Nikkei also reports."
+    },
+    {
+     "headline": "Huawei says US conviction is 'without legal or factual merit' (foreign coverage)",
+     "sentiment": -1,
+     "why": "It adds a legal front to the renewed US-China tech and trade tension."
+    }
+   ]
+  }
+ ],
+ "themes": [
+  {
+   "key": "war",
+   "intensity": 8,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "The Iran war reaches Singapore through oil and LNG prices, bunkering costs and Gulf shipping; the Ukraine war through European gas competition and sentiment.",
+   "evidence": "Houthis say they hit a Saudi refinery and finance centre; a Hong Kong-flagged tanker was fired on in Hormuz; the Philippines declared an energy emergency; Poland plans a no-fly zone near Ukraine and the WSJ reports a scramble to avert conflict with Russia in the Baltic; Europe is outbidding Asia for gas."
+  },
+  {
+   "key": "regional_flashpoint",
+   "intensity": 7,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "South China Sea and Taiwan tensions would hit the sea lanes and trade Singapore depends on; for now they show up only through diplomacy and sentiment.",
+   "evidence": "South China Sea code-of-conduct talks described as stalled by the Philippines and as progressing by Chinese media; ASEAN's secretary-general warns of renewed Thai-Cambodian clashes; China and Cambodia stage joint drills; a US destroyer held a live-fire exercise in the South China Sea; Taiwan warns of more pressure under a fourth Xi term."
+  },
+  {
+   "key": "oil_energy",
+   "intensity": 8,
+   "proximity": 4,
+   "trend": "steady",
+   "how_it_reaches_sg": "About 95% of Singapore's electricity comes from imported gas, so pipeline interruptions from Indonesia and a tight LNG market feed directly into supply security and tariffs.",
+   "evidence": "Indonesia says recent gas cuts to Singapore were due to pipeline repairs; global LNG supply crunch expected to spill into 2027; the Philippines declared a national energy emergency; Iran claims an LNG carrier explosion in Hormuz; Brent at 90.82 (5d -1.2%), with an OPEC+ meeting on Nov 29."
+  },
+  {
+   "key": "food",
+   "intensity": 7,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "Singapore imports over 90% of its food, so El Nino crop damage, higher freight and energy costs show up in grocery prices.",
+   "evidence": "Rough rice at 18.75 (5d +1.9%, z +1.8); super El Nino coverage warns of drought, floods and rising food prices; the US famine monitor is to halt reporting over a funding shortfall; RBI flags broad-based food price pressure in India; diesel squeeze pushes up freight costs."
+  },
+  {
+   "key": "environment",
+   "intensity": 6,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "Transboundary haze from Indonesian fires and El Nino-driven heat and rainfall changes reach Singapore's air quality and water stress.",
+   "evidence": "PSI 27-48 across regions (good range today); Singapore-linked coverage says this year's haze could be as bad as 2015, Prabowo apologised over haze and Singapore will strengthen its haze law; a study flags a rising double threat of wildfire smoke and heatwaves in Indonesia; BMI says El Nino adds to data-centre water stress in Southeast Asia."
+  },
+  {
+   "key": "migration",
+   "intensity": 4,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "Through regional instability and sea routes around Myanmar and Malaysia, not mass arrivals.",
+   "evidence": "The ICJ genocide ruling against Myanmar; Rohingya in Malaysia seek more time and Malaysia faces a deportation dispute; Singapore says it respects the ICJ judgment and is studying its implications."
+  },
+  {
+   "key": "financial",
+   "intensity": 9,
+   "proximity": 3,
+   "trend": "rising",
+   "how_it_reaches_sg": "Through global equity and credit markets that drive the STI, REITs, regional stocks and US tech holdings, plus tariffs that hit Singapore's trade-dependent economy.",
+   "evidence": "Nasdaq 100 entered bear-market territory intraday; VIX 28.29 (5d +15.2%, z +2.3); credit default swaps on CoreWeave, Nvidia and Alphabet hit records; S&P puts Nvidia on downgrade watch; Fed's inflation gauge rises ahead of a possible hike; new US tariffs on 14 partners; Bitcoin funds head for worst month."
+  },
+  {
+   "key": "pandemic",
+   "intensity": 8,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "Through travel links with China and the region if bird flu or seasonal flu spreads; Ebola in Congo is distant.",
+   "evidence": "China reports six new bird flu cases and one death; three flu strains circulate at once in China; fighting in eastern Congo forces Ebola workers to evacuate; measles outbreaks in Washington and Vermont; Ong Ye Kung says the world is 50% prepared and Singapore is well placed to produce vaccines."
+  },
+  {
+   "key": "shipping",
+   "intensity": 8,
+   "proximity": 3,
+   "trend": "rising",
+   "how_it_reaches_sg": "Red Sea and Hormuz disruption reroutes ships, raises freight and bunker costs, and shifts volumes through Singapore's port.",
+   "evidence": "Houthis threaten Jeddah and all Saudi Red Sea ports, with evacuation and attack warnings; a tanker was fired on in Hormuz; Maersk warns of persistent global port congestion; Japan's services inflation hit a 36-year high, driven largely by ocean freight costs."
+  }
+ ],
+ "markets": {
+  "mood": -4,
+  "mood_word": "fearful",
+  "summary": "The AI selloff resumed: the Nasdaq 100 entered bear-market territory intraday, Anthropic fell below its IPO price and Nvidia dropped as S&P put it on downgrade watch, while new US tariffs added to the pressure. Wall Street recovered most of its early losses (Dow closed higher after erasing a 1,100-point drop), but the S&P 500 (z -2.5), semiconductors (5d -9.1%), STI (5d -2.9%) and Hang Seng (5d -5.5%) are all near the bottom of their recent ranges and VIX is at 28.3. Money moved into Treasuries, pushing the 10-year yield down to 4.85%.",
+  "top_stories": [
+   {
+    "headline": "Nasdaq 100 enters bear market territory as AI angst fuels losses; Dow wipes out 1,100-point loss",
+    "sentiment": -2,
+    "why": "The AI trade is unwinding, though bargain-buying late in the day kept the Dow positive."
+   },
+   {
+    "headline": "Anthropic falls below US$83 IPO price, hitting $74; Nvidia ends sharply lower",
+    "sentiment": -2,
+    "why": "The reversal after a record listing feeds worries about stretched AI valuations and data-centre costs."
+   },
+   {
+    "headline": "S&P warns Nvidia's board may be compromised, puts chipmaker on downgrade watch; AI credit default swaps hit highs",
+    "sentiment": -2,
+    "why": "Stress is spreading from AI equities into credit, with CoreWeave pricing high default risk and Alphabet CDS at a record."
+   },
+   {
+    "headline": "World and Asian stocks tumble as Trump tariffs rattle markets; STI down 0.6%, Nikkei briefly below 57,000",
+    "sentiment": -2,
+    "why": "Tariff fears combined with the AI selloff hit regional markets, with Kospi suffering its largest drop in six weeks."
+   },
+   {
+    "headline": "Fed's preferred inflation gauge climbs ahead of possible rate hike; investors rush to Treasuries",
+    "sentiment": -1,
+    "why": "Rising inflation raises the odds of tighter policy even as safe-haven buying pulls the 10-year yield down."
+   }
+  ],
+  "sg_investor_note": "Singapore investors are exposed on three fronts at once: the STI is down 2.9% over five days with Seatrium and tariff-sensitive names under pressure, regional equities such as the Hang Seng and Kospi are falling, and US tech holdings face an AI selloff with semiconductors down 9.1% in five days. REITs could benefit if US yields keep falling, but a Fed hike would work against them; CPF and SSB balances don't move with prices."
+ },
+ "bottom_line": "An ordinary Singaporean is mostly affected through money and energy today: renewed US tariffs and an AI-led market slump are hitting the STI, regional stocks and US tech holdings, and Seatrium layoffs show the local job impact. Energy remains the most direct channel, with Indonesia confirming recent pipeline gas cuts to Singapore and the Iran war spreading to Saudi ports and refineries. Haze readings are in the good range today.",
+ "watch_next": [
+  "Whether Indonesia's pipeline gas supply to Singapore is fully restored, or cuts recur",
+  "The OPEC+ meeting on Nov 29 and any further attacks on Saudi Red Sea ports or Hormuz tankers",
+  "Final scope of the US tariffs on 14 partners and any Singapore or ASEAN response",
+  "A Fed rate hike decision, and whether AI credit stress spreads beyond CoreWeave and Nvidia",
+  "Any return of haze from Indonesian fires, given warnings that this year could rival 2015"
+ ]
+}
