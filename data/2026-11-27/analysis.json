@@ -1,0 +1,218 @@
+{
+ "regions": [
+  {
+   "region": "singapore",
+   "mood": -1,
+   "mood_word": "uneasy",
+   "summary": "US tariffs lead local coverage: the US has proposed a 20% levy on Singapore, DPM Gan says over $9 billion of Singapore goods are affected and rejects the US claim that CPF suppresses consumption, while CNA's analysts expect limited near-term impact but lasting trade barriers. A report that Nvidia has halted server shipments to four Southeast Asian countries including Singapore adds to the strain on data-centre deals. Against that, October factory output rose 6.1% on AI demand, the STI rose 0.6%, and civil servants get a 1.55-month year-end bonus; Rajah & Tann was fined after a data breach exposing over 100,000 people's details.",
+   "top_stories": [
+    {
+     "headline": "US proposes 20% tariff on Singapore; over $9 billion of goods affected as DPM Gan rejects CPF 'suppresses consumption' claim",
+     "sentiment": -2,
+     "why": "Singapore's trade is over 3x GDP, and the government says a deal will involve compromises even as the US leaves the door open to a lower rate."
+    },
+    {
+     "headline": "Nvidia halts server shipments to four Southeast Asian countries, including Singapore: report",
+     "sentiment": -1,
+     "why": "It hits Singapore's data-centre pipeline directly, with billions in deals reported to have ground to a halt after the chip curbs."
+    },
+    {
+     "headline": "Singapore factory output up 6.1% in October as AI demand remains robust",
+     "sentiment": 1,
+     "why": "Manufacturing was still growing strongly before the new tariffs and chip curbs bite."
+    },
+    {
+     "headline": "Law firm Rajah & Tann fined for data breach; personal info of over 100,000 people stolen",
+     "sentiment": -1,
+     "why": "Stolen bank and insurance details expose ordinary residents to fraud, and experts warn of a rough 12-18 months for cyber safety."
+    },
+    {
+     "headline": "Civil servants to get 1.55-month year-end bonus, with up to S$600 extra for junior officers",
+     "sentiment": 1,
+     "why": "It is a direct household-income boost for a large group of workers heading into year-end."
+    }
+   ]
+  },
+  {
+   "region": "world",
+   "mood": -3,
+   "mood_word": "strained",
+   "summary": "US coverage is dominated by Thanksgiving storms bringing flight delays, flooding and power outages, and by Trump's new tariffs and attacks on political foes. The Iran war keeps escalating at sea and in the Gulf: two Italians were killed in Kuwait as Iran ramps up attacks, Iran says two tankers hit mines and caught fire in Hormuz, and Hormuz oil traffic is reported down 40%. Congo's Ebola outbreak has passed 12,000 cases with responders evacuating, while Trump and NATO urge Russia not to widen the Ukraine war.",
+   "top_stories": [
+    {
+     "headline": "Two Italians killed in Kuwait as a strained Iran ramps up attacks; tankers hit mines and catch fire in Hormuz",
+     "sentiment": -2,
+     "why": "The war is hitting Gulf states and shipping, with Hormuz oil traffic reported down 40%."
+    },
+    {
+     "headline": "Trump's latest tariffs on 14 economies revive focus on pressuring China",
+     "sentiment": -2,
+     "why": "The new 301 tariffs widen the trade war to allies and partners a week after the Trump-Xi summit."
+    },
+    {
+     "headline": "Congo Ebola outbreak reaches 12,000 cases as violence forces responders to evacuate",
+     "sentiment": -2,
+     "why": "With 5,904 deaths and response teams pulling back, the outbreak remains a global health emergency."
+    },
+    {
+     "headline": "Trump and NATO urge Russia not to expand the Ukraine war; Kushner says Putin shows no interest in a ceasefire",
+     "sentiment": -1,
+     "why": "Western leaders are signalling worry about the war widening into Europe, with no ceasefire in sight."
+    },
+    {
+     "headline": "Storm batters US East Coast over Thanksgiving with flight delays, flooding and outages",
+     "sentiment": -1,
+     "why": "It disrupts travel for millions and has postponed the Macy's parade for the first time in its history."
+    }
+   ]
+  },
+  {
+   "region": "china",
+   "mood": 0,
+   "mood_word": "guarded",
+   "summary": "State media (China edition of Google News) carries Li Qiang meeting the ADB president, APEC Shenzhen as 'a new chapter', the joint Chinese-foreign astronaut mission and big banks signing over 600 billion yuan in buyback loans, while DW reports MOFCOM 'firmly opposes' the new US 301 tariffs. On the Toutiao hot list (Baidu and Zhihu were unavailable today) users follow the CCDI netting three 'tigers' including the expulsion of Cai Fuchao, Nvidia pausing deliveries to four Southeast Asian countries, China demanding the Philippines tow away its grounded warship, and approval of a hepatitis B functional-cure drug. Foreign coverage stresses tariff pressure on China, Xi urging ASEAN AI cooperation, and DW notes there was no official mourning on the first anniversary of the Hong Kong Wang Fuk Court fire.",
+   "top_stories": [
+    {
+     "headline": "US plans 301 tariffs on 14 economies; China's commerce ministry 'firmly opposes' (state media, DW, foreign coverage)",
+     "sentiment": -2,
+     "why": "It puts US-China trade back on an escalation path and may spread friction to China's other trade partners."
+    },
+    {
+     "headline": "CCDI takes down three 'tigers'; 75-year-old former minister Cai Fuchao expelled from the party (Toutiao hot list, state media)",
+     "sentiment": -1,
+     "why": "The anti-graft campaign keeps widening and dominates domestic attention."
+    },
+    {
+     "headline": "China demands the Philippines tow away its illegally grounded warship (Toutiao hot list)",
+     "sentiment": -1,
+     "why": "The South China Sea dispute is a top domestic topic, matching foreign reports of Beijing warning Japan off the issue."
+    },
+    {
+     "headline": "World's first functional-cure hepatitis B drug approved in China (Toutiao hot list)",
+     "sentiment": 1,
+     "why": "It is a widely shared health breakthrough for a disease common in China."
+    },
+    {
+     "headline": "Hong Kong fire anniversary passes without official mourning as survivors struggle to rebuild (foreign coverage, DW)",
+     "sentiment": -1,
+     "why": "A year on, victims' families say justice for the 168 dead has not come."
+    }
+   ]
+  }
+ ],
+ "themes": [
+  {
+   "key": "war",
+   "intensity": 8,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "The Iran war reaches Singapore through oil and LNG prices, bunkering costs and Gulf shipping; the Ukraine war through European energy competition and sentiment.",
+   "evidence": "Two Italians killed in Kuwait as Iran ramps up attacks; Iran says tankers hit mines in Hormuz; Al Jazeera asks if Trump can continue the Iran war despite funding limits; Trump and NATO urge Russia not to widen the Ukraine war, and Kushner says Putin has no interest in a ceasefire; North Korea reportedly halts military aid to Russia; Israel kills 10 in Gaza."
+  },
+  {
+   "key": "regional_flashpoint",
+   "intensity": 7,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "South China Sea and Taiwan tensions would hit the sea lanes and trade Singapore depends on; for now they show up only through diplomacy and sentiment.",
+   "evidence": "China's defence ministry urges Japan to stop 'stirring up' South China Sea disputes and warns about an Australia-Philippines pact; China demands the Philippines tow away its grounded warship (Toutiao); Anwar says Malaysia puts diplomacy first; code-of-conduct talks face final roadblocks; Taiwan local elections approach."
+  },
+  {
+   "key": "oil_energy",
+   "intensity": 8,
+   "proximity": 4,
+   "trend": "steady",
+   "how_it_reaches_sg": "About 95% of Singapore's electricity comes from imported gas, so Hormuz LNG disruption and a tight Asian physical market feed into supply security and tariffs, while pump prices track crude.",
+   "evidence": "Iran says two tankers hit mines and an LNG carrier exploded in Hormuz; Hormuz oil traffic reported down 40%; Adnoc tenders a pipeline to bypass Hormuz; Asia's physical market 'buckles' and the bunker market is tighter than prices suggest; Brent 91.73 (1d -3.0%, z -1.5) near a three-month low, and Esso is the third Singapore fuel firm to cut petrol prices; OPEC+ likely to roll over quotas."
+  },
+  {
+   "key": "food",
+   "intensity": 7,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "Singapore imports over 90% of its food, so El Nino crop damage, regional rice costs and export levies show up in grocery prices.",
+   "evidence": "Rough rice 18.75 (5d +2.0%, z +1.8); El Nino driving food prices higher from cocoa to fish; Southeast Asia's rice farmers squeezed; Indonesia plans a 0.5% palm oil export fee; wheat harvest warning; US famine monitor to halt reporting; Indian exporters say non-basmati rice bans unlikely."
+  },
+  {
+   "key": "environment",
+   "intensity": 6,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "Transboundary haze from Indonesian peat fires and El Nino-driven drought and heat reach Singapore's air quality and water stress.",
+   "evidence": "PSI 26-35 across regions (good range); Prabowo apologised to Singapore and Malaysia over haze; Singapore to strengthen the regional haze framework as 2027 ASEAN chair; Indonesia's peat fires still burn underground; El Nino drought in nine Philippine provinces and higher bushfire risk in Australia."
+  },
+  {
+   "key": "migration",
+   "intensity": 4,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "Through regional instability and sea routes around Myanmar and Malaysia, not mass arrivals.",
+   "evidence": "Myanmar's Min Aung Hlaing says it will not comply with 'inappropriate' parts of the ICJ genocide ruling; Indonesia urges protection of Rohingya; Anwar puts diplomacy first on Myanmar refugees; Myanmar's opposition urges ASEAN to shun junta leaders."
+  },
+  {
+   "key": "financial",
+   "intensity": 9,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "Through global equity and credit markets that drive the STI, REITs, regional stocks and US tech holdings, plus tariffs that hit Singapore's trade-dependent economy.",
+   "evidence": "SoftBank credit risk tops 500bp; CoreWeave swaps price a ~70% default chance; Oracle CDS at a record; first active-ETF default in Taiwan; a hawkish Fed is poised to hike despite market turmoil and the ECB saw need for another hike; VIX 26.80 (1d -5.3%, z +1.8) as stocks stabilised."
+  },
+  {
+   "key": "pandemic",
+   "intensity": 8,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "Through travel links with China and the region if flu or bird flu spreads; Ebola in Congo is distant.",
+   "evidence": "Congo Ebola at 12,021 cases and 5,904 deaths with responders evacuating; three flu strains circulating in China; bird flu spreads to mammals at a Mexican zoo; Dutch wastewater Covid at pandemic peak; measles outbreaks in Pennsylvania and Washington; Ong Ye Kung says the world is 50% prepared."
+  },
+  {
+   "key": "shipping",
+   "intensity": 8,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "Hormuz and Red Sea disruption reroutes ships and raises freight and bunker costs at Singapore's port, while US tariffs weigh on the trade volumes it handles.",
+   "evidence": "BIMCO says tanker freight rates reach unprecedented levels; Hormuz oil traffic down 40%; the return to the Red Sea is congesting European ports and Japanese port congestion strands boxships; UN sees zero maritime trade growth in 2026; Singapore business groups contest the US 'overcapacity' finding behind the 20% levy."
+  }
+ ],
+ "markets": {
+  "mood": -3,
+  "mood_word": "fragile",
+  "summary": "Markets steadied after the AI rout: the S&P 500 and Nasdaq ended lower but well off their lows as bargain-hunters bought, the Dow rose 0.3%, and Asian and European stocks rallied as the AI trade rebounded, with the STI up 0.6% despite the new US tariffs. Indicators remain stretched to the downside (S&P 500 z -2.5, semiconductors 5d -9.1%, Hang Seng 5d -5.7%, STI 5d -2.5%) and VIX is still elevated at 26.8. Credit stress persists at SoftBank, CoreWeave and Oracle, and the Fed is reported poised to hike rates.",
+  "top_stories": [
+   {
+    "headline": "Nasdaq, S&P 500 end down but well off lows as investors buy bargains; Dow up 0.3%",
+    "sentiment": 0,
+    "why": "Late buying stopped the AI selloff from deepening, though the indices are still near the bottom of their recent range."
+   },
+   {
+    "headline": "Asian stocks stabilise after tech rout; Singapore shares shake off new US tariffs, STI up 0.6%",
+    "sentiment": 1,
+    "why": "Beaten-down tech in Seoul, Tokyo and Taipei led a rebound and investors shrugged off the tariff plan for now."
+   },
+   {
+    "headline": "Nvidia halts server shipments to four Southeast Asian markets; billions in data-centre deals grind to a halt",
+    "sentiment": -2,
+    "why": "New US export rules are freezing regional AI infrastructure deals and leaving lenders struggling to find buyers."
+   },
+   {
+    "headline": "SoftBank credit risk tops 500bp; CoreWeave swaps price ~70% default chance; Oracle hits 52-week low",
+    "sentiment": -2,
+    "why": "Stress is spreading through the credit of companies financing the AI build-out."
+   },
+   {
+    "headline": "Hawkish Fed poised to raise rates despite stock market turmoil; ECB also saw need for another hike",
+    "sentiment": -1,
+    "why": "Tighter policy in the US and Europe would raise funding costs just as markets are fragile."
+   }
+  ],
+  "sg_investor_note": "The STI bounced 0.6% but is still down 2.5% over five days, with the new 20% US tariff and Nvidia's halt on regional server shipments weighing on Singapore trade and data-centre plays; regional equities such as the Hang Seng and US tech holdings remain well below recent levels. REITs are sensitive to whether the Fed actually hikes; CPF and SSB balances don't move with prices."
+ },
+ "bottom_line": "An ordinary Singaporean is affected mainly through trade, money and energy today: the US has proposed a 20% tariff covering over $9 billion of Singapore goods and Nvidia has halted server shipments to Singapore, while stocks only steadied after a sharp AI selloff. Energy stays the most direct channel as tanker and LNG carrier blasts in Hormuz cut traffic, although local petrol prices are being cut as crude eases. Haze readings are in the good range.",
+ "watch_next": [
+  "Singapore's negotiations on the proposed 20% US tariff and whether a lower rate is agreed",
+  "Further mine or attack incidents on tankers and LNG carriers in Hormuz, and the OPEC+ meeting",
+  "A Fed rate-hike decision and whether AI credit stress at SoftBank, CoreWeave or Oracle turns into a default",
+  "How long Nvidia's shipment halt to Singapore lasts and its effect on local data-centre projects",
+  "Any return of haze from Indonesian peat fires as El Nino drought spreads in the region"
+ ]
+}
