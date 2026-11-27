@@ -1,0 +1,218 @@
+{
+ "regions": [
+  {
+   "region": "singapore",
+   "mood": -1,
+   "mood_word": "strained",
+   "summary": "US tariffs still frame local coverage: CNA's analysts say Asian economies face challenges navigating the new levies, DPM Gan urges ASEAN to counter economic nationalism, and he says Singapore has not confirmed reports of Nvidia shipment halts while it works on secured access to high-end chips. MOM's advance figures show slower real income growth and higher non-PMET unemployment in 2026, and higher taxi fares are extended to February 2027 because fuel costs remain high. On the positive side, Applied Materials will grow its Singapore workforce past 5,000, Haleon is opening a S$100m-a-year R&D hub, and new road laws and driver protections take effect on Dec 1.",
+   "top_stories": [
+    {
+     "headline": "Asian economies face challenges navigating new US tariffs; middle powers have 'limited leverage', experts say",
+     "sentiment": -1,
+     "why": "Tariffs on a trade-dependent economy are the main pressure on Singapore jobs and growth this week."
+    },
+    {
+     "headline": "Singapore has not confirmed reports of Nvidia shipment halts, will work with US on access to high-end chips: DPM Gan",
+     "sentiment": -1,
+     "why": "Chip access underpins Singapore's data-centre and AI investment plans."
+    },
+    {
+     "headline": "Real incomes rise at a slower pace in 2026, with higher non-PMET unemployment and fewer job switches: MOM",
+     "sentiment": -1,
+     "why": "It shows the slowdown reaching ordinary and lower-wage workers' pay packets."
+    },
+    {
+     "headline": "Higher taxi fares extended to February 2027 for ComfortDelGro, Strides Premier and GrabCab as fuel costs stay high",
+     "sentiment": -1,
+     "why": "A direct example of the oil shock feeding into daily costs in Singapore."
+    },
+    {
+     "headline": "Applied Materials to grow Singapore workforce past 5,000; Haleon to invest $100m a year in a regional R&D hub",
+     "sentiment": 1,
+     "why": "New investment and jobs offset some of the tariff and chip-access gloom."
+    }
+   ]
+  },
+  {
+   "region": "world",
+   "mood": -3,
+   "mood_word": "grim",
+   "summary": "The Iran war keeps spreading at sea and in the Gulf: the US military says it disabled another merchant ship trying to breach its blockade of Iranian ports, Iran says tankers hit mines in Hormuz, and Qatar and Pakistan-Saudi-Turkiye allies condemn Houthi attacks on Saudi Arabia including the Jizan refinery (Al Jazeera, Chinese state media). Kyiv has offered a Black Sea ceasefire to protect grain exports while Zelenskyy likens Trump calling Putin 'my friend' to WWII appeasement. UN agencies warn famine risk is rising across 16 hotspots on conflict and El Nino, France has slipped into recession, Congo's Ebola outbreak passes 12,000 cases, and US news is dominated by Thanksgiving storm outages and a reported hack of the Air Force's Cloud One platform.",
+   "top_stories": [
+    {
+     "headline": "US military disables another ship trying to breach naval blockade of Iranian ports; Tehran vows to confront the blockade",
+     "sentiment": -2,
+     "why": "Enforcement at sea keeps Gulf shipping and energy flows at risk of escalation."
+    },
+    {
+     "headline": "Houthi attacks on Saudi Arabia, including the Jizan refinery, condemned by Qatar and the Mecca pact allies",
+     "sentiment": -2,
+     "why": "The war is widening to Gulf energy infrastructure beyond Iran itself."
+    },
+    {
+     "headline": "UN warns famine risks rising as conflict, fuel costs, aid cuts and El Nino add hunger hotspots",
+     "sentiment": -2,
+     "why": "Food stress is spreading across 16 hotspots, with Africa holding 10 of them."
+    },
+    {
+     "headline": "Ukraine submits Black Sea ceasefire offer to protect grain exports, awaits Russia's response",
+     "sentiment": 1,
+     "why": "A rare de-escalation proposal that would steady grain and shipping flows if accepted."
+    },
+    {
+     "headline": "Congo Ebola outbreak reaches 12,000 cases as some responders evacuate; DW says the toll may be far higher",
+     "sentiment": -2,
+     "why": "Containment is faltering in one of the largest Ebola outbreaks on record in the inputs."
+    }
+   ]
+  },
+  {
+   "region": "china",
+   "mood": 1,
+   "mood_word": "rallying",
+   "summary": "Domestic hot lists are dominated by an 'epic' A-share surge (Zhihu: turnover back above 2 trillion yuan, ChiNext up over 11%, 400+ stocks limit-up), with Baidu and Toutiao saying 'national team' buying now exceeds the September 2024 rescue, plus PBOC rule changes and 100,000-yuan large-deposit certificates; users also follow the suspended death sentence for ex-minister-level official Lan Tianli and an Eastern Theatre live-fire drill video. State media (China edition of Google News) frames the rally as following a State Council meeting with the CSRC promising more policy, and reports Chinese business groups urging the US to withdraw proposed tariffs. Foreign coverage, led by SCMP, focuses on the fall of Shanghai party chief Chen Jining ahead of the 2027 congress, PLA tanks landing for China-Cambodia drills at Ream, China-India border talks, and warnings of a second wave of property defaults; Al Jazeera notes Trump 'embraced Xi, then slapped new tariffs'.",
+   "top_stories": [
+    {
+     "headline": "A-shares surge with over 400 stocks limit-up after State Council meeting; CSRC says it will roll out more policy",
+     "sentiment": 2,
+     "why": "Hot lists and state media agree on a state-backed market rescue, the day's dominant domestic story."
+    },
+    {
+     "headline": "Chinese business community urges US to withdraw proposed tariff increases (Xinhua)",
+     "sentiment": -1,
+     "why": "The official line on the new US tariffs, which weigh on China's exporters."
+    },
+    {
+     "headline": "Shanghai party chief Chen Jining, a Politburo member, toppled in anti-corruption probe (SCMP)",
+     "sentiment": -1,
+     "why": "Foreign coverage reads it as strict vetting before next year's leadership reshuffle."
+    },
+    {
+     "headline": "China sends main battle tanks by amphibious dock to Cambodia's Ream base for joint drills (SCMP)",
+     "sentiment": -1,
+     "why": "A first overseas tank offload in Southeast Asia, near the sea lanes Singapore relies on."
+    },
+    {
+     "headline": "'No new money': China risks a painful second wave of property defaults (SCMP)",
+     "sentiment": -1,
+     "why": "Property stress remains the main structural drag beneath the market rally."
+    }
+   ]
+  }
+ ],
+ "themes": [
+  {
+   "key": "war",
+   "intensity": 8,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "The Iran war reaches Singapore through oil and LNG prices, bunkering and Gulf shipping costs; the Ukraine war through energy, grain and sentiment.",
+   "evidence": "US disables another ship trying to breach the Iran blockade; Iran says a tanker exploded after hitting a mine in Hormuz; Houthi attack on Saudi Jizan refinery condemned; Kuwait summons Iran's ambassador over 'continued attacks' (People's Daily); WSJ says a 'silent war' grips Iran's economy; Ukraine offers a Black Sea ceasefire and strikes a Russian missile fuel plant; Norse Atlantic bankruptcy blamed on Iran-war fuel costs."
+  },
+  {
+   "key": "regional_flashpoint",
+   "intensity": 7,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "South China Sea and Taiwan tensions would threaten the sea lanes and trade Singapore depends on; for now they show up through diplomacy and sentiment.",
+   "evidence": "China sends warplanes as Taiwan's local election campaigns end and tests new Taiwan landing tactics; Eastern Theatre live-fire drill video (Baidu); PLA tanks at Cambodia's Ream base for drills (SCMP); China slams the Philippines-Australia defence pact and the Philippines rejects it; China blames US for Taiwan Strait 'trouble'; North Korean troops crossed into South Korea at least 90 times in four months; Vivian Balakrishnan says ASEAN must not become an arena of proxy wars."
+  },
+  {
+   "key": "oil_energy",
+   "intensity": 8,
+   "proximity": 4,
+   "trend": "steady",
+   "how_it_reaches_sg": "About 95% of Singapore's electricity comes from imported gas, so Hormuz disruption feeds supply security and tariffs, while fuel costs flow into pump prices and taxi fares.",
+   "evidence": "Higher taxi fares extended to February 2027 because fuel costs remain high; Iran tanker mine blast in Hormuz; OPEC+ meets Nov 29 with Iraq seeking a higher quota and reports the US pushed Iraq and Venezuela to leave OPEC; Indonesia mulls its first subsidised fuel price hike in years; Brent 90.84 (1d -4.0%, z -1.6) on possible OPEC output increase; Qatar LNG export push."
+  },
+  {
+   "key": "food",
+   "intensity": 7,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "Singapore imports over 90% of its food, so El Nino crop damage, conflict and fuel costs show up in grocery prices.",
+   "evidence": "FAO and WFP warn famine risk rising across 16 hotspots on conflict, fuel costs, aid cuts and El Nino, with Myanmar among the badly hit; rough rice 18.81 (5d +1.3%, z +1.8); El Nino squeezes South African fruit and Brazilian carrots while rains ease Brazil soybean fears; 'strongest El Nino' warning trends on Baidu; El Nino disrupts fish supplies in Japan; families in Yemen priced out of food."
+  },
+  {
+   "key": "environment",
+   "intensity": 6,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "Transboundary haze from Indonesian peat fires, El Nino drought and heat, and coastal flooding from high tides reach Singapore's air quality and low-lying coast.",
+   "evidence": "PSI 36-48 across regions (good range, up from 26-35); ST asks whether this year's haze could be as bad as 2015 and Prabowo apologised over haze at the ASEAN summit; high tides raise flash flood risk Nov 26-28 (Google Trends SG); RGE's revoked Indonesian forest concession moved to a Danantara unit; El Nino warnings in the Philippines and Europe drought study."
+  },
+  {
+   "key": "migration",
+   "intensity": 4,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "Through regional instability and sea routes around Myanmar and the Bay of Bengal, not mass arrivals.",
+   "evidence": "Myanmar to defy parts of the ICJ Rohingya genocide ruling; UNHCR cuts its 2027 funding target to US$7.1 billion as aid shrinks; Thai party urges a stand on the ruling; hundreds of migrants arrive in the Canary Islands; Trump 'effectively ended asylum' (NPR)."
+  },
+  {
+   "key": "financial",
+   "intensity": 8,
+   "proximity": 3,
+   "trend": "easing",
+   "how_it_reaches_sg": "Through global equity and credit markets that drive the STI, REITs, regional stocks and US tech holdings, plus tariffs and slower wage growth in Singapore's trade-dependent economy.",
+   "evidence": "Stocks rebounded (Dow's best week since 2022, S&P 500 1d +1.6%, VIX 23.81, 1d -11.2%), but the S&P 500 is still in correction (z -1.7); CoreWeave default insurance at a record 15.34% and compute debt yields at 16.9%; Burry warns on AI debt; France in technical recession; SCMP warns of a second wave of China property defaults; MOM reports slower real income growth and higher non-PMET unemployment."
+  },
+  {
+   "key": "pandemic",
+   "intensity": 8,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "Through travel links with the region if bird flu or other outbreaks spread; Ebola in Congo and measles in the US are distant.",
+   "evidence": "Congo Ebola passes 12,000 cases as containment falters and DW says the toll may be far higher; Uganda starts Africa's first mRNA Ebola vaccine trial; WHO says measles 'is back' and Wisconsin reports a 3rd measles death; Japan reports a 3rd H5N9 outbreak and South Korea a 9th; Princess cruise outbreak cause identified."
+  },
+  {
+   "key": "shipping",
+   "intensity": 8,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "Gulf and Red Sea disruption reroutes ships and raises freight and bunker costs at Singapore's port, while US tariffs weigh on the trade volumes it handles.",
+   "evidence": "US disables blockade-running ships near Iran; Saudi Red Sea port calls plunge as the Houthi threat drives shipping dark (Lloyd's List); UNCTAD warns on port congestion; tanker linked to first Middle East war fatalities struck a second time; foreign navies could reshape Iran's grip on Hormuz; Singapore plans a second airport logistics park; Thai exports jump 28%."
+  }
+ ],
+ "markets": {
+  "mood": -1,
+  "mood_word": "rebounding",
+  "summary": "Stocks bounced hard in the holiday-shortened session: the Dow had its best week since 2022, the S&P 500 rose 1.6%, the Nasdaq 2.3% and semiconductors 4.7% as battered AI shares were bought, and VIX fell 11.2% to 23.81. Asia joined in, with the STI up 0.6% on bank gains, the Hang Seng up 1.2%, Japan's Nikkei jumping and China's A-shares surging on state support, while Brent fell 4.0% to 90.84 on possible OPEC output increases and gold rose 3.8%. Levels remain depressed (S&P 500, Nasdaq and semiconductors z -1.7, STI z -2.1, Hang Seng z -2.2) and AI credit stress persists.",
+  "top_stories": [
+   {
+    "headline": "Dow clinches best week since 2022 as stocks rebound in holiday-shortened trade; battered AI stocks gain",
+    "sentiment": 2,
+    "why": "Bargain hunting in AI and chip shares drove the rebound after the recent rout."
+   },
+   {
+    "headline": "A-shares surge with 400+ stocks limit-up after China's Cabinet stresses market support in rare midday statement",
+    "sentiment": 2,
+    "why": "State buying and promised policy support lifted Chinese and wider Asian markets."
+   },
+   {
+    "headline": "Singapore shares extend gains, STI up 0.7% on banks despite US tariff threats",
+    "sentiment": 1,
+    "why": "Local banks led as Asian markets shrugged off the US tariff plan."
+   },
+   {
+    "headline": "CoreWeave default insurance hits record 15.34% as AI credit market sounds default alarm",
+    "sentiment": -2,
+    "why": "Credit markets still price serious risk in AI-linked debt even as shares bounce."
+   },
+   {
+    "headline": "Crude retreats on possible OPEC output increase ahead of the Nov 29 OPEC+ meeting",
+    "sentiment": 1,
+    "why": "Lower oil eases inflation and cost pressures, though Hormuz risks remain."
+   }
+  ],
+  "sg_investor_note": "STI and REIT holders saw a second day of gains led by banks, and US tech and chip exposures bounced sharply, but all remain well below their recent averages and sensitive to AI credit stress and tariffs. CPF and SSB balances don't move with these prices."
+ },
+ "bottom_line": "An ordinary Singaporean feels the turmoil mainly through costs and jobs today: taxi fares stay higher into February 2027 because fuel costs remain high, MOM reports slower real income growth and more non-PMET unemployment, and US tariffs and chip-access questions hang over trade. Energy is still the most direct channel as the US enforces its Iran blockade at sea and tankers hit mines in Hormuz, though crude eased and markets rebounded. Haze readings remain in the good range.",
+ "watch_next": [
+  "The OPEC+ meeting on Nov 29 and whether output rises enough to ease fuel costs",
+  "Further ship seizures, mines or attacks around Hormuz and on Saudi energy sites",
+  "Whether the AI-stock rebound holds as CoreWeave and other AI credit spreads stay at records",
+  "Taiwan's local election results and any PLA response around the Strait",
+  "Any return of haze from Indonesian peat fires as El Nino drought builds"
+ ]
+}
