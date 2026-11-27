@@ -19,6 +19,19 @@ STRAITS_TIMES = {
     "business": "https://www.straitstimes.com/news/business/rss.xml",
 }
 
+# Single-outlet public RSS feeds (headline + one-line summary), added 2026-11-27 to balance
+# the Western wires that dominate Google News US. Key "outlet:section" is the status name.
+# - SCMP China (Hong Kong-based, Alibaba-owned): a China-close view between state media and
+#   Western wires.
+# - Al Jazeera English (Qatar-funded): Gulf / Middle East view. Only the all-news feed
+#   exists; the section feeds 404.
+OUTLETS = {
+    "scmp:china": {"label": "South China Morning Post - China section",
+                   "url": "https://www.scmp.com/rss/4/feed"},
+    "aljazeera:all": {"label": "Al Jazeera English - all news",
+                      "url": "https://www.aljazeera.com/xml/rss/all.xml"},
+}
+
 # Google Trends daily RSS - what people are searching for (not how they feel).
 TRENDS_GEOS = ["SG", "MY", "ID", "US", "GB", "IN"]
 

@@ -12,7 +12,7 @@ from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 import sources
-from config import (CATCHUP_DAYS_MAX, CATCHUP_QUERIES, HOLDINGS, INDICATORS, MARKET_NEWS, STRAITS_TIMES, THEMES,
+from config import (CATCHUP_DAYS_MAX, CATCHUP_QUERIES, HOLDINGS, INDICATORS, MARKET_NEWS, OUTLETS, STRAITS_TIMES, THEMES,
                     TOP_NEWS, TRENDS_GEOS,
                     news_search, news_search_between)
 from report import indicator_stats, render
@@ -41,6 +41,8 @@ def collect(missed=()):
             raw["news"][region] = got[0]
     raw["st"] = {key: grab(f"st:{key}", sources.straits_times, url, pause=1)
                  for key, url in STRAITS_TIMES.items()}
+    raw["outlets"] = {key: grab(key, sources.rss_with_summary, o["url"], pause=1)
+                      for key, o in OUTLETS.items()}
     for geo in TRENDS_GEOS:
         raw["trends"][geo] = grab(f"trends:{geo}", sources.google_trends, geo, pause=1)
     for name, fn in [("baidu", sources.baidu_hot), ("toutiao", sources.toutiao_hot),
@@ -125,6 +127,9 @@ def build_payload(raw, stats, history):
     heads("China edition of Google News (official narrative)", raw["news"].get("china_official"))
     for name, items in raw["china"].items():
         heads(f"China domestic hot list: {name}", items)
+    for key, items in (raw.get("outlets") or {}).items():
+        lines.append(f"\n## {OUTLETS[key]['label']} (headline: one-line summary)")
+        lines += [f"- {h['title']}" + (f": {h['summary']}" if h["summary"] else "") for h in items or []]
     for geo, items in raw["trends"].items():
         lines.append(f"\n## Google Trends {geo}")
         for t in items or []:

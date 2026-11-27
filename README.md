@@ -117,7 +117,9 @@ repeat calls get 429, so this makes a single RSS request.
 | SG / world headlines | Google News RSS (SG and US editions) | free, no key |
 | SG depth | The Straits Times public RSS: Singapore and business sections (`STRAITS_TIMES`) | from 2026-11-04; headline + one-line summary, no login; one outlet's selection, so used alongside Google News SG |
 | China official narrative | Google News China edition | mostly state and party media |
-| China domestic | Baidu, Toutiao, Zhihu hot lists | unofficial endpoints; **Weibo blocks anonymous calls (403)** |
+| China domestic | Baidu, Toutiao, Zhihu hot lists | unofficial endpoints, 3 tries each; Baidu falls back to the board page's embedded data; **Weibo blocks anonymous calls (403)** |
+| China, Hong Kong view | South China Morning Post public RSS, China section (`OUTLETS`) | from 2026-11-28; headline + one-line summary; counted as foreign coverage, labelled SCMP |
+| Middle East / Gulf view | Al Jazeera English public RSS, all-news feed (`OUTLETS`) | from 2026-11-28; headline + one-line summary; section feeds 404, so the all-news feed |
 | Searches | Google Trends daily RSS (SG MY ID US GB IN) | what people search for, not how they feel |
 | Indicators | Yahoo Finance chart API, data.gov.sg PSI | unofficial (Yahoo) / official (NEA) |
 | Analysis | Claude (`claude-opus-5-5`), one call | about 13k tokens in; roughly USD 0.10–0.30 a day |

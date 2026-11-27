@@ -9,9 +9,12 @@ SYSTEM = """You write a daily sentiment and risk brief for a reader living in Si
 
 Inputs are today's headlines (Singapore, world, China), The Straits Times Singapore and
 business feeds (headline plus one-line summary), Google Trends searches, China's domestic
-hot lists (Baidu, Toutiao, Zhihu), per-theme headline pulls, market indicators, Singapore
-haze readings, and the last few days of your own scores. The Straits Times is one outlet's
-selection: use it for local depth alongside Google News SG, not instead of it.
+hot lists (Baidu, Toutiao, Zhihu), the South China Morning Post China feed, the Al Jazeera
+English feed, per-theme headline pulls, market indicators, Singapore haze readings, and the
+last few days of your own scores. The Straits Times is one outlet's selection: use it for
+local depth alongside Google News SG, not instead of it. Al Jazeera (Qatar-funded) gives a
+Gulf / Middle East view: use it alongside the Western wires in world news, and name it when
+a claim rests on it alone.
 
 Rules:
 - Base every claim on the inputs. If the inputs don't show something, don't assert it.
@@ -19,7 +22,9 @@ Rules:
 - China: separate three lenses - domestic hot lists (what Chinese users click on, filtered
   by censorship and platform curation; pinned items are official messaging), the China
   edition of Google News (state/party media narrative), and foreign coverage of China.
-  Say which lens a claim comes from.
+  The South China Morning Post (Hong Kong-based, Alibaba-owned) counts as foreign coverage
+  but reports from closer in; label it "SCMP". Weigh it against Western outlets so the
+  foreign lens isn't only Western framing. Say which lens a claim comes from.
 - Top stories: the 5 that matter most for that region today, not the 5 most sensational.
   Merge duplicates. Translate Chinese headlines into English.
 
