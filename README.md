@@ -38,7 +38,7 @@ A complete real run is frozen in [`examples/`](examples/): read it before changi
  run.py --use-analysis
             ├─ analyse.normalise ─────────────► rejects missing regions or themes, clamps scores
             ├─ run.history_row ───────────────► data/history.jsonl       (one line per day)
-            ├─ report.render ─────────────────► reports/<day>.md
+            ├─ report.render ─────────────────► reports/<YYYY-MM>/<day>.md
             └─ chart.write ───────────────────► reports/trend.html       (all of history.jsonl)
 ```
 
@@ -58,9 +58,9 @@ rules in `analyse.SYSTEM`.
 | `data/<day>/status.json` | `run.py` | yes (per-source ok / FAILED, small) |
 | `data/<day>/analysis.json` | the analyst | yes |
 | `data/history.jsonl` | `run.py --use-analysis` | **yes**: the control-chart baseline; can't be regenerated |
-| `reports/<day>.md` | `run.py` | yes |
+| `reports/<YYYY-MM>/<day>.md` | `run.py` | yes |
 | `reports/trend.html` | `run.py --use-analysis`, `chart.py` | yes (rebuilt from history) |
-| `reports/holdings/<day>.svg` | `run.py` (`holdings.write_svg`) | yes (about 20 KB) |
+| `reports/<YYYY-MM>/holdings/<day>.svg` | `run.py` (`holdings.write_svg`) | yes (about 20 KB) |
 | `data/collapse/<date>/…`, `reports/collapse-<date>.md` | `collapse_month.py` + analyst | no |
 
 The tracked files are about 45 KB a day, so the daily cloud routine can push them and the
@@ -85,7 +85,7 @@ reports can be read on GitHub.
   OCBC and UOB shares, USD/SGD and GBP/SGD (`HOLDINGS` in `config.py`). A table of latest
   price and 1d / 7d / 1M change. The FX rows are fixed deposits: a dotted line at the rate changed at, a dashed
   **breakeven** line (the rate at which principal + simple interest so far, changed back,
-  returns the SGD put in), and a note on the gain if changed back today. Plus `reports/holdings/<day>.svg`: a 1-month chart (daily closes) and a 7-day chart
+  returns the SGD put in), and a note on the gain if changed back today. Plus `reports/<YYYY-MM>/holdings/<day>.svg`: a 1-month chart (daily closes) and a 7-day chart
   (hourly) for each. Display only: `holdings.py` never feeds the analyst, so scores stay
   comparable with earlier days.
 - **Catch-up**: for days with no run, dated Google News headlines (not scored, no history row).

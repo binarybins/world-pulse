@@ -232,11 +232,14 @@ def main():
         save_history(row)
         history = load_history(day) + [row]
 
-    path = ROOT / "reports" / f"{day}.md"
-    path.parent.mkdir(exist_ok=True)
+    # One folder per month: reports/YYYY-MM/<day>.md, chart in reports/YYYY-MM/holdings/, so the
+    # report's relative link holdings/<day>.svg resolves.
+    month_dir = ROOT / "reports" / day[:7]
+    path = month_dir / f"{day}.md"
+    path.parent.mkdir(parents=True, exist_ok=True)
     if any((raw.get("holdings") or {}).values()):
         import holdings
-        print(f"Holdings chart: {holdings.write_svg(raw['holdings'], ROOT / 'reports' / 'holdings' / f'{day}.svg', day)}")
+        print(f"Holdings chart: {holdings.write_svg(raw['holdings'], month_dir / 'holdings' / f'{day}.svg', day)}")
     report = render(now, raw, stats, analysis, usage, status, history)
     path.write_text(report, encoding="utf-8")
 
