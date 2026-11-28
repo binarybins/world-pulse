@@ -1,0 +1,218 @@
+{
+ "regions": [
+  {
+   "region": "singapore",
+   "mood": 0,
+   "mood_word": "steady",
+   "summary": "A quieter weekend news day: civil servants get a 1.55-month year-end bonus, Applied Materials will grow its Singapore workforce past 5,000, and Vivian Balakrishnan sets out economic integration and peace as markers for Singapore's ASEAN chairmanship. The drags are MOM's figures showing slower real income growth and higher non-PMET unemployment, the first cremation, burial and niche fee rise in over 25 years from January 2027, and continuing questions over US tariffs and chip access, with DPM Gan saying there is no confirmation Nvidia has halted shipments to Southeast Asia. Haze readings stay in the good range.",
+   "top_stories": [
+    {
+     "headline": "Slower real income growth and higher non-PMET unemployment in 2026, with fewer job switches: MOM advance figures",
+     "sentiment": -1,
+     "why": "It shows the slowdown reaching lower-wage workers' pay and jobs."
+    },
+    {
+     "headline": "No confirmation that Nvidia has halted chip shipments to Southeast Asia, including Singapore: DPM Gan",
+     "sentiment": -1,
+     "why": "An Indonesian outlet reports halts to four Southeast Asian markets, and chip access underpins Singapore's AI and data-centre plans."
+    },
+    {
+     "headline": "Asian economies respond to Trump's new tariffs; middle and smaller powers have 'limited leverage', expert says",
+     "sentiment": -1,
+     "why": "Proposed US tariffs on Singapore and 13 other partners remain the main external risk to a trade-dependent economy."
+    },
+    {
+     "headline": "Applied Materials to grow Singapore workforce past 5,000 and boost investment",
+     "sentiment": 1,
+     "why": "New semiconductor jobs and capacity offset some of the tariff and chip-access worries."
+    },
+    {
+     "headline": "Civil servants to receive 1.55-month year-end bonus",
+     "sentiment": 1,
+     "why": "A year-end payout that also signals the government's view of the economy."
+    }
+   ]
+  },
+  {
+   "region": "world",
+   "mood": -3,
+   "mood_word": "grim",
+   "summary": "The Iran war grinds on at sea and in the Gulf: Italians were killed in a Kuwait strike that Italy and Kuwait tie to an Iranian drone (Al Jazeera), the US disabled the bulk carrier Pacific Archer trying to breach its blockade, and the FT says Iran is hitting the same ships twice to deter Hormuz traffic. Myanmar's military bombed a wedding venue, a school and a displaced-persons camp, a blast beside a school in eastern Afghanistan killed 10, and Russia and Ukraine struck each other's energy infrastructure. The US saw its biggest bank failure since 2024 and a cyber attack took UK pension systems offline, while El Nino floods hit Peru and Ecuador.",
+   "top_stories": [
+    {
+     "headline": "Iran points to Europe's war role after Italians killed in Kuwait strike blamed on an Iranian drone (Al Jazeera)",
+     "sentiment": -2,
+     "why": "The war is drawing in European casualties on Gulf soil, widening its reach."
+    },
+    {
+     "headline": "US military disables bulk carrier trying to breach Iran blockade; Iran hitting same ships twice to deter Hormuz traffic (FT)",
+     "sentiment": -2,
+     "why": "Attacks and enforcement at sea keep the world's main oil and LNG chokepoint at risk."
+    },
+    {
+     "headline": "Myanmar military airstrikes hit a wedding venue, school and displaced camp, killing dozens",
+     "sentiment": -2,
+     "why": "Escalating violence in a Southeast Asian neighbour feeds regional instability and displacement."
+    },
+    {
+     "headline": "United Fidelity Bank seized in biggest US bank failure since 2024",
+     "sentiment": -1,
+     "why": "A bank failure adds to credit stress already visible in AI-linked debt."
+    },
+    {
+     "headline": "Netanyahu offers rival Eisenkot a rotating premiership in a unity government",
+     "sentiment": 0,
+     "why": "Israel's coalition politics will shape the war's direction; talks are due on Sunday."
+    }
+   ]
+  },
+  {
+   "region": "china",
+   "mood": 0,
+   "mood_word": "watchful",
+   "summary": "Domestic hot lists mix military pride and daily concerns: Baidu and Toutiao report 45 PLA aircraft and ships around Taiwan and J-35A footage ahead of the Zhuhai air show, alongside the probe into Chen Jining, a lower 100,000-yuan threshold for large-deposit certificates, TV use falling to 30%, and France slipping into recession; Zhihu users discuss DeepSeek optimising for Huawei Ascend chips and a US stock rally. The China edition of Google News leads on a Pakistani astronaut's call from China's space station, Party congress meetings, and a new USTR Section 301 tariff plan framed as encircling China's supply chain. Foreign coverage, led by SCMP, focuses on Taiwan's local elections, where the KMT held Taipei and New Taipei but lost Taichung and Hsinchu, plus Chinese radar at Cambodia's Ream base and why Xi moved fast against Chen.",
+   "top_stories": [
+    {
+     "headline": "Taiwan local elections: KMT holds Taipei and New Taipei but loses Taichung and Hsinchu (SCMP)",
+     "sentiment": 0,
+     "why": "A mixed midterm result ahead of 2028 that shapes cross-Strait politics."
+    },
+    {
+     "headline": "45 PLA aircraft and ships active around Taiwan (Baidu, Toutiao)",
+     "sentiment": -1,
+     "why": "Domestic platforms amplify military pressure on Taiwan timed with its elections."
+    },
+    {
+     "headline": "USTR unveils new Section 301 tariff plan citing structural overcapacity (Huxiu, China edition of Google News)",
+     "sentiment": -1,
+     "why": "Chinese media frame new US tariffs as an effort to encircle China's supply chain."
+    },
+    {
+     "headline": "Chinese long-range radar spotted at Cambodia's Ream Naval Base during Golden Dragon drills (SCMP)",
+     "sentiment": -1,
+     "why": "It draws fresh attention to China's air surveillance near Southeast Asian sea lanes."
+    },
+    {
+     "headline": "Pakistan's prime minister holds call with Pakistani astronaut aboard China's space station (Xinhua)",
+     "sentiment": 1,
+     "why": "State media's lead story showcases China's space programme and foreign partnerships."
+    }
+   ]
+  }
+ ],
+ "themes": [
+  {
+   "key": "war",
+   "intensity": 8,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "The Iran war reaches Singapore through oil and LNG prices, bunkering and Gulf shipping costs, and through airline disruption; the Ukraine war through energy and sentiment.",
+   "evidence": "Italians killed in a Kuwait strike blamed on an Iranian drone (Al Jazeera); US disables bulk carrier Pacific Archer breaching the Iran blockade; Iran hitting same ships twice in Hormuz (FT); Norse Atlantic ends flights as the Iran war batters aviation (Al Jazeera); Myanmar airstrikes kill dozens; Russia and Ukraine strike energy infrastructure, killing 10; Putin unveils a new nuclear submarine."
+  },
+  {
+   "key": "regional_flashpoint",
+   "intensity": 7,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "Taiwan and South China Sea tensions would threaten the sea lanes and trade Singapore depends on; for now they show up through diplomacy and sentiment.",
+   "evidence": "45 PLA aircraft and ships around Taiwan (Baidu, Toutiao) and 33 sorties ahead of the polls (Zaobao); Liaoning carrier ends a month near the Philippines and redeploys to the South China Sea; Chinese radar at Cambodia's Ream base (SCMP); South China Sea code of conduct talks extend into 2027; Philippines rejects China's call to drop defence partnerships; Seoul watches for a possible Kim Jong Un visit to China."
+  },
+  {
+   "key": "oil_energy",
+   "intensity": 8,
+   "proximity": 4,
+   "trend": "steady",
+   "how_it_reaches_sg": "About 95% of Singapore's electricity comes from imported gas, so Hormuz disruption feeds supply security and tariffs, while fuel costs flow into pump prices and transport fares.",
+   "evidence": "Two more tankers explode in Hormuz (Tasnim) and Iran says it shot down a reconnaissance drone over the strait; US disables a blockade-running ship; Brent 95.44 (1d +0.9%, 5d +3.8%) as oil notches its first weekly gain in November on supply fears; US urged Iraq and Venezuela to consider leaving OPEC; Nikkei Asia on Singapore's Saudi oil deal. No new Singapore pump or fare move in today's inputs; score held from recent days."
+  },
+  {
+   "key": "food",
+   "intensity": 7,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "Singapore imports over 90% of its food, so El Nino crop damage, conflict, export curbs and fuel costs show up in grocery prices.",
+   "evidence": "FAO and WFP say El Nino adds new hunger hotspots and UN warns Middle East hunger will deepen; Somalia famine threat 'looms larger than ever'; Russia restricts buckwheat exports; maize prices at record highs in Ethiopia; El Nino squeezes South African fruit; India's finance ministry flags El Nino inflation risk; rough rice 18.81 (5d +1.3%, z +1.8)."
+  },
+  {
+   "key": "environment",
+   "intensity": 6,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "Transboundary haze from Indonesian peat fires, El Nino drought and heat, and coastal flooding reach Singapore's air quality and low-lying coast.",
+   "evidence": "PSI 32-45 across regions (good range); ST asks whether this year's haze could be as bad as 2015 and Prabowo apologised over haze at the ASEAN summit; El Nino floods in Peru and Ecuador kill at least 34 in Ecuador; record-breaking week for global temperatures (Truthout); RGE's revoked Indonesian forest concession is under a Danantara unit."
+  },
+  {
+   "key": "migration",
+   "intensity": 4,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "Through regional instability and sea routes around Myanmar and the Bay of Bengal, not mass arrivals.",
+   "evidence": "Myanmar refugees in Malaysia left in limbo as UNHCR halts card issuance (Myanmar Now); Myanmar rejects full compliance with the ICJ Rohingya ruling; Myanmar airstrikes hit a displaced-persons camp; hundreds of migrants reach Greek islands, two dead; five EU countries plan to send rejected asylum seekers to Rwanda."
+  },
+  {
+   "key": "financial",
+   "intensity": 8,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "Through global equity and credit markets that drive the STI, REITs, regional stocks and US tech holdings, plus tariffs and slower wage growth in Singapore's trade-dependent economy.",
+   "evidence": "United Fidelity Bank seized in the biggest US bank failure since 2024; France enters technical recession and S&P cuts its outlook to negative; Moody's puts US recession odds at 50% (TradingKey); default insurance on SpaceX and Oracle at record highs; World Liberty token sinks 50%; S&P 500 still z -1.7 despite a weekly rebound; MOM reports slower real income growth."
+  },
+  {
+   "key": "pandemic",
+   "intensity": 8,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "Through travel links if outbreaks spread to the region; Ebola in Congo and measles in the US are distant, while dengue in Bangladesh is closer.",
+   "evidence": "Al Jazeera on Congo's deadliest Ebola outbreak and Uganda's first mRNA Ebola vaccine trial; measles outbreaks in Pennsylvania and wider US; Bangladesh dengue with dengue shock syndrome emerging; Frankfurt Airport workers die of malaria; Ong Ye Kung says the world is 50% prepared and Singapore is well placed to make vaccines."
+  },
+  {
+   "key": "shipping",
+   "intensity": 8,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "Gulf and Red Sea disruption reroutes ships and raises freight and bunker costs at Singapore's port, while US tariffs weigh on the trade volumes it handles.",
+   "evidence": "More ships change course in the Red Sea after Houthi threats; Houthis report airstrikes on Sanaa and the port of Mokha and Saudi-led coalition says it struck back; armed men left a hijacked cargo ship off Yemen (UKMTO via CNR); US disables ships breaching the Iran blockade; Fortune says the Iran war has firms stockpiling as just-in-time loses its grip."
+  }
+ ],
+ "markets": {
+  "mood": -1,
+  "mood_word": "rebounding",
+  "summary": "Friday's holiday-shortened session extended the rebound: the S&P 500 rose 1.6%, the Nasdaq 2.3% and semiconductors 4.7% as battered AI stocks gained, and VIX fell 11.2% to 23.81. Asia was mixed to firmer, with the STI up 0.7% near 5,000 on banks, the Hang Seng up 2.1%, Jakarta up 1.8% on MSCI reform hopes and Korea's Kospi jumping 4.3%, while Brent rose 0.9% to 95.44 and gold 2.9%. Levels remain depressed (S&P 500, Nasdaq and chips z -1.7, STI z -1.8) and credit stress persists in a US bank failure and record default insurance on AI-linked names.",
+  "top_stories": [
+   {
+    "headline": "Wall Street ends higher as battered AI stocks gain in a volatile week",
+    "sentiment": 2,
+    "why": "Bargain hunting in AI and chip shares drove a strong week after the recent rout."
+   },
+   {
+    "headline": "Singapore shares rebound on bank gains and easing AI concerns, lifting STI near 5,000",
+    "sentiment": 1,
+    "why": "Local banks led as investors watched proposed US tariffs on Singapore."
+   },
+   {
+    "headline": "United Fidelity Bank seized in biggest US bank failure since 2024",
+    "sentiment": -1,
+    "why": "It adds to signs of credit strain beneath the equity bounce."
+   },
+   {
+    "headline": "Default insurance on SpaceX and Oracle hits record highs as Wall Street prices their debt like junk",
+    "sentiment": -2,
+    "why": "Credit markets keep pricing serious risk in AI-linked borrowers."
+   },
+   {
+    "headline": "Trump-backed World Liberty crypto token sinks 50%; Binance says withdrawal recovery after US$6.3 billion heist is complete",
+    "sentiment": -1,
+    "why": "Crypto turmoil adds to risk-off pockets even as stocks recover."
+   }
+  ],
+  "sg_investor_note": "STI and bank holders saw the index climb back toward 5,000, but several S-REITs sit near 52-week lows and US tech and chip exposures, though bouncing, remain well below recent averages and sensitive to AI credit stress and tariffs. CPF and SSB balances don't move with these prices."
+ },
+ "bottom_line": "An ordinary Singaporean is touched mainly through costs and jobs: MOM reports slower real income growth and more non-PMET unemployment, US tariffs and chip-access questions hang over trade, and Hormuz attacks keep energy the most direct channel even though today's inputs show no new local price move. Markets steadied into the weekend and haze readings remain in the good range.",
+ "watch_next": [
+  "The OPEC+ meeting outcome and whether Brent moves back toward USD 100",
+  "Further tanker explosions or blockade incidents in Hormuz and Houthi activity in the Red Sea",
+  "Any confirmation of Nvidia AI server halts to Southeast Asia, and the US tariff decision on Singapore",
+  "PLA activity around Taiwan after the local elections and Chinese moves at Cambodia's Ream base",
+  "Any return of haze from Indonesian peat fires as El Nino builds"
+ ]
+}
