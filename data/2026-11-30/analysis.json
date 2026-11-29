@@ -1,0 +1,218 @@
+{
+ "regions": [
+  {
+   "region": "singapore",
+   "mood": 0,
+   "mood_word": "steady",
+   "summary": "A quiet Sunday-into-Monday news day locally: civil servants get a 1.55-month year-end bonus, community healthcare bodies launch an SG Health Alliance on chronic disease, and experts say El Nino is unlikely to disturb the year-end cool spell, though it could amplify dry weather in February-March. The external drags persist: a Straits Times report that Nvidia has halted server shipments to four Southeast Asian countries including Singapore, US chip curbs chilling Malaysia next door, and DPM Gan calling the potential US tariffs a surprise. PSI readings sit in the 43-54 range.",
+   "top_stories": [
+    {
+     "headline": "Nvidia halts server shipments to four South-east Asian countries, including Singapore: report",
+     "sentiment": -1,
+     "why": "Access to AI chips underpins Singapore's data-centre and AI plans, and the report comes as Nvidia's boss faces Congressional scrutiny over chips reaching China."
+    },
+    {
+     "headline": "CPF scheme not a way to suppress domestic consumption, potential US tariffs a surprise: DPM Gan",
+     "sentiment": -1,
+     "why": "Proposed US tariffs on Singapore and 13 other partners remain the main external risk to a trade-dependent economy."
+    },
+    {
+     "headline": "'Sudden chill amid a boom': Malaysia grapples with US curbs on chips",
+     "sentiment": -1,
+     "why": "Johor's data-centre and chip boom is closely tied to Singapore's own economy and supply chains."
+    },
+    {
+     "headline": "Civil servants to receive 1.55-month year-end bonus",
+     "sentiment": 1,
+     "why": "A year-end payout that also reflects the government's read of the economy."
+    },
+    {
+     "headline": "Singapore's year-end 'winter' unlikely to be affected by El Nino, but dry spell risk in Feb-Mar: experts",
+     "sentiment": 0,
+     "why": "Near-term weather is normal, but a drier early 2027 matters for regional fires and haze."
+    }
+   ]
+  },
+  {
+   "region": "world",
+   "mood": -3,
+   "mood_word": "grim",
+   "summary": "The Iran war keeps the Gulf dangerous: Iran's navy says the Strait of Hormuz stays closed, tankers caught fire after hitting mines there, and the US is targeting mine-laying vessels. The Yemen front widened as the Houthis threatened all Saudi Red Sea ports and reportedly struck Jeddah (claimed, unconfirmed by Saudi Arabia, per Cailian), while Pakistan sends troops to Saudi Arabia and OPEC+ ended without 2027 targets. Elsewhere, Spain's right and far right won a snap election, Israel's unity-government talks stalled, Myanmar air raids killed dozens of civilians, and Congo's Ebola deaths passed 6,000.",
+   "top_stories": [
+    {
+     "headline": "Houthis threaten Saudi Red Sea ports as coalition strikes Yemen; Pakistan sends troops to Saudi Arabia",
+     "sentiment": -2,
+     "why": "A Saudi-Houthi war on the Red Sea adds a second chokepoint risk to the one already shut at Hormuz."
+    },
+    {
+     "headline": "Iran says tankers ablaze after hitting mines in the Strait of Hormuz, which its navy says stays closed",
+     "sentiment": -2,
+     "why": "Mines and fires keep the main Gulf oil route blocked despite the US blockade campaign."
+    },
+    {
+     "headline": "OPEC+ fails to agree 2027 output targets as rifts emerge",
+     "sentiment": -1,
+     "why": "Producer infighting adds uncertainty to an oil market already distorted by war."
+    },
+    {
+     "headline": "Spain's People's Party wins as Sanchez concedes; alliance with Vox could bring far right into government",
+     "sentiment": -1,
+     "why": "It would be the first far-right role in Spain's national government since Franco, and Trump hailed the result."
+    },
+    {
+     "headline": "Ebola deaths surpass 6,000 in DR Congo's worst outbreak as M23 violence spreads",
+     "sentiment": -2,
+     "why": "Conflict in eastern Congo is hampering control of a still-growing outbreak."
+    }
+   ]
+  },
+  {
+   "region": "china",
+   "mood": 0,
+   "mood_word": "mixed",
+   "summary": "Domestic hot lists and the official China edition are dominated by the safe return of Shenzhou-23 with Pakistan's first astronaut, plus market-support messaging: the State Council says stabilising-market 'bullets are unlimited' and the margin requirement for financing drops to 80% from today. Hot-list users also grumble about bank wealth products falling and civil-exam cheating, while state media reports Iran's navy keeping Hormuz closed. Foreign coverage, led by SCMP, focuses on the KMT's setbacks in Taiwan's local elections, with Beijing saying the result won't change the cross-strait course, and a China-US row over telecoms in the Dominican Republic.",
+   "top_stories": [
+    {
+     "headline": "Shenzhou-23 crew, including Pakistani astronaut, lands safely (Baidu, Toutiao, official media)",
+     "sentiment": 1,
+     "why": "The top domestic story and official narrative is a space success paired with China-Pakistan friendship."
+    },
+    {
+     "headline": "State Council: market stabilisation 'bullets unlimited'; margin financing ratio cut to 80% from today (Baidu, Toutiao, Zhihu, official media)",
+     "sentiment": 1,
+     "why": "Beijing is signalling it will keep propping up stocks, while Toutiao users complain bank wealth products are falling broadly."
+    },
+    {
+     "headline": "KMT loses Taichung, Hsinchu, Changhua and Yilan while holding Taipei and New Taipei in Taiwan's local elections (SCMP)",
+     "sentiment": -1,
+     "why": "A stronger ruling DPP clouds the mainland-friendly KMT's 2028 prospects; Beijing says reunification 'cannot be stopped'."
+    },
+    {
+     "headline": "China slams US tech 'bullying' as envoy pushes to bar Chinese equipment in Dominican Republic (SCMP)",
+     "sentiment": -1,
+     "why": "The US-China tech contest keeps spreading to third countries."
+    },
+    {
+     "headline": "Zhuhai air show to become a full-spectrum defence exhibition with J-35A stealth jet (SCMP, official media)",
+     "sentiment": 0,
+     "why": "Beijing will use the December 7-13 show to display integrated military power and arms-export ambitions."
+    }
+   ]
+  }
+ ],
+ "themes": [
+  {
+   "key": "war",
+   "intensity": 8,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "The Iran war and the widening Saudi-Houthi fight reach Singapore through oil and LNG prices, shipping routes and Gulf-exposed investment; Myanmar's war is the nearest conflict, reaching Singapore through regional instability.",
+   "evidence": "Iran navy says Hormuz stays closed; tankers ablaze after mines; Houthis threaten Saudi Red Sea ports and Pakistan sends troops to Saudi Arabia; Iran's currency hits a record low; Myanmar air raids kill at least 50-70 civilians; Ukraine strikes a Russian drone unit base."
+  },
+  {
+   "key": "regional_flashpoint",
+   "intensity": 7,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "Taiwan Strait and South China Sea tensions would hit Singapore through trade, shipping lanes and regional market sentiment rather than directly.",
+   "evidence": "Beijing says reunification 'cannot be stopped' after KMT losses in Taiwan's local elections; China-Philippines spat over a Chinese research vessel and Japanese radar and drone aid; Chinese carrier returns to the South China Sea; Zhuhai air show to showcase military hardware."
+  },
+  {
+   "key": "oil_energy",
+   "intensity": 8,
+   "proximity": 4,
+   "trend": "steady",
+   "how_it_reaches_sg": "About 95% of Singapore's electricity comes from imported gas, so a closed Hormuz and high crude feed through to LNG, electricity tariffs and fuel costs now.",
+   "evidence": "Iran navy says Hormuz will stay closed and tankers hit mines there; US targets mine-laying vessels; OPEC+ ends without 2027 targets; Brent at 90.84, down 4.0% on the day and 1.2% on the week; central banks pushed into rate hikes amid the energy crisis."
+  },
+  {
+   "key": "food",
+   "intensity": 7,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "Singapore imports over 90% of its food, so El Nino crop damage in Asia and rising global food prices show up in grocery bills.",
+   "evidence": "UN warns conflict and El Nino are pushing more countries toward famine; El Nino damages Jeju crops and prompts urgent directives in Vietnam's Lam Dong; Philippine rice imports near a record; rough rice at 18.81, up 1.3% on the week, z +1.8."
+  },
+  {
+   "key": "environment",
+   "intensity": 6,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "A super El Nino raises the risk of a dry early 2027 and fires in Sumatra and Kalimantan, which would bring haze back to Singapore.",
+   "evidence": "Experts say El Nino could amplify dry weather around February-March; Global Times on super El Nino response preparations; Australian heatwave; Singapore PSI 43-54 across regions today."
+  },
+  {
+   "key": "migration",
+   "intensity": 4,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "Rohingya boat movements toward Malaysia and Myanmar's war reach Singapore through regional instability and sea routes rather than arrivals.",
+   "evidence": "Bangladesh rescues 317 from a Malaysia-bound boat; Myanmar nationalists protest the ICJ Rohingya genocide ruling; over 1,000 migrants rescued off Crete."
+  },
+  {
+   "key": "financial",
+   "intensity": 8,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "Singapore's open markets, banks and REITs feel global rate rises, the AI-trade unwind and tariff threats through STI, regional equities and US tech holdings.",
+   "evidence": "France slips into recession; Korea's KOSPI roughly halves from 9,000 as the AI trade unravels and Seoul doubles a stabilisation fund; Japan's regional banks hit by rising rates; US 10-year at 4.94%; ICIS says recession risks rise as tariffs return; Friday rebound lifted S&P 500 1.6% and STI 0.7%."
+  },
+  {
+   "key": "pandemic",
+   "intensity": 8,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "Congo's Ebola outbreak reaches Singapore only through travel screening and global health alerts; there is no local spread in the inputs.",
+   "evidence": "Ebola deaths in DR Congo exceed 6,000 (6,025 per DNE Africa) as M23 violence spreads; measles outbreaks in the US; desert locust outbreak grows in Mauritania."
+  },
+  {
+   "key": "shipping",
+   "intensity": 8,
+   "proximity": 3,
+   "trend": "rising",
+   "how_it_reaches_sg": "As a top transshipment and bunkering port, Singapore feels Hormuz and Red Sea disruption in rerouted traffic, freight and insurance costs, and goods prices.",
+   "evidence": "Houthis threaten Jeddah and all Saudi Red Sea ports after coalition evacuation warnings for a Yemeni port, with a claimed strike on Jeddah unconfirmed by Saudi Arabia; Hormuz stays closed with tankers hitting mines; East Asia Forum says Southeast Asia's growth masks Hormuz costs."
+  }
+ ],
+ "markets": {
+  "mood": 0,
+  "mood_word": "rebounding",
+  "summary": "Friday's US session rebounded sharply, with the S&P 500 up 1.6%, the Nasdaq 2.3% and semiconductors 4.7%, VIX falling 11% and Asian stocks set to gain on an AI rebound. The rebound comes off a deep slide: all major indices still sit well below their 60-day averages, Korea's KOSPI has roughly halved, and bond traders are looking to jobs data for the Fed's rate-hike path with the US 10-year at 4.94%. Brent fell 4% as OPEC+ failed to set 2027 targets, while gold jumped 3.8%.",
+  "top_stories": [
+   {
+    "headline": "Asian stocks set to gain with AI rebound in focus after Wall Street's sharp rebound",
+    "sentiment": 1,
+    "why": "Chips led a 4.7% rebound in the semiconductor index and the STI, Hang Seng and Jakarta all rose on Friday."
+   },
+   {
+    "headline": "South Korean stocks' 116% run gives way to a bust as the AI trade unravels",
+    "sentiment": -2,
+    "why": "KOSPI's fall from 9,000 to 4,900 and a doubled rescue fund show how fragile the AI-driven rally in Asia was."
+   },
+   {
+    "headline": "Bond traders look to jobs data for clues on the Fed's rate-hike path",
+    "sentiment": -1,
+    "why": "With the 10-year at 4.94% and central banks pushed into hikes by the energy crisis, rates remain the main pressure on valuations."
+   },
+   {
+    "headline": "OPEC+ ends meeting without 2027 targets as rifts emerge; Brent falls 4%",
+    "sentiment": 0,
+    "why": "Lower oil eases inflation pressure, but producer disarray and a closed Hormuz keep prices volatile."
+   },
+   {
+    "headline": "Nvidia boss to face Congress over chips reaching China; servers to Singapore reportedly halted",
+    "sentiment": -1,
+    "why": "Export-control scrutiny hangs over the AI chip leaders that drive US tech and regional data-centre plans."
+   }
+  ],
+  "sg_investor_note": "The STI rose 0.7% with Friday's rebound but remains well below its 60-day average, and Singapore REIT headlines point to valuation pressure, with rate and tariff worries still weighing; regional AI-linked equities like Korea's remain volatile, and US tech exposure rides the chip rebound alongside export-control risk. CPF and SSB balances don't move with these prices."
+ },
+ "bottom_line": "A Singaporean is touched mainly through energy and shipping: Hormuz stays closed and the Houthis are now threatening Saudi Red Sea ports, keeping fuel, electricity and freight costs high even as Brent slipped. Daily life is otherwise normal, with PSI in the good-to-moderate range and a year-end bonus for civil servants, but chip curbs and proposed US tariffs are the nearest economic risks.",
+ "watch_next": [
+  "Whether Houthi attacks on Jeddah or other Saudi Red Sea ports are confirmed, which would push shipping proximity higher",
+  "Any reopening or further mining incidents in the Strait of Hormuz and the Brent response",
+  "Confirmation or denial of Nvidia server shipment halts to Singapore, and Jensen Huang's Congressional testimony",
+  "US jobs data and the Fed's rate-hike path, plus a possible Bank of Japan hike in December",
+  "Decisions on the proposed US tariffs on Singapore and 13 other partners"
+ ]
+}
