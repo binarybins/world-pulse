@@ -1,0 +1,218 @@
+{
+ "regions": [
+  {
+   "region": "singapore",
+   "mood": -1,
+   "mood_word": "defiant",
+   "summary": "The US tariff hike dominates: PM Wong says Singapore will vigorously contest it, calls US claims of excess capacity 'misguided and wrong', and pledges help for businesses and workers facing a 'new trade reality'. Local news is otherwise routine - HDB tightens jumbo-flat rules from Dec 1, SP Group's app recovered after a 9-hour outage, OCBC lifts 360 Account rates - while chipmaker AEM fell 11% after being named in a US trade secrets complaint. PSI readings sit in the 36-51 range.",
+   "top_stories": [
+    {
+     "headline": "Singapore to vigorously contest US tariff hike; PM Wong rejects Washington's claims as 'misguided and wrong'",
+     "sentiment": -2,
+     "why": "Trade is over 3x GDP, so a US tariff increase is the most direct economic threat to Singapore jobs and firms, and the government is signalling help for affected workers."
+    },
+    {
+     "headline": "AEM, subsidiaries and CEO named in US trade secrets complaint; shares plunge 11%",
+     "sentiment": -1,
+     "why": "A local semiconductor test firm caught in US legal action drags on the STI and shows how US-China tech friction reaches Singapore-listed companies."
+    },
+    {
+     "headline": "A*STAR inks R&D pact with US chip-equipment maker Lam Research",
+     "sentiment": 1,
+     "why": "Lam also opened a bigger Singapore training centre, a sign US chip firms are still deepening ties here despite the tariff row."
+    },
+    {
+     "headline": "HDB tightens rules for jumbo flats; conversion scheme to prioritise larger families",
+     "sentiment": 0,
+     "why": "A housing policy change effective Dec 1 that was the top local search on Google Trends SG."
+    },
+    {
+     "headline": "SP Group's services fully resume after 9-hour app and portal disruption",
+     "sentiment": -1,
+     "why": "A utility outage during a routine update briefly cut households off from the main power and water billing app."
+    }
+   ]
+  },
+  {
+   "region": "world",
+   "mood": -3,
+   "mood_word": "tense",
+   "summary": "Iran threatens the 'greatest economic crisis of the century' if the US restarts the war, while Iran struck a tanker and tug in the Strait of Hormuz and US forces destroyed an Iranian sea drone there, even as more Hormuz transits pushed oil to its biggest monthly fall in months. In Europe, Germany and Italy warn Ukraine against widening the war after strikes in Libya and the Baltic, Estonia is closing Russian border crossings, and Spain swings right as Sanchez loses power. Congo's Ebola outbreak has passed 6,000 deaths and 12,000 cases, with the UN calling it exponential.",
+   "top_stories": [
+    {
+     "headline": "Iran threatens 'greatest economic crisis of the century' if US restarts war; Iran strikes tanker and tug in Hormuz",
+     "sentiment": -2,
+     "why": "A resumed US-Iran war would hit the world's key oil and LNG chokepoint again, the main channel for energy shocks to Asia."
+    },
+    {
+     "headline": "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes; Estonia shuts Russia border",
+     "sentiment": -2,
+     "why": "The Russia-Ukraine war is spilling beyond Ukraine, and European allies fear a broader escalation."
+    },
+    {
+     "headline": "Ebola death toll in Congo exceeds 6,000 as health workers endure attacks",
+     "sentiment": -2,
+     "why": "The outbreak tops 12,000 cases and the UN says it is growing exponentially, with violence slowing the response; a first Bundibugyo vaccine trial has started."
+    },
+    {
+     "headline": "Spain's right-wing parties look to form coalition as Sanchez quits after election loss",
+     "sentiment": -1,
+     "why": "Extends Europe's rightward shift and removes a leading European voice on Palestine and closer ties with China (Al Jazeera, SCMP)."
+    },
+    {
+     "headline": "Board of Peace officials to brief Trump on Gaza stabilisation force as Israel approves initial deployment",
+     "sentiment": 1,
+     "why": "A step toward an international force in Gaza, though Al Jazeera notes questions over the timing of Israel's approval."
+    }
+   ]
+  },
+  {
+   "region": "china",
+   "mood": 0,
+   "mood_word": "mixed",
+   "summary": "Domestic hot lists lead with Xi's pinned instruction on legal education, Kim Jong-un's state visit, the Shenzhou-23 crew's return and a record warm winter blamed on El Nino, alongside worries that low- and mid-risk wealth products are falling below par and that deposits are flowing into insurance. The official narrative (China edition of Google News) stresses rule of law, the first UNESCO intangible heritage meeting in China and the China-Pakistan joint spaceflight. Foreign coverage is cooler: a US government advisory warns of a deteriorating investment climate, Reuters says Beijing is starting to worry about sliding stocks and factory activity extends its decline, while SCMP frames Kim's trip around the coming Xi-Trump G20 meeting.",
+   "top_stories": [
+    {
+     "headline": "US advisory warns of 'significant deterioration in China's investment climate' two weeks before Xi-Trump meeting",
+     "sentiment": -1,
+     "why": "Foreign lens (SCMP, Al Jazeera): Washington says six State Council decrees threaten firms that comply with US law or move supply chains, raising US-China business risk."
+    },
+    {
+     "headline": "Kim Jong-un departs for state visit to China at Xi's invitation",
+     "sentiment": 0,
+     "why": "On both the hot lists and SCMP: the visit falls between the Shenzhen trilateral summit and the Miami G20, giving Beijing leverage on Korea."
+    },
+    {
+     "headline": "China's factory activity extends decline as slowdown spreads; Beijing starts to worry about sliding stocks",
+     "sentiment": -1,
+     "why": "Foreign lens (Straits Times, Reuters): weak domestic demand and falling shares, with the 'national team' stepping in to lift Hang Seng Tech."
+    },
+    {
+     "headline": "Shenzhou-23 crew, including a Hong Kong astronaut, returns to Earth after 189 days",
+     "sentiment": 1,
+     "why": "A source of national pride on the hot lists and in official media, alongside China-Pakistan space cooperation."
+    },
+    {
+     "headline": "Low- and mid-risk wealth products widely fall below par; deposits flow into insurance",
+     "sentiment": -1,
+     "why": "Domestic lens (Toutiao): ordinary savers are feeling losses on products sold as safe, consistent with Reuters' report of sliding stocks."
+    }
+   ]
+  }
+ ],
+ "themes": [
+  {
+   "key": "war",
+   "intensity": 8,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "The Iran war reaches Singapore through oil and LNG prices and shipping through Hormuz, and a wider Russia-Ukraine war through energy markets and global sentiment; there is no direct military threat to Singapore in the inputs.",
+   "evidence": "Iran threatens 'greatest economic crisis of the century' if the US restarts war (CBS, The New Arab); Iran strikes tanker and tug in Hormuz (TradeWinds); Germany and Italy caution Ukraine after Libya and Baltic strikes; Estonia shuts Russia border over alleged sabotage; Russia proposes a local ceasefire to repair power to the Zaporizhzhia plant."
+  },
+  {
+   "key": "regional_flashpoint",
+   "intensity": 7,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "South China Sea and Taiwan tensions would hit Singapore through shipping lanes, trade and regional market sentiment; today they are patrols and stand-offs, not disruption.",
+   "evidence": "USS George Washington carrier group in the South China Sea (USNI); PLA fighters and bombers patrol Scarborough Shoal near Philippine forces; China Coast Guard patrols east of Taiwan; Philippine Coast Guard challenges a Chinese research ship; Kim Jong-un visits China."
+  },
+  {
+   "key": "oil_energy",
+   "intensity": 7,
+   "proximity": 4,
+   "trend": "easing",
+   "how_it_reaches_sg": "About 95% of Singapore's electricity comes from imported gas, so Gulf supply risk feeds through to LNG costs, electricity tariffs and fuel prices; a falling oil price eases that pressure only with a lag.",
+   "evidence": "Brent 88.03, down 7.8% on the day and 4.9% over 5 days (z -2.0); oil heads for an 18% monthly loss as Hormuz transits increase (Ship & Bunker); but Iran struck a tanker in Hormuz and Centcom destroyed an Iranian sea drone there; OPEC+ defers its 2027 output decision amid an Iraq-Saudi quota dispute."
+  },
+  {
+   "key": "food",
+   "intensity": 7,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "Singapore imports over 90% of its food, so El Nino crop losses and conflict-driven food inflation abroad show up in import prices and grocery bills.",
+   "evidence": "FAO and WFP warn El Nino adds new hunger hotspots; UN warns hunger will deepen in the Middle East; Bangladesh faces acute food-security pressure; rough rice 18.62 (z +1.5); palm oil heads for its worst monthly drop since April 2025; no Singapore-linked food headlines today."
+  },
+  {
+   "key": "environment",
+   "intensity": 6,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "A strong El Nino raises the risk of drought and fires in Sumatra and Kalimantan, which would bring transboundary haze to Singapore; air is currently clean.",
+   "evidence": "PSI 36-51 across regions; Straits Times asks whether this year's haze could be as bad as 2015; Indonesia faces a 'double threat' of wildfire smoke and heatwaves (Eco-Business); Singapore to strengthen the ASEAN haze framework as 2027 chair; experts say the year-end cool spell is unlikely to be affected by El Nino; El Nino-driven storms in California, fires in South Korea."
+  },
+  {
+   "key": "migration",
+   "intensity": 4,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "Myanmar's conflict and the Rohingya crisis reach Singapore through regional instability and sea routes rather than arrivals.",
+   "evidence": "Myanmar nationalists and monks protest the ICJ genocide ruling; UN 'appalled' by unabated Myanmar violence; Crete faces a surge of arrivals as Greece weighs suspending asylum; Sudanese are 32% of Greece's 2026 sea arrivals."
+  },
+  {
+   "key": "financial",
+   "intensity": 8,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "Singapore investors feel global rate rises, AI-trade swings and tariff-driven recession risk through the STI, REITs, regional equities and US tech holdings.",
+   "evidence": "Fed rate hike expected Dec 9 as inflation stays high; BOJ signals a December hike; recession risks rise as tariff war restarts (ICIS); SoftBank default risk at a four-year high and investors insure against Oracle debt; South Korea unveils a stabilisation fund; offset by a rebound in US and Asian tech stocks and VIX down 7.8%."
+  },
+  {
+   "key": "pandemic",
+   "intensity": 8,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "Congo's Ebola outbreak and bird flu reach Singapore only through travel screening and global health alerts; the inputs show no local spread.",
+   "evidence": "Congo Ebola tops 12,000 cases and 6,000 deaths and the UN says it is growing exponentially; first Bundibugyo Ebola vaccine efficacy trial begins; WHO reports three H5 bird flu cases in Washington state including one death; Pennsylvania measles reaches 1,707 cases; Ong Ye Kung says Singapore is well-placed to produce vaccines."
+  },
+  {
+   "key": "shipping",
+   "intensity": 8,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "As a top transshipment and bunkering port on the Strait of Malacca, Singapore feels Hormuz and Red Sea disruption in rerouted traffic, freight and insurance costs, and US-China supply chain rules in its trade flows.",
+   "evidence": "Iran strikes tanker and tug in Hormuz, though transits are increasing; Saudi Red Sea port calls plunge as the Houthi threat drives ships dark (Lloyd's List); geopolitical conflict tops shipping's 2027 risk list; US warns China rules target supply chains; East Asia Forum on the costs of Hormuz for Southeast Asia."
+  }
+ ],
+ "markets": {
+  "mood": 1,
+  "mood_word": "rebounding",
+  "summary": "The AI and chip rebound carried on: the S&P 500 rose 0.6%, the Nasdaq 1.4% and the semiconductor index 2.7% (12.3% over 5 days), the Nikkei reclaimed 60,000 and the KOSPI jumped 6.21% on a stabilisation fund, while the VIX fell 7.8%. Singapore lagged, with the STI down 0.13% on Monday as AEM plunged 11%, and Hang Seng Tech was lifted by China's national team. Rate risk is the cloud, with a Fed hike expected on Dec 9 and the BOJ signalling a December hike; Brent's 7.8% drop eases inflation pressure.",
+  "top_stories": [
+   {
+    "headline": "Wall Street ends up, led by rebounding Alphabet and other AI stocks",
+    "sentiment": 1,
+    "why": "Tech led a recovery after a rough November, with memory-chip stocks such as Seagate and SanDisk jumping."
+   },
+   {
+    "headline": "KOSPI jumps 6.21% past 5,200 on stabilisation fund; Nikkei reclaims 60,000",
+    "sentiment": 2,
+    "why": "South Korea's US$15 billion fund and chip buying drove a sharp Asian rebound, though 78% of KOSPI stocks hit 52-week lows this year."
+   },
+   {
+    "headline": "Fed rate hike expected December 9 as inflation stays high; BOJ signals December hike",
+    "sentiment": -1,
+    "why": "Tighter policy in the US and Japan raises funding costs and is a headwind for rate-sensitive assets such as REITs."
+   },
+   {
+    "headline": "Singapore shares fall despite rising AI stocks; AEM plunges 11%",
+    "sentiment": -1,
+    "why": "A US trade secrets complaint against AEM and the US tariff dispute weighed on the STI while regional chip stocks rallied."
+   },
+   {
+    "headline": "Oil set for first monthly decline since June on rising supply",
+    "sentiment": 1,
+    "why": "Brent fell 7.8% to US$88 as Hormuz transits increased, easing inflation and cost pressure for importers."
+   }
+  ],
+  "sg_investor_note": "US tech and regional chip holdings recovered further, while the STI and rate-sensitive REITs face the US tariff hike and expected Fed and BOJ hikes. CPF and SSB balances don't move with these prices."
+ },
+ "bottom_line": "A Singaporean is touched mainly through the economy today: the US tariff hike that PM Wong has vowed to contest is the nearest risk to jobs and firms, while energy costs stay high but are easing as Brent fell to US$88 on more Hormuz transits. Iran's threats and its strike on a tanker in Hormuz keep a renewed energy shock possible, but daily life is normal, with PSI in the good-to-moderate range.",
+ "watch_next": [
+  "Whether the US restarts the war with Iran, or further attacks on tankers in Hormuz reverse the fall in oil prices",
+  "Details of the US tariff hike on Singapore and the support measures PM Wong has promised for businesses and workers",
+  "The Fed decision expected on December 9 and the BOJ's December meeting, for REITs and the STI",
+  "Dry-weather and hotspot reports from Sumatra and Kalimantan as El Nino strengthens",
+  "Whether Congo's Ebola outbreak spreads beyond the region or prompts new travel advisories"
+ ]
+}
