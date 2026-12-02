@@ -1,0 +1,218 @@
+{
+ "regions": [
+  {
+   "region": "singapore",
+   "mood": 0,
+   "mood_word": "Steady",
+   "summary": "Local coverage is mostly routine and mildly upbeat: factory PMI edged up to 51.5 in November, PM Wong visits Vietnam for the third Annual Leaders' Meeting, RTS Link travellers will clear both immigrations at Woodlands North, and MND keeps private housing land supply high. Pressure comes from outside: the US claims the CPF scheme depresses domestic consumption (experts call it 'dubious'), the ringgit hit a one-year low against the Singdollar, Indonesia's rupiah a record low on energy costs, and Wilmar takes a US$242 million hit after its China unit lost a criminal appeal. PSI readings are 35-49.",
+   "top_stories": [
+    {
+     "headline": "US claims Singapore's CPF scheme depresses domestic consumption; experts say it is 'dubious'",
+     "sentiment": -1,
+     "why": "A new US line of criticism that could feed into the ongoing tariff negotiations (CNA)."
+    },
+    {
+     "headline": "Singapore factory activity rises in November as manufacturers push to fulfil higher orders",
+     "sentiment": 1,
+     "why": "PMI edged up to 51.5, a sign manufacturing is still expanding despite tariff and AI-trade jitters."
+    },
+    {
+     "headline": "PM Wong to visit Vietnam on Dec 3 for third Annual Leaders' Meeting and 30 years of VSIP",
+     "sentiment": 1,
+     "why": "Deepens economic ties with a key regional partner as Singapore prepares to chair ASEAN from Jan 1, 2027."
+    },
+    {
+     "headline": "Ringgit falls to one-year low against Singdollar; Indonesia's rupiah hits record low as energy costs spike",
+     "sentiment": 0,
+     "why": "A stronger Singdollar makes Johor trips cheaper but signals regional strain from the oil shock and the US AI chip backlash."
+    },
+    {
+     "headline": "Wilmar to take US$242 million hit in Q4 after China unit loses appeal in criminal case",
+     "sentiment": -1,
+     "why": "A large one-off loss for a major Singapore-listed food commodity group (Business Times)."
+    }
+   ]
+  },
+  {
+   "region": "world",
+   "mood": -3,
+   "mood_word": "Tense",
+   "summary": "The Iran war widened its reach at sea: an LNG carrier was struck by a projectile in the Strait of Hormuz, Iran reported more tankers hitting mines, and a US Army inquiry found an Iranian drone that killed 6 soldiers in Kuwait evaded US defences. Russia killed 25 people in attacks across Ukraine, damaging the German embassy in Kyiv, and Rubio warned the war could spread into NATO territory. Warren Buffett's death at 96 drew global tributes, while a UN warning of famine in Sudan, South Sudan and Somalia and Congo's Ebola toll of 6,000 point to deep humanitarian strain.",
+   "top_stories": [
+    {
+     "headline": "LNG carrier struck by projectile in Strait of Hormuz as Iran reports more tanker mine strikes",
+     "sentiment": -2,
+     "why": "Attacks now reach LNG shipping, the fuel behind most of Asia's (and Singapore's) gas-fired power, and Iran is said to seek wider attacks."
+    },
+    {
+     "headline": "Rubio warns Russia's war against Ukraine could spread across the globe",
+     "sentiment": -2,
+     "why": "Comes as Russian strikes killed 25 and damaged the German embassy in Kyiv, and Latvia tightens border security over sabotage fears."
+    },
+    {
+     "headline": "Iranian drone that killed 6 soldiers in Kuwait evaded US defenses, Army inquiry says",
+     "sentiment": -1,
+     "why": "Shows the Gulf conflict's reach and limits of US air defence (AP), while Democrats press to limit military action in Iran."
+    },
+    {
+     "headline": "UN chief warns millions face famine in Sudan, South Sudan and Somalia",
+     "sentiment": -1,
+     "why": "El Nino and conflict combine into acute food insecurity across the Horn of Africa."
+    },
+    {
+     "headline": "Warren Buffett dies at 96, prompting tributes worldwide",
+     "sentiment": 0,
+     "why": "A symbolic moment for global investors, covered heavily in the US, China and Singapore."
+    }
+   ]
+  },
+  {
+   "region": "china",
+   "mood": 0,
+   "mood_word": "Assertive",
+   "summary": "Domestic hot lists mix anti-corruption news (former Hunan party secretary Shen Xiaoming under investigation; ex-official Wang Lixia jailed for life over 144 million yuan in bribes) with pay rises for Huawei's HarmonyOS staff, DeepSeek's domestic-chip push, reported 20% layoffs at Kuaishou, Shanghai's first metro fare rise in 21 years and Buffett's death; the pinned item is party messaging. The official narrative (China edition of Google News) features Xi's tea with Kim Jong-un, the Zhuhai air show line-up, a micro-drama content crackdown and Iran's right to counter the US blockade. Foreign coverage (SCMP) stresses PLA East China Sea patrols against Japanese 'provocations', Nvidia's lawyer questioned by Congress after Huang conceded chips reached China, an FBI espionage charge and a London embassy row, offset by a Pentagon official saying the US is not seeking China's 'strangulation'.",
+   "top_stories": [
+    {
+     "headline": "Kim Jong-un ends first state visit to China; Xi pledges closer party ties",
+     "sentiment": 0,
+     "why": "Official media frame it as friendship; SCMP notes Kim called ties with China a 'primary strategic task' as Rubio says Trump is 'not desperate' to meet him."
+    },
+    {
+     "headline": "PLA mounts East China Sea air patrols in response to Japanese 'provocations'",
+     "sentiment": -1,
+     "why": "Foreign coverage (SCMP, Bloomberg) of a sharpening China-Japan military standoff."
+    },
+    {
+     "headline": "Former Hunan party secretary Shen Xiaoming placed under investigation",
+     "sentiment": -1,
+     "why": "Top of Baidu and Toutiao, alongside a life sentence for a ministerial-level official, showing the anti-graft drive continues."
+    },
+    {
+     "headline": "Huang says Nvidia chips were diverted to China; DOJ subpoenas Nvidia in smuggling probe",
+     "sentiment": -1,
+     "why": "Foreign coverage shows chip export-control enforcement tightening, with Zhihu users debating what the probe is really about."
+    },
+    {
+     "headline": "DeepSeek delivers what domestic chips need most",
+     "sentiment": 1,
+     "why": "Tops Toutiao and ranks on Baidu, reflecting domestic pride in China's AI and chip self-reliance."
+    }
+   ]
+  }
+ ],
+ "themes": [
+  {
+   "key": "war",
+   "intensity": 8,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "The Iran war reaches Singapore through oil and LNG prices and Hormuz shipping, and the Russia-Ukraine war through energy markets and global sentiment; there is no direct military threat to Singapore.",
+   "evidence": "Rubio warns the Ukraine war could spread into NATO territory; 25 killed in Russian attacks across Ukraine and the German embassy in Kyiv damaged; Latvia tightens border security over sabotage fears; Iranian drone that killed 6 US soldiers in Kuwait evaded defences (AP); Democrats press to limit military action in the Iran war; UAE withdraws from the Sudan Quad."
+  },
+  {
+   "key": "regional_flashpoint",
+   "intensity": 7,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "East and South China Sea, Taiwan and Korean peninsula tensions would hit Singapore through shipping lanes, trade and regional market sentiment; today they are patrols and rhetoric, not disruption.",
+   "evidence": "PLA combat-readiness air patrols over the East China Sea in response to Japan; US says Taiwan must exercise democracy free from Chinese intimidation; Taiwan reports PLA activity around the island; Kim Jong-un ends his state visit to China; Vietnam, the Philippines and Malaysia set out South China Sea diplomacy; report of a Chinese anti-satellite weapon test."
+  },
+  {
+   "key": "oil_energy",
+   "intensity": 8,
+   "proximity": 4,
+   "trend": "rising",
+   "how_it_reaches_sg": "About 95% of Singapore's electricity comes from imported gas, so attacks now hitting LNG carriers in Hormuz feed directly into LNG costs, electricity tariffs and fuel prices.",
+   "evidence": "GasLog LNG carrier struck by a projectile in Hormuz; Iran reports more tanker mine strikes and is said to seek wider attacks; Iran threatens regional energy infrastructure; Vitol says Hormuz left a lasting risk premium on LNG; headlines report Brent topping $96 while the indicator shows Brent at 93.01 (1d -1.9%, 5d +1.8%); rupiah at a record low as energy costs spike; Japan subsidises crude shipped outside Hormuz."
+  },
+  {
+   "key": "food",
+   "intensity": 7,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "Singapore imports over 90% of its food, so El Nino crop losses and rice export curbs in Asia show up in import prices and grocery bills.",
+   "evidence": "India may reimpose broken rice export restrictions as prices top $360/tonne and its foodgrain output is estimated 3.6% lower; World Bank projects a 7.2% rise in global food prices in 2027; UN warns of famine in Sudan, South Sudan and Somalia; Iran's food prices more than double; Pacific islands drought deepens under El Nino; Thai rice shipments to ASEAN surge 109%; rough rice 18.77 (z +1.6)."
+  },
+  {
+   "key": "environment",
+   "intensity": 6,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "A record El Nino raises drought and fire risk in Sumatra and Kalimantan, which brings transboundary haze; for now the north-east monsoon brings rain and thundery showers instead.",
+   "evidence": "PSI 35-49 across regions; thundery showers expected most days in the first half of December; Bloomberg says global warming reached 2C in November as El Nino spikes heat; Australia braces for 40C heatwaves; El Nino storms flood Southern California; ST and BT pieces on lessons from the 2026 haze; AMOC collapse wargame warns of severe consequences."
+  },
+  {
+   "key": "migration",
+   "intensity": 4,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "Myanmar's conflict and the Rohingya crisis reach Singapore through regional instability and sea routes rather than arrivals.",
+   "evidence": "Malaysia set to return thousands of Rohingya refugees to Myanmar (Genocide Watch); ICJ ruling holds Myanmar responsible for Rohingya genocide; only 78 granted refugee status under a Malaysian programme; Greece to begin migrant transfers to Rwanda in April; South Africa pulls an asylum directive after violent protests."
+  },
+  {
+   "key": "financial",
+   "intensity": 8,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "Singapore investors feel rising global rates, a strong US dollar, AI-trade swings and regional currency stress through the STI, REITs, regional equities and US tech holdings.",
+   "evidence": "Dollar at a 21-month high on Fed rate-rise bets (WSJ); ECB chief economist backs a December hike and the energy shock threatens another UK hike; USD/SGD 1.29 (z +2.2); rupiah record low and ringgit one-year low; Mizuho froze some commodity financing after the Radiant World fallout; Wilmar's US$242 million hit; Indonesia's SWF investment chief quits; recession warnings in the US and Australia; US 10-year yield 5.08%."
+  },
+  {
+   "key": "pandemic",
+   "intensity": 8,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "Congo's Ebola outbreak, bird flu and a new US Covid variant reach Singapore only through travel screening and global health alerts; the inputs show no local spread.",
+   "evidence": "Deaths in Congo's Ebola outbreak reach 6,000 as health workers face attacks; Oxfam says aid cuts worsened it; second human bird flu case in Oregon; bird flu outbreaks in Japan's Hokkaido and India; a new Covid-19 variant driving up US cases; fourth measles death in Wisconsin; meningitis fears in flooded Gaza camps."
+  },
+  {
+   "key": "shipping",
+   "intensity": 8,
+   "proximity": 3,
+   "trend": "rising",
+   "how_it_reaches_sg": "As a top transshipment and bunkering port on the Strait of Malacca, Singapore feels Hormuz disruption in rerouted traffic, freight, fuel and war-risk insurance costs.",
+   "evidence": "LNG carrier struck in Hormuz and further tanker mine strikes reported; oil extends rally as attacks on Gulf shipping mount (BT); Adnoc buys Sinokor VLCCs amid the Iran war squeeze; Markel launches AI for marine war-risk underwriting; Mideast looks to store oil near consumers; Japan subsidises crude routed outside Hormuz."
+  }
+ ],
+ "markets": {
+  "mood": 0,
+  "mood_word": "Mixed",
+  "summary": "The AI rally paused: the S&P 500 was flat, the Nasdaq fell 0.4% and the semiconductor index 2.6% as Nvidia faced DOJ subpoenas and congressional questioning, and Salesforce sank 10% on weak guidance, while the Dow rose 0.63%. The dollar hit a 21-month high on Fed rate-rise bets, the US 10-year yield rose to 5.08% and the ECB signals a December hike; the VIX eased to 18.38 and gold rose 1.6%. In Asia the KOSPI and Nikkei extended winning streaks, but Singapore shares fell 0.5% on AI and Fed nerves, led by banks and SIA.",
+  "top_stories": [
+   {
+    "headline": "US stocks mixed as chipmakers halt blistering run; Nvidia weighs on Nasdaq",
+    "sentiment": -1,
+    "why": "Chip stocks fell 2.6% after Nvidia admitted chips reached China and DOJ subpoenas emerged."
+   },
+   {
+    "headline": "Dollar rises to 21-month high as Fed rate-rise bets ramp up",
+    "sentiment": -1,
+    "why": "Higher rate expectations and a 5.08% 10-year yield are a headwind for REITs and rate-sensitive assets, and pressure regional currencies."
+   },
+   {
+    "headline": "Singapore stocks fall as banks, SIA close lower; STI down 0.5%",
+    "sentiment": -1,
+    "why": "AI jitters and Fed hike bets hit local shares, with the three banks more than 15% off their peaks (Lianhe Zaobao)."
+   },
+   {
+    "headline": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
+    "sentiment": -1,
+    "why": "Adds to worries that AI is disrupting software business models."
+   },
+   {
+    "headline": "KOSPI rises for fifth straight session on record exports; Nikkei extends rally",
+    "sentiment": 1,
+    "why": "North Asian chip and AI exporters keep attracting foreign buying."
+   }
+  ],
+  "sg_investor_note": "STI bank and REIT holdings are exposed to rising rate expectations and a 5.08% US 10-year yield, while US tech and chip exposures face renewed Nvidia export-control scrutiny after a three-day rebound. A strong US dollar raises the Singdollar value of US holdings, while ringgit and rupiah weakness weighs on Malaysian and Indonesian exposures."
+ },
+ "bottom_line": "A Singaporean is touched mainly through energy and money today: an LNG carrier struck in Hormuz brings the Iran war closer to the gas that powers Singapore's grid, and a surging US dollar on rate-hike bets weighed on local shares. Daily life is normal, with clean air, monsoon showers and steady local news.",
+ "watch_next": [
+  "Further attacks on LNG carriers or tankers in Hormuz, or any US-Iran move to lift the blockade",
+  "The next Fed decision and the ECB's December meeting, for yields, REITs, banks and the Singdollar",
+  "Whether India reimposes rice export restrictions",
+  "Any US use of the CPF critique in Singapore's tariff negotiations",
+  "Hotspot or dry-weather reports from Sumatra and Kalimantan as El Nino peaks"
+ ]
+}
