@@ -1,0 +1,218 @@
+{
+ "regions": [
+  {
+   "region": "singapore",
+   "mood": 0,
+   "mood_word": "Mixed",
+   "summary": "Diplomacy and incremental policy dominate: PM Wong calls Vietnam industrial-park cooperation a 'win-win' and heads to Ipoh for the Leaders' Retreat with Anwar, MediSave use expands to diagnostic scans in Malaysia, and HIP 2 will repair the oldest HDB flats. Against that, data breaches at UOB Kay Hian and Azalea (about 172,000 users) and at Zero1 put the financial sector on heightened alert per MAS, police are probing 257 people over $3.8 million in scam losses, and the Workers' Party joins in rejecting the proposed US tariffs. PSI readings are 31-44.",
+   "top_stories": [
+    {
+     "headline": "Data breach at Azalea Investment Management and UOB Kay Hian affects about 172,000 users; MAS puts financial sector on heightened alert",
+     "sentiment": -1,
+     "why": "A direct hit to ordinary investors' data, though MAS says customers' assets are safe; Zero1 also reported a breach."
+    },
+    {
+     "headline": "PM Wong to meet Anwar in Ipoh on Dec 4-5 for Malaysia-Singapore Leaders' Retreat",
+     "sentiment": 1,
+     "why": "Several agreements are expected, alongside RTS Link immigration clearance at Woodlands North and MediSave use for scans in Malaysia."
+    },
+    {
+     "headline": "Workers' Party calls proposed US tariffs 'unjustified', says CPF is for Singaporeans to decide",
+     "sentiment": -1,
+     "why": "Cross-party pushback shows the US tariff threat and CPF critique are now a domestic political issue ahead of a January contest of the levy."
+    },
+    {
+     "headline": "Hotter weather, fire risks in South-east Asia with El Nino set to last through March 2027",
+     "sentiment": -1,
+     "why": "The WMO outlook raises the risk of a return of dry weather and haze after the monsoon (ST)."
+    },
+    {
+     "headline": "Older HDB flats to get more extensive inspections and repairs under HIP 2",
+     "sentiment": 1,
+     "why": "About 15,000 flats aged 60 years and older stand to benefit, easing repair burdens for elderly residents."
+    }
+   ]
+  },
+  {
+   "region": "world",
+   "mood": -3,
+   "mood_word": "Tense",
+   "summary": "The Iran war keeps flaring at sea: the NYT reports Iran striking ships and US drones in Hormuz as Trump weighs his next move, the Philippines declared a national energy emergency, and an attack hit the centre of Riyadh for the first time in the Houthi war. Russian attacks killed at least 10 in Kyiv, damaging the opera house and German embassy, and Rubio reportedly told NATO Russia isn't serious about peace. The UN says famine warnings are 'flashing red' in the Horn of Africa, and the WMO says the record El Nino lasts through March 2027.",
+   "top_stories": [
+    {
+     "headline": "Iran strikes ships and US drones in Hormuz as Trump weighs next move",
+     "sentiment": -2,
+     "why": "Vessel attacks continue while diplomacy stalls, even as one forecaster cites a US-Iran peace deal, leaving the outlook unclear."
+    },
+    {
+     "headline": "Russian attacks kill at least 10 in Kyiv, damaging the National Opera House and German embassy",
+     "sentiment": -2,
+     "why": "Comes as Rubio reportedly told NATO officials Russia isn't serious about peace in Ukraine (WSJ)."
+    },
+    {
+     "headline": "Attack hits centre of Saudi capital for first time in Houthi war",
+     "sentiment": -1,
+     "why": "Shows the Gulf conflict widening to new targets."
+    },
+    {
+     "headline": "Famine warnings 'flashing red' in Somalia, South Sudan and Sudan, UN says",
+     "sentiment": -1,
+     "why": "Conflict and El Nino combine into acute hunger; ST reports staples out of reach in Khartoum."
+    },
+    {
+     "headline": "NSA and Big Tech sound alarm over AI threat to encryption",
+     "sentiment": -1,
+     "why": "Triggered a crypto sell-off and a rally in quantum stocks, and trended in China and India."
+    }
+   ]
+  },
+  {
+   "region": "china",
+   "mood": 0,
+   "mood_word": "Assertive",
+   "summary": "Domestic hot lists mix the death of host Na Wei at 58, a record swim by Zhang Zhanshuo, Kim Jong-un's Tianjin tour, Chengdu scrapping points-based hukou and 'five insurances' becoming six, with nationalist anger at Japanese right-wingers outside China's embassy; the Baidu pinned item is party messaging, and a pig-disease rumour in Henan is flagged as false. The official narrative (China edition of Google News) highlights Wang Huning accompanying Kim, the China-Laos railway's fifth anniversary, a four-year high for the yuan midpoint and Beijing accusing Japan of air and sea provocations. Foreign coverage (SCMP) stresses Nvidia's Senate grilling over chips diverted to China, new Zhuhai air-show weapons, PLA promotion rules targeting 'two-faced' officers and Pentagon curbs on Chinese minerals.",
+   "top_stories": [
+    {
+     "headline": "Kim Jong-un ends first state visit to China with Tianjin tour; ties described as a 'primary strategic task'",
+     "sentiment": 0,
+     "why": "Hot lists show a relaxed Kim, official media stress friendship, while SCMP says he is hedging rather than leaving Russia."
+    },
+    {
+     "headline": "Beijing accuses Japan of air and sea provocations; Japanese right-wingers protest outside Chinese embassy",
+     "sentiment": -1,
+     "why": "Tops Toutiao and appears in official coverage, while SCMP reports PLA East China Sea readiness patrols."
+    },
+    {
+     "headline": "Nvidia's Huang tells US Senate some chips reached China through supply-chain 'leakages'",
+     "sentiment": -1,
+     "why": "Foreign coverage (SCMP, Western wires) points to tighter chip curbs; Baidu users focus on his admitted affair."
+    },
+    {
+     "headline": "China unveils light dual-mode stealth fighter, humanoid combat robot and export missile ahead of Zhuhai air show",
+     "sentiment": 0,
+     "why": "SCMP and domestic lists both feature the military showcase running Dec 7-13."
+    },
+    {
+     "headline": "Chengdu fully scraps points-based hukou; 'five insurances and one fund' becomes six",
+     "sentiment": 1,
+     "why": "Domestic hot lists show welfare and residency reforms that users welcome."
+    }
+   ]
+  }
+ ],
+ "themes": [
+  {
+   "key": "war",
+   "intensity": 8,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "The Iran war reaches Singapore through oil and LNG prices and Hormuz shipping, and the Russia-Ukraine war through energy markets and global sentiment; there is no direct military threat to Singapore.",
+   "evidence": "Iran strikes ships and US drones in Hormuz (NYT); attack hits central Riyadh for the first time in the Houthi war; report that US losses in the Iran war exceed Pentagon figures; Russian attacks kill at least 10 in Kyiv and damage the German embassy (Al Jazeera); Rubio says Russia not serious about peace; Republicans and Democrats negotiate Iran war restrictions."
+  },
+  {
+   "key": "regional_flashpoint",
+   "intensity": 7,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "East and South China Sea, Taiwan and Korean peninsula tensions would hit Singapore through shipping lanes, trade and regional market sentiment; today they are patrols and rhetoric, not disruption.",
+   "evidence": "PLA combat-readiness patrols over the East China Sea against Japan; Beijing accuses Japan of air and sea provocations and Okinawa residents oppose deployments; Taiwan reports PLA activity; China asserts control of Scarborough Shoal with an ecological survey; Prabowo pitches South China Sea joint development to Xi and acknowledges overlapping claims; Kim ends his China visit."
+  },
+  {
+   "key": "oil_energy",
+   "intensity": 8,
+   "proximity": 4,
+   "trend": "steady",
+   "how_it_reaches_sg": "About 95% of Singapore's electricity comes from imported gas, so attacks on LNG carriers and tankers in Hormuz feed into LNG costs, electricity tariffs and fuel prices.",
+   "evidence": "Brent 90.15 (1d -5.4%, 5d -4.7%) as US stockpiles grow, after earlier headlines of oil near $96 on Hormuz clashes; Gaslog LNG carrier and an Indian tanker hit in Hormuz; IRGC says a tanker hit a sea mine; Philippines declares a national energy emergency as Asia risks an energy crisis; Morgan Stanley cuts oil forecasts citing a US-Iran peace deal; Indonesia proposes US$0.27/kWh for electricity exports to Singapore."
+  },
+  {
+   "key": "food",
+   "intensity": 7,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "Singapore imports over 90% of its food, so El Nino crop losses and war-driven price shocks show up in import prices and grocery bills.",
+   "evidence": "UN famine warnings 'flashing red' in Somalia, South Sudan and Sudan; Iran's food prices up more than 113%; Turkey's inflation above 30% on food; extreme weather seen raising EU food prices; WMO gives 80% odds of El Nino lasting through May 2027; some say the super El Nino's crop impact so far is modest; rough rice 18.67 (z +1.5)."
+  },
+  {
+   "key": "environment",
+   "intensity": 6,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "A record El Nino lasting into 2027 raises drought and fire risk in Sumatra and Kalimantan, which brings transboundary haze once the monsoon rains ease; air is clean today.",
+   "evidence": "WMO says the strongest El Nino on record peaks in December-January and lasts through March 2027; ST warns of hotter weather and fire risks in South-east Asia; ILO says over one in three Asia-Pacific jobs are highly exposed; PSI 31-44 across regions; AMOC collapse wargame coverage."
+  },
+  {
+   "key": "migration",
+   "intensity": 4,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "Myanmar's conflict and the Rohingya crisis reach Singapore through regional instability and sea routes rather than arrivals.",
+   "evidence": "Malaysia's second phase of Myanmar detainee transfers excludes refugees, per its Home Ministry, while MSF urges it to stop returns; reparations debate after The Gambia v Myanmar; EU agrees 2027 solidarity relocations; Greece to start Rwanda transfers in April; UN urges help after arrivals surge on Crete."
+  },
+  {
+   "key": "financial",
+   "intensity": 8,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "Singapore investors feel rising global rates, a strong US dollar, AI-trade swings and cyber incidents through the STI, banks, REITs, regional equities and US tech holdings.",
+   "evidence": "Bitcoin slumps (to about US$56,000 per ST; nearly 14% per Al Jazeera) on AI encryption warnings; dollar climbs on Fed hike bets, USD/SGD 1.29 (z +2.2); US 10-year 5.08%; MAS puts the financial sector on heightened alert after UOB Kay Hian and Azalea breaches; Australia 'flirting with recession'; Lendlease debt crisis deepens; yen past 160; Fitch lifts Malaysia's outlook to positive."
+  },
+  {
+   "key": "pandemic",
+   "intensity": 8,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "Ebola in Congo, bird flu and measles reach Singapore only through travel screening and global health alerts; the inputs show no local spread.",
+   "evidence": "First Bundibugyo Ebola vaccine enters phase II/III in DRC 'as outbreak rages on'; Spain confines poultry as bird flu risk rises and WOAH urges tighter surveillance; poultry shops closed in Cuddalore, India over bird flu; US health officials redefine measles deaths as cases mount; outbreak fears in flooded Gaza tents; a new US Covid variant."
+  },
+  {
+   "key": "shipping",
+   "intensity": 8,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "As a top transshipment and bunkering port on the Strait of Malacca, Singapore feels Hormuz disruption in rerouted traffic, freight, fuel and war-risk insurance costs.",
+   "evidence": "Vessel attacks continue in Hormuz while diplomacy stalls; tanker attacks cut Middle East crude exports; Adnoc buys Sinokor VLCCs amid the Iran war squeeze; United Transport Mutual plans a hull war product; QatarEnergy LNG carriers set to re-pioneer Red Sea routing; Maersk flags five possible disruptions for 2027."
+  }
+ ],
+ "markets": {
+  "mood": 1,
+  "mood_word": "Recovering",
+  "summary": "Chip stocks rebounded as the semiconductor index rose 3.9% and quantum stocks surged on encryption fears, leaving the S&P 500 up 0.1% and the Nasdaq 0.3%, while Bitcoin slumped on warnings that AI could crack encryption. The dollar climbed on Fed hike bets and the US 10-year held at 5.08%; Brent fell 5.4% to 90.15 as US stockpiles grew, and gold rose 2.2%. In Asia the KOSPI rose a sixth day to 5,500 and the Nikkei 1.6%, and the STI rose 0.8% to close above 5,000 (BT, Lianhe Zaobao).",
+  "top_stories": [
+   {
+    "headline": "Stocks rise, bitcoin tumbles on encryption worries",
+    "sentiment": 0,
+    "why": "NSA and Big Tech warnings about AI breaking encryption hit crypto but lifted quantum-computing stocks."
+   },
+   {
+    "headline": "Singapore stocks rise; STI up 0.8% and closes above 5,000",
+    "sentiment": 1,
+    "why": "Bargain-hunting returned after the previous day's 0.5% fall."
+   },
+   {
+    "headline": "KOSPI rallies six days to reclaim 5,500; Nikkei up 1.6%",
+    "sentiment": 1,
+    "why": "Foreigners keep buying North Asian semiconductor exporters."
+   },
+   {
+    "headline": "Dollar climbs on Fed rate hike expectations, safe-haven boost",
+    "sentiment": -1,
+    "why": "Higher rate bets and a 5.08% 10-year yield weigh on REITs and regional currencies, with the yen past 160."
+   },
+   {
+    "headline": "Oil falls more than 2% as US stockpiles grow",
+    "sentiment": 1,
+    "why": "Brent dropped 5.4% to 90.15, easing energy cost pressure despite continuing Hormuz attacks."
+   }
+  ],
+  "sg_investor_note": "STI bank and REIT holdings face rate pressure from a 5.08% US 10-year yield and Fed hike bets, and UOB Kay Hian customers should note the data breach even though MAS says assets are safe. US tech and chip exposures bounced but remain sensitive to the Nvidia export-control probe, and a strong US dollar lifts the Singdollar value of US holdings."
+ },
+ "bottom_line": "A Singaporean is touched mainly through energy, money and data today: Hormuz attacks keep the gas behind Singapore's grid at risk even as Brent fell 5%, and a broker data breach affecting about 172,000 users put local finance on alert. Daily life is normal with clean air, but the WMO's call that a record El Nino lasts to March keeps haze risk on the horizon.",
+ "watch_next": [
+  "Whether a US-Iran peace deal materialises or attacks on tankers and LNG carriers in Hormuz continue",
+  "Agreements from the Wong-Anwar Leaders' Retreat in Ipoh, including on energy and the RTS Link",
+  "Further cyber incidents at Singapore financial firms after MAS's heightened alert",
+  "Hotspot or dry-weather reports from Sumatra and Kalimantan as El Nino peaks in December-January",
+  "Fed rate-hike pricing and the US dollar, for REITs, banks and the Singdollar"
+ ]
+}
