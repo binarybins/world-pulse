@@ -1,0 +1,75 @@
+{
+ "regions": [
+  {
+   "region": "singapore",
+   "mood": 0,
+   "mood_word": "steady",
+   "summary": "Singapore's news is mostly routine: PM Wong stressed close ties with Malaysia and Vietnam, and Sembcorp signed an LNG trading deal with Petronas to shore up gas supply. On the negative side, one worker died after the Jurong Island silo blast, data breaches at UOB-Kay Hian and Azalea affected over 80,000 people each, and Tuas Checkpoint warned of waits of three hours or more. Air is moderate, with 24h PSI at 43-54.",
+   "top_stories": [
+    {"headline": "1 dead, 5 still in hospital after Jurong Island silo blast; prolonged damping-down ops ahead", "sentiment": -2, "why": "A fatal industrial accident on Singapore's petrochemical hub, with damping-down operations still ongoing (ST)."},
+    {"headline": "UOB-Kay Hian and Azalea hit by data breaches; over 80,000 individuals affected in each; MAS puts financial sector on heightened alert", "sentiment": -1, "why": "Ordinary investors' personal data is exposed, although MAS says customers' assets are safe."},
+    {"headline": "Sembcorp unit enters agreement with Petronas to trade LNG", "sentiment": 1, "why": "It aims to strengthen the security of the gas supply that runs most of Singapore's electricity."},
+    {"headline": "Singapore, Malaysia should build on 'close and enduring' ties amid global uncertainty: PM Wong", "sentiment": 1, "why": "Stable relations with Malaysia underpin Singapore's water, gas, food and causeway links."},
+    {"headline": "Singapore unlikely to import Indonesian electricity at 27 US cents/kWh: METI", "sentiment": 0, "why": "Indonesia's proposed price for green power exports is too high for now, which slows diversification of Singapore's power supply."}
+   ]
+  },
+  {
+   "region": "world",
+   "mood": -3,
+   "mood_word": "jittery",
+   "summary": "Wars keep grinding: Ukraine reports regaining ground and record Russian losses, a ballistic missile hit Kyiv, a blast at Russia's Sarov nuclear research centre killed 5, and tankers are still being hit in the Strait of Hormuz. The US economy unexpectedly shed jobs in November, and an AI-led tech sell-off plus Bitcoin's fall below US$50,000 after an NSA quantum warning rattled markets. In Israel, Eisenkot promises a new government next week without Netanyahu.",
+   "top_stories": [
+    {"headline": "Iran's Revolutionary Guards say tankers hit naval mines and a tanker exploded near the Strait of Hormuz", "sentiment": -2, "why": "Attacks on shipping continue months into the Iran war, with Hormuz traffic at about a third of pre-war levels."},
+    {"headline": "Blast at Russia's main nuclear arms research centre kills 5, but officials say no radiation leaked", "sentiment": -1, "why": "A deadly accident at Sarov, central to Russia's nuclear weapons programme, amid heightened tension with the UK and France."},
+    {"headline": "Russia suffers record military losses as Ukraine regains ground; ballistic missile strike on Kyiv kills 1", "sentiment": -1, "why": "The war is shifting on the ground but still killing civilians (Bloomberg; China News for the Kyiv strike)."},
+    {"headline": "US suffers surprise job losses in November, but labour market not unravelling", "sentiment": -1, "why": "A weaker US economy raises recession talk while the Fed is still expected to hike next week."},
+    {"headline": "Bitcoin falls below US$50,000 as NSA quantum computing warning rattles crypto markets", "sentiment": -1, "why": "A security scare, which SCMP says rests partly on a misread paper, wiped out billions in crypto bets."}
+   ]
+  },
+  {
+   "region": "china",
+   "mood": 0,
+   "mood_word": "routine",
+   "summary": "The China edition of Google News is constitution-day messaging, sport and a short note on the Russia call row, while domestic hot lists focus on police posts at schools, the Abby Choi murder verdict, bank deposit rate cuts, an expert calling to 'stop the bleeding' in A-shares, and Kim Jong-un ending his state visit. Foreign coverage (SCMP) centres on US chip curbs, Jensen Huang's Senate grilling over chips diverted to China, the PLA's new terminology and weapons shown ahead of the Zhuhai air show, and Prabowo's South China Sea joint-development proposal.",
+   "top_stories": [
+    {"headline": "Kim Jong-un ends first state visit to China with Tianjin tour", "sentiment": 0, "why": "Hot lists (Toutiao, Zhihu) and SCMP show closer China-North Korea ties focused on the economy."},
+    {"headline": "US senators grill Nvidia's Jensen Huang, who says some chips were diverted to China", "sentiment": -1, "why": "SCMP and Toutiao both carry it; it feeds the tougher US chip curbs Beijing is lobbying Congress against."},
+    {"headline": "Several banks cut deposit rates again; expert says A-shares need to 'stop the bleeding' promptly", "sentiment": -1, "why": "Toutiao's hot list shows household worries about savings returns and the stock market."},
+    {"headline": "Police posts to be set up at all primary schools and kindergartens", "sentiment": 0, "why": "Top of Baidu and Toutiao, a safety measure that suggests public concern about attacks on children."},
+    {"headline": "China develops light dual-mode stealth fighter and humanoid combat robot ahead of Zhuhai air show", "sentiment": -1, "why": "SCMP reports a fast military build-up that, per ST, is upsetting Asia's power balance."}
+   ]
+  }
+ ],
+ "themes": [
+  {"key": "war", "intensity": 8, "proximity": 3, "trend": "steady", "how_it_reaches_sg": "The Iran war reaches Singapore through oil and LNG prices and Hormuz shipping, and the Russia-Ukraine war through energy markets and global sentiment; there is no direct military threat to Singapore.", "evidence": "Iran hosts ECO summit 'months into war' under a US naval blockade (Al Jazeera); NPR says the Gulf war could expand after recent strikes; Ukraine claims record Russian losses; Kyiv hit by ballistic missile; Russia-UK-France row over an alleged call; Israeli fire kills a child in Gaza despite ceasefire."},
+  {"key": "regional_flashpoint", "intensity": 7, "proximity": 2, "trend": "steady", "how_it_reaches_sg": "South China Sea and Taiwan tensions would hit Singapore through shipping lanes, trade and regional sentiment; today they are diplomacy and deployments, not disruption.", "evidence": "Prabowo says Indonesia and China have 'overlapping claims' around Natuna and agree on joint development; USS George Washington moves into the South China Sea from the Middle East; China warns the Philippines; ST says China is closing the military gap with the US."},
+  {"key": "oil_energy", "intensity": 8, "proximity": 4, "trend": "steady", "how_it_reaches_sg": "About 95% of Singapore's electricity comes from imported gas, so Hormuz attacks on tankers feed into LNG costs, electricity tariffs and fuel prices, though falling crude eases the pressure.", "evidence": "Brent 91.44, down 1.6% on the day and 4.2% over 5 days; three tankers reportedly hit mines and another exploded near Hormuz; Hormuz traffic at a third of pre-war levels; Philippine fuel prices to rise; Sembcorp-Petronas LNG deal; OECD cites an 'energy shock'."},
+  {"key": "food", "intensity": 7, "proximity": 3, "trend": "steady", "how_it_reaches_sg": "Singapore imports over 90% of its food, so El Nino harvest losses and energy-driven costs show up in import prices and grocery bills.", "evidence": "FAO food price index fell for a second month in November, but rice prices surged and rough rice futures are at z +1.6; WMO says a record El Nino persists into 2027; Guterres warns of Horn of Africa famine risk; Iran's food prices have doubled."},
+  {"key": "environment", "intensity": 6, "proximity": 3, "trend": "steady", "how_it_reaches_sg": "A record El Nino lasting into 2027 raises drought and fire risk in Sumatra and Kalimantan, which brings transboundary haze once the monsoon rains ease; air is moderate today.", "evidence": "PSI 24h 43-54 across regions; WMO says the strongest El Nino on record persists into 2027; TSH units agree to land inspections in Singapore's haze probe; Sydney heatwave; the first month above 2C of warming is reported."},
+  {"key": "migration", "intensity": 4, "proximity": 2, "trend": "steady", "how_it_reaches_sg": "Myanmar's conflict and the Rohingya crisis reach Singapore through regional instability and sea routes rather than arrivals.", "evidence": "UN Human Rights Council special session on the Rohingya on Dec 7 after the ICJ genocide ruling; thousands protest the ruling in Myanmar; migrant arrivals pressure Crete; US judge strikes down mandatory detention of refugees."},
+  {"key": "financial", "intensity": 8, "proximity": 3, "trend": "rising", "how_it_reaches_sg": "Singapore investors feel the AI-trade sell-off, crypto losses, high US rates and cyber incidents through the STI, banks, REITs, regional equities and US tech holdings.", "evidence": "Semiconductor index -6.4% and Nasdaq -2.4% in a day; VIX +17%; Kospi skids 5% with a sidecar triggered; Bitcoin below US$50,000; OECD warns of an AI-driven market crash; Oracle CDS at a record; surprise US job losses; MAS puts the financial sector on heightened alert after broker breaches."},
+  {"key": "pandemic", "intensity": 8, "proximity": 2, "trend": "steady", "how_it_reaches_sg": "Bird flu, measles and new COVID variants reach Singapore only through travel, global health alerts and precautions like bird vaccination; the inputs show no local spread.", "evidence": "Mandai's Bird Paradise starts an avian flu vaccination pilot; bird flu death in Washington State and mass culls in Russia; second measles death in New York; COVID variant Perijove reported in 18 countries; cholera surging in Somalia with El Nino floods."},
+  {"key": "shipping", "intensity": 8, "proximity": 3, "trend": "steady", "how_it_reaches_sg": "As a top transshipment and bunkering port on the Strait of Malacca, Singapore feels Hormuz disruption in rerouted traffic, freight, fuel and war-risk insurance costs.", "evidence": "Continued tanker attacks and Hormuz traffic at a third of pre-war levels; Red Sea transits at post-crisis highs as container lines return; Singapore fuel oil stocks rose 9% in November; US-China port-fee truce hangs on a G20 meeting."}
+ ],
+ "markets": {
+  "mood": -2,
+  "mood_word": "risk-off",
+  "summary": "An AI-led sell-off hit markets: chip stocks dropped 6.4%, the Nasdaq 2.4% and the S&P 500 1.5% on OpenAI revenue worries, Nvidia's filing delay and Jensen Huang's Senate hearing, while the VIX jumped 17%. Bitcoin fell below US$50,000 on quantum-encryption fears, Kospi dropped about 5% and the Nikkei fell below 60,000. US yields eased after a surprise November jobs drop, though a Fed hike next week is still expected.",
+  "top_stories": [
+   {"headline": "U.S. stocks slide as OpenAI revenue, Nvidia controversy weigh", "sentiment": -2, "why": "The semiconductor index fell 6.4% as AI-growth doubts and the Nvidia scandal hit the market's leaders."},
+   {"headline": "Bitcoin falls below US$50,000 for the first time since 2024", "sentiment": -2, "why": "An NSA warning about quantum and AI threats to encryption wiped out over US$2.7 billion in bullish crypto bets."},
+   {"headline": "Kospi skids 5% as OpenAI revenue concerns derail 6-day rally; Nikkei falls below 60,000", "sentiment": -2, "why": "Asian chip-heavy markets took the brunt of the AI sell-off."},
+   {"headline": "US economy unexpectedly shed jobs in November; Fed rate hike still seen next week", "sentiment": -1, "why": "Treasury yields fell, but a hike into a weakening labour market is a recession worry."},
+   {"headline": "OECD hikes global growth outlook but warns of AI-driven market crash risk", "sentiment": 0, "why": "AI spending props up growth while concentrating market risk, per the OECD."}
+  ],
+  "sg_investor_note": "The STI (5,015, last up 0.8% before Friday's regional slide) has little AI exposure, so local banks and REITs are more cushioned than US tech, Korean and Japanese chip holdings, which took the heaviest hits; a firm US dollar at 1.30 SGD lifts the SGD value of US assets. Clients of UOB-Kay Hian and Azalea are covered by MAS's statement that their assets are safe after the breaches; CPF and SSB balances are unaffected."
+ },
+ "bottom_line": "A Singaporean is touched mainly through money and energy today: an AI and crypto sell-off is hitting US tech and regional chip holdings, and broker data breaches have MAS on heightened alert. Hormuz tanker attacks keep gas supply risk high even as Brent eases to about US$91. Daily life is normal with moderate air, apart from the fatal Jurong Island blast and long causeway queues.",
+ "watch_next": [
+  "Further mine or tanker attacks in Hormuz, or an expansion of the Gulf war, which would push oil_energy and shipping proximity higher",
+  "Whether the AI-chip sell-off deepens into regional markets and the STI when Asia reopens Monday",
+  "The Fed decision next week after the surprise November job losses",
+  "PSI readings and Sumatra/Kalimantan hotspots as the record El Nino persists into 2027",
+  "Rice prices, which surged in November even as the FAO index fell"
+ ]
+}
