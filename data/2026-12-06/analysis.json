@@ -1,0 +1,138 @@
+{
+ "regions": [
+  {
+   "region": "singapore",
+   "mood": 0,
+   "mood_word": "mixed",
+   "summary": "The Wong-Anwar leaders' retreat in Ipoh dominates local news: agreements on updated water-boundary coordinates, nuclear-safety knowledge sharing, talent flows for the Johor-Singapore SEZ and a flexible SIA-Malaysia Airlines fare on the KL route. Against that, Standard Chartered Singapore's online and mobile banking was down for at least 9 hours, Instarem froze Amaze cards after 'irregular activity', and local banks warned customers against letting AI agents transact for them. Air is moderate, with 24h PSI at 43-55.",
+   "top_stories": [
+    {"headline": "Singapore and Malaysia agree on updated water-boundary coordinates, nuclear cooperation and SEZ talent flows at Ipoh retreat", "sentiment": 1, "why": "Steadier ties with Malaysia underpin Singapore's water, gas, causeway links and the JS-SEZ, which PM Wong says US tariffs and chip curbs make more compelling."},
+    {"headline": "Standard Chartered Singapore's online and mobile banking down for at least 9 hours", "sentiment": -1, "why": "A long outage at a major retail bank directly disrupts payments for ordinary customers (ST)."},
+    {"headline": "Instarem suspends all services, freezes Amaze cards after detecting 'irregular activity'", "sentiment": -1, "why": "Card users lose access to a popular payment tool, though the firm says funds are not compromised."},
+    {"headline": "OCBC blocks AI agents from transacting on users' behalf; DBS and UOB discourage sharing credentials", "sentiment": 0, "why": "Banks are drawing lines on agentic payments amid wider cyber and encryption worries."},
+    {"headline": "Singapore unlikely to import Indonesian electricity at proposed US$0.27/kWh: METI", "sentiment": 0, "why": "The price gap slows diversification of a power supply that runs mostly on imported gas."}
+   ]
+  },
+  {
+   "region": "world",
+   "mood": -3,
+   "mood_word": "tense",
+   "summary": "The Iran war flared around Hormuz: a US F-16 went down near the strait (pilot rescued; CBS reports a possible friendly-fire probe while Iran claims a shootdown), and Iran's Revolutionary Guards say they hit five tankers, which Xinhua and DW also report. Houthis say they struck Riyadh and a Saudi Red Sea port, while Iran's foreign minister told the Doha Forum that US war aims have failed and urged talks. Elsewhere, Baloch separatists attacked Pakistan's Reko Diq mine, killing up to nine including foreign hostages, and a local ceasefire let the Zaporizhzhia nuclear plant reconnect to the grid.",
+   "top_stories": [
+    {"headline": "Iran's Revolutionary Guards say they hit 5 tankers in the Strait of Hormuz; an Indian state-run VLCC was struck near Fujairah", "sentiment": -2, "why": "Direct attacks on tankers threaten the oil and LNG flows Asia, and Singapore's refining and bunkering hub, depend on."},
+    {"headline": "US F-16 downed near Strait of Hormuz; pilot rescued, possible friendly fire under investigation", "sentiment": -2, "why": "Al Jazeera counts at least 82 US aircraft lost or damaged since February, and any shootdown claim raises escalation risk."},
+    {"headline": "Houthis strike Riyadh and a Saudi Red Sea port; Saudi-led coalition responds", "sentiment": -2, "why": "The war is spreading to Saudi infrastructure and Red Sea war-insurance costs are rising."},
+    {"headline": "Iran's Araghchi tells Doha Forum US war aims failed, urges a negotiated solution; Iran and Saudi foreign ministers meet", "sentiment": 1, "why": "Diplomatic channels remain open even as fighting continues, and the UN chief says Iran may reopen Hormuz on terms."},
+    {"headline": "Gunmen attack Reko Diq copper and gold mine in Pakistan, killing civilians including three foreign hostages", "sentiment": -1, "why": "A strike on a major mining project raises security risk for foreign investment in Pakistan."}
+   ]
+  },
+  {
+   "region": "china",
+   "mood": 0,
+   "mood_word": "mixed",
+   "summary": "Domestic hot lists mix grief and pride: a truck fire in a Fujian tunnel killed 26 coach passengers, mostly migrant workers returning home (the State Council safety committee is supervising the case), while the Zhuhai airshow, the 055 destroyer and claims about the J-35 draw patriotic attention, and users mourn a Chinese chef killed in a New York subway attack. The Google News China edition carries Xinhua's report of Iran saying five tankers burned near Hormuz and RFI's report of the F-16 loss. Foreign coverage (SCMP) highlights China's water-cannon use against a Philippine vessel, its military modernisation and Tianwen-2's first asteroid samples.",
+   "top_stories": [
+    {"headline": "26 killed in smoke-filled tunnel after truck fire in Fujian; State Council safety committee supervises the case", "sentiment": -2, "why": "The deadliest domestic incident of the week tops Baidu and Toutiao, and the victims were mostly migrant workers (CCTV via SCMP)."},
+    {"headline": "China Coast Guard fires water cannon at Philippine vessel in South China Sea", "sentiment": -1, "why": "Beijing (Global Times) and Manila both confirm the clash, which keeps South China Sea friction live near ASEAN sea lanes."},
+    {"headline": "Zhuhai airshow: 055 destroyer opens to public, new fighter and 'robot tiger' shown", "sentiment": 1, "why": "State and platform curation push military-technology pride across Baidu, Toutiao and Zhihu."},
+    {"headline": "Death of Chinese chef after New York subway attack sparks grief and anger online", "sentiment": -1, "why": "SCMP and hot lists show the case fuelling concern about the safety of ethnic Chinese abroad."},
+    {"headline": "Tianwen-2 probe collects first samples from Earth's quasi-moon asteroid", "sentiment": 1, "why": "A space milestone reported by both SCMP and Singapore outlets."}
+   ]
+  }
+ ],
+ "themes": [
+  {
+   "key": "war",
+   "intensity": 8,
+   "proximity": 3,
+   "trend": "rising",
+   "how_it_reaches_sg": "The US-Israel war on Iran feeds through oil and LNG prices, Gulf shipping risk and Singapore's trade-heavy economy; the president's state visit to Oman shows Singapore engaging the Gulf directly.",
+   "evidence": "US F-16 downed near Hormuz; IRGC claims hits on 5 tankers; Houthis strike Riyadh and a Saudi Red Sea port; The Hill says all sides have incentives to escalate; EU says Russian strikes in Ukraine could be war crimes, though a local Zaporizhzhia ceasefire held for repairs."
+  },
+  {
+   "key": "regional_flashpoint",
+   "intensity": 7,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "South China Sea clashes threaten the sea lanes Singapore's trade depends on and regional sentiment, but nothing touches Singapore directly.",
+   "evidence": "China Coast Guard fired water cannon twice at a Philippine vessel; China responded to Indonesia's joint-development proposal; Indonesian and US navies trained together; Malaysia stresses national interest in maritime boundary talks with Singapore even as both sides updated water-boundary coordinates."
+  },
+  {
+   "key": "oil_energy",
+   "intensity": 8,
+   "proximity": 4,
+   "trend": "steady",
+   "how_it_reaches_sg": "About 95% of Singapore's electricity comes from imported gas, so Hormuz disruptions feed electricity tariffs, fuel prices and airfares; AirAsia is adding a carbon surcharge from January.",
+   "evidence": "Iran says 5 tankers caught fire near Hormuz; Philippines declared a national energy emergency; BlackRock's Fink warns of recession if oil hits $150. Offsetting: Brent fell to $91.63 (5d -4.0%, data to Dec 4), Saudi Arabia cut January prices to Asia to decades lows, and Sembcorp signed an LNG trading deal with Petronas."
+  },
+  {
+   "key": "food",
+   "intensity": 7,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "Singapore imports over 90% of its food, so El Niño crop losses and high freight costs pass into grocery prices with a lag.",
+   "evidence": "Global food prices fell 1.3% in November on sugar and maize but remain 5.4% higher than a year ago; OECD warns El Niño could lift food prices for two years; FAO seeks US$2.99bn for 80m people at El Niño risk; UN says famine warnings are flashing in Sudan, South Sudan and Somalia; rough rice z +1.6."
+  },
+  {
+   "key": "environment",
+   "intensity": 6,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "Transboundary haze from Indonesian fires, El Niño heat and dry spells, and sea-level rise along a low-lying coast.",
+   "evidence": "WMO says the strongest El Niño on record will last through at least March 2027; Panama Canal is capping transits due to drought; Australian heatwave bushfire risk; Singapore to toughen its haze law at next Parliament sitting; local PSI moderate at 43-55."
+  },
+  {
+   "key": "migration",
+   "intensity": 4,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "Mainly through regional instability and sea routes, such as Rohingya movements in the Bay of Bengal and Andaman Sea, not mass arrivals.",
+   "evidence": "UN rights council to meet on Rohingya genocide and protests in Myanmar against the ruling; thousands of migrants arriving on Crete from Libya; UK immigration protests; US court fights over asylum policy."
+  },
+  {
+   "key": "financial",
+   "intensity": 8,
+   "proximity": 3,
+   "trend": "rising",
+   "how_it_reaches_sg": "Through equity and REIT valuations, the US-dollar exchange rate, and the reliability of local payment and banking systems.",
+   "evidence": "Bitcoin traded below $41,000, halved in a month on AI-encryption fears after an OpenAI-Anthropic statement; Philadelphia Semiconductor index -6.4% and Nasdaq -2.4% on Dec 4; US economy shed jobs in November; US 10-year at 5.02%; locally, StanChart Singapore had a 9-hour-plus outage and Instarem froze Amaze cards."
+  },
+  {
+   "key": "pandemic",
+   "intensity": 8,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "Through travel links and imported cases, but no outbreak reported in Singapore.",
+   "evidence": "Africa CDC says the Ebola outbreak tops 12,500 cases with mixed response progress; US measles spread with Indiana's first death; bird flu infects five US dairy workers and reaches Kyushu in Japan; a new covid variant ('Perijove') is reported."
+  },
+  {
+   "key": "shipping",
+   "intensity": 8,
+   "proximity": 3,
+   "trend": "rising",
+   "how_it_reaches_sg": "Singapore is a top bunkering and transshipment port on the Strait of Malacca, so Gulf and Red Sea disruptions reroute ships, raise freight rates and pass into import prices.",
+   "evidence": "Tankers hit near Hormuz and Fujairah; IRGC says it captured a US vessel; Houthi attacks push Red Sea war-insurance costs up; Middle East freight rates are seven times pre-conflict levels (Jefferies); Asian refiners switch to smaller tankers; Panama Canal caps transits."
+  }
+ ],
+ "markets": {
+  "mood": -2,
+  "mood_word": "rattled",
+  "summary": "Friday's US session (Dec 4) saw an AI and chip sell-off: the Philadelphia Semiconductor index fell 6.4%, the Nasdaq 2.4% and the S&P 500 1.5% as Nvidia's chip-smuggling hearing and encryption fears weighed, and the VIX jumped 17% to 21.7. Bitcoin has since fallen below $41,000, gold is down 15% in 2026, the Hang Seng fell 1.2% and the STI was flat at 5008. The US 10-year yield remains just above 5%, with headlines expecting a December Fed rate hike.",
+  "top_stories": [
+   {"headline": "Chip stocks plunge as Nvidia sparks fresh AI worries; foreign investors exit TSMC", "sentiment": -2, "why": "The Philadelphia Semiconductor index fell 6.4% in a day and TSMC's foreign ownership is the lowest since 2005."},
+   {"headline": "Bitcoin falls below $41,000, halved in a month on AI encryption fears", "sentiment": -2, "why": "OpenAI and Anthropic confirmed cryptography weaknesses found in model testing, and the NSA issued a 'migrate immediately' warning (SCMP)."},
+   {"headline": "US economy unexpectedly shed jobs in November; unemployment falls to 4%", "sentiment": -1, "why": "A weakening labour market alongside 5% yields leaves the Fed outlook uncertain."},
+   {"headline": "OECD raises global growth outlook despite energy shock but warns an AI-fuelled crash could hit growth", "sentiment": 0, "why": "AI spending and government support offset energy costs, but debt and energy risks remain."},
+   {"headline": "Saudi Arabia cuts January crude prices for Asia to decades low", "sentiment": 1, "why": "Cheaper crude for Asian buyers eases some of the energy-cost pressure on the region."}
+  ],
+  "sg_investor_note": "US tech and semiconductor exposure took the hardest hit this week, while the STI and REITs were little moved, though 5% US yields keep pressure on REIT valuations. CPF and SSB balances don't move with these prices."
+ },
+ "bottom_line": "A Singaporean is not in danger today, but the Iran war moved closer to the shipping and energy flows the city depends on, with five tankers reported hit near Hormuz and a US jet downed. Energy remains the one channel touching daily life, through tariffs and fares, while the closer local irritants are bank and payment outages rather than geopolitics.",
+ "watch_next": [
+  "Confirmation of damage to the five tankers near Hormuz and whether Brent reverses its recent slide",
+  "Outcome of the F-16 investigation and any US retaliation against Iran",
+  "Houthi strikes on Saudi infrastructure and Red Sea war-insurance rates",
+  "Restoration of Standard Chartered Singapore and Instarem services, and any MAS response",
+  "A December Fed rate decision with the US 10-year yield above 5%"
+ ]
+}
