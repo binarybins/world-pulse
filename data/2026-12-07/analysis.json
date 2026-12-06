@@ -1,0 +1,218 @@
+{
+  "regions": [
+    {
+      "region": "singapore",
+      "mood": 0,
+      "mood_word": "uneasy",
+      "summary": "Local coverage is mostly domestic and mild: PM Wong and Malaysia's Anwar held a warm leaders' retreat in Ipoh, Singapore and Oman upgraded ties and signed seven pacts, and CDAC is giving $400 vouchers to 8,500 low-income families. The irritants are financial plumbing and scams: Standard Chartered Singapore's online banking was still being restored with MAS following up, Instarem suspended services and froze Amaze cards, and OCBC blocked AI agents from transacting. The Straits Times also flags mortgage rates possibly rising further with a Fed hike expected this week.",
+      "top_stories": [
+        {
+          "headline": "Standard Chartered Singapore's online and mobile banking being progressively restored after disruption; MAS following up on root causes",
+          "sentiment": -1,
+          "why": "A multi-day outage at a major bank directly affects ordinary customers' ability to pay and transfer money."
+        },
+        {
+          "headline": "Instarem suspends all services, freezes Amaze cards after detecting 'irregular activity'",
+          "sentiment": -1,
+          "why": "A widely used payment card is frozen, though the platform says customer funds are not compromised."
+        },
+        {
+          "headline": "PM Wong and Malaysia PM Anwar hold leaders' retreat in Ipoh",
+          "sentiment": 1,
+          "why": "Warm ties with Malaysia matter for Singapore's water, gas pipeline and Causeway links."
+        },
+        {
+          "headline": "Singapore mortgage rates may have further room to rise, with Fed widely expected to hike this week",
+          "sentiment": -1,
+          "why": "Higher US rates feed through to Singapore home-loan costs for many households."
+        },
+        {
+          "headline": "OCBC blocks AI agents like Muse from transacting on users' behalf; DBS, OCBC and UOB warn against sharing credentials",
+          "sentiment": 0,
+          "why": "Banks are drawing early lines on agentic payments as scams and breaches stay in focus."
+        }
+      ]
+    },
+    {
+      "region": "world",
+      "mood": -3,
+      "mood_word": "volatile",
+      "summary": "The Iran war remains the dominant thread: the US says friendly fire likely downed an F-16 near the Strait of Hormuz, Iran says a tanker hit a naval mine and the IRGC claims hits on five tankers, and a Houthi drone struck a Riyadh tower. Israel's Gadi Eisenkot announced a new emergency government set to unseat Netanyahu, as an Israeli strike killed Hamas's military chief in Gaza. Elsewhere, the CIA chief says Russia won't end the Ukraine war before spring, tornadoes hit the US South, and violence in Congo is undermining the Ebola response.",
+      "top_stories": [
+        {
+          "headline": "US military says friendly fire likely downed F-16 near Strait of Hormuz; Iran says tanker hit naval mine and five tankers caught fire",
+          "sentiment": -2,
+          "why": "The war zone sits on the main route for Gulf oil and LNG that Asia depends on."
+        },
+        {
+          "headline": "Gadi Eisenkot announces new Israeli emergency government, set to unseat Netanyahu",
+          "sentiment": 0,
+          "why": "A change of Israeli leadership could reshape Gaza and Iran policy, though it still needs Knesset approval."
+        },
+        {
+          "headline": "Israeli strike kills Hamas military chief and senior commanders in Gaza",
+          "sentiment": -1,
+          "why": "Marks continued fighting in Gaza even as Qatar's PM calls for regional security built from within."
+        },
+        {
+          "headline": "Houthi drone strikes iconic Riyadh tower after coalition strike on Sanaa (Al Jazeera)",
+          "sentiment": -1,
+          "why": "Houthi attacks on Saudi targets widen the conflict around Red Sea and Gulf shipping."
+        },
+        {
+          "headline": "CIA chief: Russia unlikely to weigh deal to end Ukraine war until spring",
+          "sentiment": -1,
+          "why": "Dims near-term hopes for a ceasefire, as France and the Baltic states urge talks."
+        }
+      ]
+    },
+    {
+      "region": "china",
+      "mood": 0,
+      "mood_word": "mixed",
+      "summary": "Domestic hot lists are dominated by heavy snow in the north and record warmth in the south, China's fourth straight mixed-team table tennis World Cup win over Japan, and grief over Chinese-born chef Liang Jiecai, killed in a New York subway attack. The official lens (Google News China) highlights the Zhuhai air show, naval ships opening to the public and offshore wind capacity, while a Fujian tunnel fire that killed 26 drew scrutiny of the bus driver's response. Foreign coverage (SCMP) focuses on military capability, including a satellite weapon test that the US Indo-Pacific commander calls 'brazen', DF-17 missiles and a Chinese captain's guide to crossing Hormuz.",
+      "top_stories": [
+        {
+          "headline": "26 killed in smoke-filled tunnel after truck catches fire on Shenhai Expressway in Fujian",
+          "sentiment": -2,
+          "why": "A deadly accident covered by state media, SCMP and Zhihu, with survivors saying the driver did not open the doors quickly."
+        },
+        {
+          "headline": "Chef's New York subway killing sparks grief and anger on Chinese social media; New York mayor responds",
+          "sentiment": -1,
+          "why": "Tops Toutiao and appears in official media, feeding concern about the safety of ethnic Chinese overseas."
+        },
+        {
+          "headline": "Zhuhai air show opens with drones and counter-drone weapons on display",
+          "sentiment": 1,
+          "why": "Official media present it as a showcase of Chinese manufacturing; SCMP highlights the military hardware."
+        },
+        {
+          "headline": "US Pacific commander Paparo calls China's satellite weapon test 'brazen' (SCMP)",
+          "sentiment": -1,
+          "why": "Foreign coverage frames China's space-warfare advances as a new strategic challenge."
+        },
+        {
+          "headline": "China tops Japan 8-1 for fourth straight mixed-team table tennis World Cup title",
+          "sentiment": 1,
+          "why": "A big feel-good item across Baidu, Toutiao and Zhihu."
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "key": "war",
+      "intensity": 8,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "The Iran war runs through the Gulf energy and shipping routes behind Singapore's LNG, refining and bunkering. Singapore's defence ties with the US remain active.",
+      "evidence": "US says friendly fire likely downed an F-16 near Hormuz; Houthi drone hit a Riyadh tower; Israeli strike killed Hamas's military chief; Eisenkot forming a new Israeli government; CIA chief says Russia won't consider ending the Ukraine war until spring; Iran calls the US blockade worse than war; Chan Chun Sing met Hegseth in the US."
+    },
+    {
+      "key": "regional_flashpoint",
+      "intensity": 7,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "South China Sea and Taiwan tensions sit on the shipping lanes and supply chains that Singapore's trade depends on, but for now they show up only through sentiment.",
+      "evidence": "China says it used water cannon on a Philippine vessel, drawing a US rebuke; Taipei Times sees low but present odds of conflict in the Taiwan Strait; SCMP reports on upgraded DF-17 missiles, a satellite weapon test and a Chinese military facility handed to Fiji."
+    },
+    {
+      "key": "oil_energy",
+      "intensity": 8,
+      "proximity": 4,
+      "trend": "steady",
+      "how_it_reaches_sg": "About 95% of Singapore's electricity comes from imported gas. Gulf disruption lifts LNG and fuel costs, which flow into electricity tariffs, fares and prices.",
+      "evidence": "Iran says a tanker hit a naval mine east of Hormuz and the IRGC says it hit five tankers; QatarEnergy LNG projects face delays; OPEC+ extends its output review to 2027; Singapore is seeking energy supply deals amid regional disruptions. Offsetting: Brent at $91.63 (5d -4.0%) and Aramco cut January prices for Asia to their lowest in over 20 years."
+    },
+    {
+      "key": "food",
+      "intensity": 7,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "Singapore imports over 90% of its food, so El Niño harvest losses in the region and higher freight and energy costs feed into grocery prices.",
+      "evidence": "World food prices fell again in November, but sugar is reported up 25%; El Niño threatens rice planting in Malaysia and crops in the Philippines; Indonesian searches show tofu and tempe prices may rise 20%; UN warns of famine risk in the Horn of Africa and Sudan; rough rice z +1.6."
+    },
+    {
+      "key": "environment",
+      "intensity": 6,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "Transboundary haze from Indonesian fires, El Niño heat and drought, and flooding in the region reach Singapore through air quality and food supply.",
+      "evidence": "WMO says the record El Niño will last until at least March 2027; Shanghai set a December heat record; flash floods hit Aceh again; atmospheric CO2 is rising at almost twice the past decade's rate; ST reports Singapore links to the haze companies and a plan to strengthen ASEAN haze rules in 2027; local PSI is now 41-55."
+    },
+    {
+      "key": "migration",
+      "intensity": 4,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "Singapore is not a party to the Refugee Convention, so displacement reaches it through regional instability, such as Rohingya and Myanmar flows, rather than arrivals.",
+      "evidence": "Protests in Myanmar against the ICJ Rohingya genocide ruling; UN Rights Council to meet on the issue; Malaysia to repatriate 1,450 Myanmar detainees, excluding refugees; Europe's migrant debates continue."
+    },
+    {
+      "key": "financial",
+      "intensity": 8,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "Higher US rates lift Singapore mortgage costs, AI-stock and crypto swings hit investors, and bank and payment outages disrupt daily money flows.",
+      "evidence": "Fed widely expected to raise rates at its Dec 8-9 meeting, with ST saying Singapore mortgage rates could rise further; US 10-year at 5.02%; Philadelphia Semiconductor -6.4% on Dec 4; crypto crash on encryption fears; MAS put the financial sector on heightened alert after data breaches at Azalea and UOB Kay Hian; StanChart Singapore outage and Instarem freeze."
+    },
+    {
+      "key": "pandemic",
+      "intensity": 8,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "Singapore is an air hub, so it would see an imported case or travel screening before any local spread.",
+      "evidence": "Africa CDC says the Ebola outbreak tops 12,500 cases; UN says it is growing exponentially and WHO says violence in Congo makes it almost impossible to contain after relief workers were killed; Australia tested a traveller from Congo for Ebola; US measles outbreak nears 7,000 cases."
+    },
+    {
+      "key": "shipping",
+      "intensity": 8,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "As a top transshipment and bunkering port, Singapore feels Hormuz and Red Sea disruption through rerouting, freight and insurance costs, and fuel demand.",
+      "evidence": "Tankers hit near Hormuz; Houthis struck a power station on a Saudi Red Sea island; EnergyNow argues Hormuz will be harder to secure than the Red Sea; QatarEnergy LNG delays blamed on shipping disruption; a Norwegian Cruise Line Red Sea voyage was cancelled; SCMP describes Chinese ships flying flags to cross Hormuz."
+    }
+  ],
+  "markets": {
+    "mood": -2,
+    "mood_word": "nervous",
+    "summary": "The last close (Dec 4) still reflects the AI and chip sell-off: the Philadelphia Semiconductor index fell 6.4%, the Nasdaq 2.4% and the S&P 500 1.5%, with VIX up 17% to 21.7, and Bloomberg expects Asia to track US peers lower on AI worries. The week ahead brings an expected Fed rate hike, US CPI and Broadcom earnings, with the US 10-year yield at 5.02%. US exchanges begin 23-hour trading from 10am Singapore time today, while the STI is flat near 5008 and the Hang Seng is down 1.9% for the week.",
+    "top_stories": [
+      {
+        "headline": "US Federal Reserve expected to raise rates as inflation bites; FOMC meets Dec 8",
+        "sentiment": -1,
+        "why": "A hike would keep yields high and pressure equity valuations and borrowing costs, including Singapore mortgages."
+      },
+      {
+        "headline": "Asia stocks may track US peers lower on AI worries (Bloomberg)",
+        "sentiment": -1,
+        "why": "Chip stocks fell sharply on Dec 4, and Kospi had dropped 5% on OpenAI revenue concerns earlier in the week."
+      },
+      {
+        "headline": "Nvidia delays 10-Q citing material weakness in internal controls, shares down nearly 8% (Zhihu); Huang faces Senate scrutiny",
+        "sentiment": -1,
+        "why": "Pressure on the AI bellwether weighs on the semiconductor complex, though the Justice Department says it has no evidence of a crime."
+      },
+      {
+        "headline": "US stock markets launch 23-hour trading from Dec 6, 9pm EST",
+        "sentiment": 0,
+        "why": "Asian investors can now trade US shares in their own daytime, which may also make moves faster."
+      },
+      {
+        "headline": "MAS puts financial sector on heightened alert after breaches at Azalea and UOB Kay Hian",
+        "sentiment": -1,
+        "why": "Data breaches affecting about 87,000 and 85,000 people add operational risk to local financial firms."
+      }
+    ],
+    "sg_investor_note": "US tech and chip exposure is the most volatile part of a typical portfolio this week, with an expected Fed hike and Broadcom earnings ahead, while the STI is roughly flat and REITs are being discussed as defensive though sensitive to higher rates. CPF and SSB balances don't move with prices."
+  },
+  "bottom_line": "A Singaporean faces no direct danger today, but the Iran war still touches daily life through energy costs, with tankers again reported hit near Hormuz. Closer to home, the pressure is financial: a likely Fed hike this week could push mortgage rates up, and bank and payment outages at StanChart and Instarem are the most tangible disruptions.",
+  "watch_next": [
+    "Fed decision on Dec 9 and whether Singapore banks move mortgage rates",
+    "More tanker hits or mines near Hormuz, or any LNG cargo disruption, which would test the oil_energy score",
+    "Knesset vote on Eisenkot's government and any shift in Israel's Iran or Gaza policy",
+    "Ebola cases outside Africa, such as the result of Australia's test on a traveller from Congo",
+    "Haze: whether Singapore's PSI stays below 100 as El Niño persists"
+  ]
+}
