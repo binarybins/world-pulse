@@ -1,0 +1,218 @@
+{
+ "regions": [
+  {
+   "region": "singapore",
+   "mood": -1,
+   "mood_word": "rattled",
+   "summary": "The local story with the most bite is cyber: sources tell The Straits Times that Standard Chartered's suspension of online retail banking followed attempted cyberattacks, MAS is probing the disruption, and users complained they could not pay while overseas; mobile banking is back but online banking is not. Bank shares sold off, with OCBC down about 3% and the STI down 1.3%, while Nasdaq's new 23-hour trading now overlaps SGX hours. Steadier notes: retail sales rose for a ninth straight month in October, Singapore and Oman upgraded ties and signed seven pacts, and CDAC is giving $400 e-vouchers to 8,500 low-income families.",
+   "top_stories": [
+    {
+     "headline": "StanChart's suspension of online retail banking came after attempted cyberattacks, sources say; MAS probes the disruption",
+     "sentiment": -2,
+     "why": "A major retail bank's online channel is still down after a cyber incident, directly affecting customers' payments, including overseas."
+    },
+    {
+     "headline": "OCBC shares slump about 3% as bank stocks face renewed selling; STI down 1.3%",
+     "sentiment": -1,
+     "why": "Local banks are a large part of the STI and of many Singaporeans' dividend portfolios, and analysts expect a margin squeeze."
+    },
+    {
+     "headline": "US stocks begin 23-hour trading, competing with SGX during local hours",
+     "sentiment": 0,
+     "why": "Singapore investors can trade US stocks in their daytime with thinner liquidity, and SGX faces new competition."
+    },
+    {
+     "headline": "Singapore retail sales rise for ninth straight month in October, but department store sales slide",
+     "sentiment": 1,
+     "why": "Household spending is holding up despite high energy costs."
+    },
+    {
+     "headline": "Singapore and Oman upgrade diplomatic representation and sign seven pacts; Singapore firms eye Oman despite Iran war",
+     "sentiment": 1,
+     "why": "Singapore is deepening ties with a neutral Gulf state next to the Strait of Hormuz."
+    }
+   ]
+  },
+  {
+   "region": "world",
+   "mood": -3,
+   "mood_word": "strained",
+   "summary": "The Iran war keeps hitting shipping: Iran's Revolutionary Guards say four oil tankers hit mines and caught fire in the Strait of Hormuz, an LNG tanker burned after a projectile strike off Oman, and TradeWinds says one in five of the Hormuz shuttle fleet has been struck at least once. In politics, Gadi Eisenkot is forming a coalition to replace Netanyahu, Trump threatened troop and Ukraine aid cuts if the US government shuts down, and the UN chief warned of a 'full-scale assault' on humanitarian law (Al Jazeera) as over 100 states signed a rules-of-war declaration. Health risks are rising in the background: WHO warns the DRC Ebola outbreak risks becoming nearly impossible to contain, and a new 'Perijove' COVID variant is in at least 18 countries.",
+   "top_stories": [
+    {
+     "headline": "Iran says four oil tankers hit mines and caught fire in the Strait of Hormuz; LNG tanker ablaze after projectile strike off Oman",
+     "sentiment": -2,
+     "why": "Attacks on tankers keep the world's key oil and LNG chokepoint dangerous and costly to use."
+    },
+    {
+     "headline": "Gadi Eisenkot announces coalition government set to replace Netanyahu, facing confidence vote",
+     "sentiment": 0,
+     "why": "A change of Israeli leadership in the middle of a regional war could shift its course."
+    },
+    {
+     "headline": "Trump threatens troop and Ukraine aid cuts if the US government shuts down",
+     "sentiment": -1,
+     "why": "A fiscal standoff in Washington ties into Ukraine's war effort and US market sentiment."
+    },
+    {
+     "headline": "WHO chief warns DRC Ebola outbreak at risk of becoming 'nearly impossible' to contain; UN raises 2027 aid appeal citing Ebola and El Nino",
+     "sentiment": -2,
+     "why": "An uncontrolled Ebola outbreak and a record El Nino strain the global humanitarian system."
+    },
+    {
+     "headline": "More than 100 states sign declaration to uphold rules of war as UN chief warns of 'full-scale assault' on humanitarian law",
+     "sentiment": 0,
+     "why": "Broad diplomatic backing for the laws of war, set against open violations in several conflicts."
+    }
+   ]
+  },
+  {
+   "region": "china",
+   "mood": 0,
+   "mood_word": "confident",
+   "summary": "Domestic hot lists and state media are led by the Zhuhai air show (C919 and C929 orders, stealth drones, the 'Monkey King' display), Xi's pinned meeting with non-party figures and the Politburo setting 2027 economic policy with pledges to stabilise jobs and markets; users also follow heavy snow, a Fujian expressway tunnel fire reported on Zhihu to have killed 26, falling deposit rates and Wahaha layoffs. The killing of Chinese chef Jacky Liang on the New York subway draws anger across all three lenses, with Beijing demanding severe punishment. Foreign coverage (SCMP and others) adds a political reshuffle in Shanghai after Chen Jining was put under investigation, China's water-cannon clash with the Philippine coastguard, and a US commander criticising a Chinese satellite-weapon test.",
+   "top_stories": [
+    {
+     "headline": "Politburo vows to shore up jobs and the economy, pledges support for housing and capital markets before the 21st party congress",
+     "sentiment": 1,
+     "why": "Policy support lifted mainland property stocks in Hong Kong and sets the tone for China's 2027 economy (state media, SCMP, hot lists)."
+    },
+    {
+     "headline": "Zhuhai air show opens: C919/C929 airliners win over 200 orders, new stealth drones and missiles debut",
+     "sentiment": 1,
+     "why": "Dominates domestic hot lists as a show of industrial and military strength (hot lists, SCMP)."
+    },
+    {
+     "headline": "Beijing urges US to 'severely' punish killers of Chinese chef Jacky Liang; teen indicted for murder",
+     "sentiment": -1,
+     "why": "The case is fuelling anger in China and adds friction to US-China ties (all three lenses)."
+    },
+    {
+     "headline": "Vice-Premier Zhang Guoqing replaces ousted Shanghai party chief Chen Jining",
+     "sentiment": 0,
+     "why": "A top-level personnel shake-up in China's financial centre amid an anti-graft drive (SCMP, Lianhe Zaobao)."
+    },
+    {
+     "headline": "China defends water-cannon clash with Philippine coastguard, calls US accusations 'baseless'",
+     "sentiment": -1,
+     "why": "South China Sea friction continues while ASEAN negotiates a Code of Conduct (SCMP; US, EU and Philippine condemnation)."
+    }
+   ]
+  }
+ ],
+ "themes": [
+  {
+   "key": "war",
+   "intensity": 8,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "The Iran war reaches Singapore through energy prices and shipping costs; businesses here are already trimming expenses as fuel and electricity prices soar.",
+   "evidence": "Tankers hit by mines and projectiles in Hormuz; CNA: Singapore businesses trim expenses as fuel and electricity prices soar; Ukraine war continues (484 drones on Moscow per Zhihu, more Storm Shadows from the UK); UN chief warns of assault on humanitarian law; fighting in Somalia and Sudan."
+  },
+  {
+   "key": "regional_flashpoint",
+   "intensity": 7,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "South China Sea and Taiwan Strait tension threatens the sea lanes Singapore's trade runs on, but today it shows up as diplomacy and risk analysis, not disruption.",
+   "evidence": "China Coast Guard water-cannon clash with a Philippine vessel, condemned by the US, Philippines and EU; SCS Code of Conduct talks in a 'crucial final stage'; Lloyd's List calls the Taiwan Strait shipping's next tinderbox; a KMT lawmaker proposes cutting Taiwan defence funds; US Pacific commander criticises China's satellite-weapon test."
+  },
+  {
+   "key": "oil_energy",
+   "intensity": 8,
+   "proximity": 4,
+   "trend": "steady",
+   "how_it_reaches_sg": "About 95% of Singapore's power comes from imported gas, and Asia's LNG imports are being squeezed by the war, so electricity and fuel costs stay high for households and firms.",
+   "evidence": "Iran says four tankers hit mines in Hormuz; LNG tanker ablaze off Oman; Bangkok Post: Iran war squeezes Asia's LNG imports as prices climb; CNA: Singapore fuel and electricity prices soar. Offsetting: Brent 89.44, down 2.4% on the day and 6.5% over 5 days (z -1.7); Business Insider notes oil down 20% while Hormuz stays blocked."
+  },
+  {
+   "key": "food",
+   "intensity": 7,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "Singapore imports over 90% of its food, so a long El Nino hit to harvests and higher transport costs would feed into grocery prices over the coming months.",
+   "evidence": "OECD warns a strong El Nino could push global food prices higher for two years; El Nino threatens Brazil's crops and its 2027/28 coffee crop; FAO reports falling food prices for now; rough rice 18.68, z +1.4."
+  },
+  {
+   "key": "environment",
+   "intensity": 6,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "A super El Nino raises the risk of drought and fires in Sumatra and Kalimantan, the source of Singapore's haze; for now air quality is moderate.",
+   "evidence": "Grace Fu: Singapore ready to assist Indonesia over haze-causing forest fires; strongest El Nino since 1950 may persist into 2027; El Nino floods in Ecuador and Peru; atoll land at risk from sea level rise; Singapore PSI 37-55 across regions."
+  },
+  {
+   "key": "migration",
+   "intensity": 4,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "Regional displacement reaches Singapore only through ASEAN diplomacy and neighbours' policies, not arrivals.",
+   "evidence": "Malaysia repatriates over 1,400 Myanmar nationals by naval vessel in a second round, criticised by Amnesty; UN rights council presses Myanmar after the genocide ruling; Chinese asylum seekers on Nauru fear deportation; IOM flags El Nino displacement in Ecuador and Peru."
+  },
+  {
+   "key": "financial",
+   "intensity": 8,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "The AI selloff and rising credit stress hit Singapore investors through US tech holdings and local bank stocks, and banking cyber incidents directly disrupt everyday payments.",
+   "evidence": "Tech credit default swaps surge; SoftBank default insurance at a 17-year high on OpenAI worries; BIS says AI selloff is orderly but weaker firms' default costs jumped 64bp; Bitcoin near a 3-year low; StanChart outage after cyberattacks; STI down 1.3%; VIX 23.26, up 7.3%."
+  },
+  {
+   "key": "pandemic",
+   "intensity": 8,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "Outbreaks reach Singapore through air travel; nothing in today's inputs points to local spread.",
+   "evidence": "WHO warns DRC Ebola outbreak at risk of becoming nearly impossible to contain, with the highest weekly death toll in months; new 'Perijove' COVID variant in at least 18 countries; measles deaths in New York and Indiana; Toronto declares mpox outbreak; Nigeria declares its Ebola outbreak over."
+  },
+  {
+   "key": "shipping",
+   "intensity": 8,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "As a top bunkering and transshipment port, Singapore feels higher freight, insurance and fuel costs when Gulf tanker routes are under attack.",
+   "evidence": "TradeWinds: one in five Hormuz shuttle tankers struck at least once; tanker attacks beyond Hormuz threaten Gulf export recovery; Red Sea transits at post-crisis highs despite Houthi threat (Lloyd's List); global container stress eased from its August high but stays above the pandemic peak; air freight rates up 32%."
+  }
+ ],
+ "markets": {
+  "mood": -3,
+  "mood_word": "risk-off",
+  "summary": "AI worries deepened: the Philadelphia semiconductor index fell 4.0% as Nvidia's governance and China-shipment troubles mounted, the Nasdaq lost 1.5% and the S&P 500 1.0%, while Tesla fell 10-12% after its merger talks with SpaceX collapsed. Asia followed, with Taiwan stocks down 5% as Nvidia reviews chip shipments, the STI down 1.3% on bank selling and Bitcoin near a 3-year low; the VIX rose to 23. Yields and the dollar eased ahead of this week's Fed decision.",
+  "top_stories": [
+   {
+    "headline": "Nvidia selloff drags chip stocks; Philadelphia semiconductor index down 4%, Taiwan stocks tumble 5% as Nvidia reviews chip shipments",
+    "sentiment": -2,
+    "why": "Governance and China-shipment questions after Jensen Huang's Senate hearing are hitting the AI trade that has led markets."
+   },
+   {
+    "headline": "Tesla tumbles 10-12% as Tesla-SpaceX merger talks collapse over valuation",
+    "sentiment": -1,
+    "why": "The end of what would have been among the biggest deals ever hurt one of the largest US stocks."
+   },
+   {
+    "headline": "Singapore stocks fall as banks close lower; STI down 1.3%, OCBC down about 3%",
+    "sentiment": -1,
+    "why": "Analysts expect a near-term squeeze on bank margins, weighing on the STI's biggest components."
+   },
+   {
+    "headline": "Tech credit default swaps surge; SoftBank credit risk at its highest since 2009 on OpenAI concerns",
+    "sentiment": -1,
+    "why": "Stress is spreading from AI stocks into credit, though the BIS calls the selloff orderly."
+   },
+   {
+    "headline": "US stocks begin 23-hour trading; yields and dollar ease ahead of the Fed decision",
+    "sentiment": 0,
+    "why": "A structural change for Asian investors, with the Fed meeting the next big catalyst."
+   }
+  ],
+  "sg_investor_note": "US tech and chip exposure is taking the biggest hit, and local bank stocks, a large slice of the STI and many dividend portfolios, are also under pressure; REITs are more sensitive to the coming Fed decision. CPF and SSB balances do not move with these prices."
+ },
+ "bottom_line": "A Singaporean is not in danger today, but feels the world in two direct ways: high fuel and electricity costs as Gulf tankers keep getting hit, and a major bank's online channel still down after attempted cyberattacks. Portfolios are taking a knock from the AI and bank selloff, while war, El Nino and Ebola risks remain at one remove.",
+ "watch_next": [
+  "Fed rate decision this week and its effect on Singapore mortgage rates and REITs",
+  "Further tanker strikes in Hormuz and any change in Asian LNG prices or Singapore electricity tariffs",
+  "Whether Standard Chartered fully restores online banking and what MAS's probe finds",
+  "El Nino-driven fires in Sumatra and Kalimantan and Singapore PSI readings",
+  "Spread of the DRC Ebola outbreak and the 'Perijove' COVID variant into Asia"
+ ]
+}
