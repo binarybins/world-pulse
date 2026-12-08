@@ -1,0 +1,218 @@
+{
+  "regions": [
+    {
+      "region": "singapore",
+      "mood": 0,
+      "mood_word": "steady",
+      "summary": "Local news is mostly domestic policy and crime: lower drink-driving alcohol limits from March 2027, an armed robbery arrest and moneylending charges. The Iran war shows up indirectly, through IATA's forecast of higher airfares in 2027 and Singapore firms eyeing Oman despite the conflict, while PM Wong argues the Johor-Singapore SEZ matters more in an uncertain trade environment.",
+      "top_stories": [
+        {
+          "headline": "Singapore to lower drink-driving alcohol limits from March 1, 2027 (CNA, The Straits Times)",
+          "sentiment": 0,
+          "why": "A concrete rule change for every Singapore driver: two glasses of wine may now put someone over the limit."
+        },
+        {
+          "headline": "Airfares forecast to rise in 2027 amid high fuel prices and operating costs: IATA (The Straits Times)",
+          "sentiment": -1,
+          "why": "The Middle East crisis is feeding into travel costs that Singaporeans pay directly."
+        },
+        {
+          "headline": "Case for Johor-Singapore SEZ 'more compelling' in uncertain global trade environment: PM Wong (CNA)",
+          "sentiment": 1,
+          "why": "Signals Singapore leaning on its closest neighbour to hedge against trade disruption."
+        },
+        {
+          "headline": "Fewer Chinese businesses plan to increase investment in Singapore next year: survey (The Straits Times)",
+          "sentiment": -1,
+          "why": "A softer outlook for one source of investment and jobs, per a survey of 530 Chinese firms here."
+        },
+        {
+          "headline": "Singapore firms and residents put down roots in Oman despite the Iran war; President Tharman ends state visit (The Straits Times)",
+          "sentiment": 1,
+          "why": "Singapore is positioning for business in the Gulf even as the war continues, citing Oman as a possible transport hub."
+        }
+      ]
+    },
+    {
+      "region": "world",
+      "mood": -3,
+      "mood_word": "strained",
+      "summary": "The Iran war keeps spreading at sea: a Qatari LNG carrier was hit and three tankers struck mines near Hormuz, and Qatar condemned the attack (Al Jazeera, Lianhe Zaobao). In Europe, Germany's far-right AfD took power in a state for the first time since 1945, and Estonia warned NATO could withstand Russian air strikes for only a week. Afghanistan and Pakistan traded strikes in Balochistan, and the US is racing to avoid a holiday shutdown.",
+      "top_stories": [
+        {
+          "headline": "Qatari LNG carrier hit and three tankers strike mines around the Strait of Hormuz; attacks spread to UAE anchorages",
+          "sentiment": -2,
+          "why": "Attacks on gas and oil carriers directly threaten Asia's energy supply and shipping insurance costs."
+        },
+        {
+          "headline": "Far-right AfD to govern a German state for the first time since 1945 (NYT, Al Jazeera)",
+          "sentiment": -1,
+          "why": "A political shift in Europe's largest economy, with 'remigration' plans attached."
+        },
+        {
+          "headline": "NATO countries can withstand Russian air strikes for just a week, Estonia warns (FT)",
+          "sentiment": -1,
+          "why": "A stark warning about Europe's defence readiness while the Ukraine war continues."
+        },
+        {
+          "headline": "Afghanistan strikes targets in Pakistan's Balochistan in retaliation for airstrikes (Reuters)",
+          "sentiment": -1,
+          "why": "A new cross-border exchange of fire between two South Asian neighbours."
+        },
+        {
+          "headline": "DOJ charges executives in Nvidia chip-smuggling scheme involving Singapore-based Megaspeed (Fortune, SCMP)",
+          "sentiment": -1,
+          "why": "US export-control enforcement now names a Singapore-based firm, putting the city's role in chip trade under scrutiny."
+        }
+      ]
+    },
+    {
+      "region": "china",
+      "mood": 0,
+      "mood_word": "mixed",
+      "summary": "State media (China edition of Google News) leads with Xi telling Poland's PM that China-Europe differences are 'temporary', a record trade surplus and the Politburo setting 2027 economic priorities. Domestic hot lists are dominated by anger over the killing of Chinese chef Jacky Liang in New York and further attacks on Asians there, alongside the Politburo's housing and jobs signals. Foreign coverage (SCMP) focuses on Zhuhai air show drones, the EU preparing tougher trade defences, and the US Nvidia smuggling indictment.",
+      "top_stories": [
+        {
+          "headline": "Killing of Chinese chef Jacky Liang on New York subway sparks anger; more Asians attacked (Baidu, Toutiao, Zhihu, SCMP)",
+          "sentiment": -2,
+          "why": "Tops all three domestic hot lists and is feeding worry about safety for Chinese people in the US."
+        },
+        {
+          "headline": "China's trade surplus hits record US$1.16 trillion in first 11 months (state media, The Straits Times)",
+          "sentiment": 1,
+          "why": "Strong AI-driven exports are cushioning the economy, though they also sharpen trade tensions with Europe."
+        },
+        {
+          "headline": "Politburo sets 2027 economic work: expand domestic demand and prioritise jobs (state media, Toutiao, Zhihu)",
+          "sentiment": 1,
+          "why": "Official signals on housing, consumption and employment for next year draw wide domestic attention."
+        },
+        {
+          "headline": "Xi tells Polish PM Tusk China-Europe differences are 'temporary' as EU readies tougher trade defences (state media, SCMP)",
+          "sentiment": 0,
+          "why": "Beijing courts Europe while Brussels prepares new tools against Chinese trade practices."
+        },
+        {
+          "headline": "China and Russia pledge closer security ties and oppose Japan's military build-up (Al Jazeera, Toutiao)",
+          "sentiment": -1,
+          "why": "Tighter China-Russia alignment against Japan raises the temperature in North-East Asia."
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "key": "war",
+      "intensity": 8,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "The Iran war reaches Singapore through energy prices, airfares and shipping costs rather than direct danger; IATA already forecasts higher 2027 airfares.",
+      "evidence": "Qatari LNG carrier hit and mines struck near Hormuz; US Navy reports 14 suicides since the Iran war began; Vance says large-scale combat has not begun (Lianhe Zaobao); World Bank cuts Myanmar outlook on Iran war; Afghanistan-Pakistan strikes; Estonia warning on NATO air defence."
+    },
+    {
+      "key": "regional_flashpoint",
+      "intensity": 7,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "South China Sea and Taiwan Strait tension threatens the sea lanes Singapore's trade depends on, but today it is diplomatic friction and drills, not disruption.",
+      "evidence": "Foreign embassies condemn China's 'coercive actions' and water cannon use against the Philippines; China-ASEAN code of conduct talks will not conclude this year; Taiwan adds drones to live-fire drills as PLA activity continues; China and Russia oppose Japan's military build-up."
+    },
+    {
+      "key": "oil_energy",
+      "intensity": 8,
+      "proximity": 4,
+      "trend": "steady",
+      "how_it_reaches_sg": "About 95% of Singapore's power comes from imported gas, so strikes on Gulf LNG carriers keep electricity and fuel costs high; airfares are expected to follow.",
+      "evidence": "Qatari Q-Max LNG carrier hit and ablaze, Hormuz disruption delays Qatar's LNG expansion, TTF gas rebounds; tanker attacks spread to UAE anchorages; Brent at 90.72, up 0.9% on the day but down 4.3% over 5 days; IATA warns of higher 2027 airfares on fuel."
+    },
+    {
+      "key": "food",
+      "intensity": 7,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "Singapore imports over 90% of its food, so a record El Nino hitting harvests across Asia and the Americas would push grocery prices up over coming months.",
+      "evidence": "El Nino expected to last until May 2027 (BusinessLine); UN warns of an $11 trillion El Nino bill; India's November retail inflation seen rising on food prices; global food prices fall on input costs (Bizcommunity); rough rice at 18.67, z +1.3."
+    },
+    {
+      "key": "environment",
+      "intensity": 6,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "A record El Nino raises the risk of fires in Sumatra and Kalimantan, the source of Singapore's haze; NEA's haze probe is still running but air is moderate now.",
+      "evidence": "Golden Agri-Resources unit cooperating with NEA haze probe; First Resources put on Nestle and Bunge 'no-buy' lists over deforestation; El Nino floods kill 47 in Ecuador; Singapore PSI 39-57 across regions."
+    },
+    {
+      "key": "migration",
+      "intensity": 4,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "Displacement reaches Singapore only through ASEAN diplomacy and neighbours' policies, mainly over the Rohingya, not through arrivals.",
+      "evidence": "UN rights council urges Myanmar to comply with the ICJ Rohingya genocide ruling; Malaysian debate over Rohingya refugees (The Independent Singapore); AfD 'remigration' plans in Germany."
+    },
+    {
+      "key": "financial",
+      "intensity": 8,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "The AI selloff and Fed rate risk hit Singapore investors through US tech holdings, bank stocks and REITs, and bank cyber incidents affect everyday banking.",
+      "evidence": "Semiconductors down 9.6% over 5 days; Tesla-SpaceX merger talks collapse; STI down 1.3% to 4942 on Dec 7 (z -1.7); Australia's RBA warns of recession risk; StanChart online banking still suspended after attempted cyberattacks; Nestle hit by $80m ransom demand."
+    },
+    {
+      "key": "pandemic",
+      "intensity": 8,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "Outbreaks reach Singapore through air travel; nothing in today's inputs points to local spread.",
+      "evidence": "WHO warns DRC Ebola outbreak set to worsen amid fighting; suspected Nipah outbreak kills 2 in India with quarantine imposed; mpox outbreak in Toronto; bird flu rising in Europe; New York measles cases at 365."
+    },
+    {
+      "key": "shipping",
+      "intensity": 8,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "As a top bunkering and transshipment port, Singapore feels higher freight, insurance and fuel costs when tankers in the Gulf and Red Sea are under attack.",
+      "evidence": "Tanker attacks spread from Hormuz to UAE anchorages; mines hit three tankers; 80 countries call at the UN to reopen Hormuz; Filipino seafarers refuse to sail through the Red Sea; Oman cites the Malacca Straits model for managing Hormuz."
+    }
+  ],
+  "markets": {
+    "mood": -1,
+    "mood_word": "wary",
+    "summary": "Wall Street bounced modestly (S&P 500 +0.5%, Nasdaq +0.8%) ahead of the Fed decision, but chips fell again and are down 9.6% over five days after the Tesla-SpaceX deal collapse and Nvidia scrutiny. Asian markets mostly shrugged off the US tech rout, with the Nikkei back above 60,000 and KOSPI up 2%, while Singapore shares ended almost flat after a 1.3% STI drop on Dec 7 and Southeast Asian stocks slipped on Fed hike bets.",
+    "top_stories": [
+      {
+        "headline": "Wall Street edges higher as tech rebounds; investors await Fed decision (The Business Times, Reuters)",
+        "sentiment": 1,
+        "why": "A small relief bounce after last week's AI-led selloff, with the Fed decision the next big test."
+      },
+      {
+        "headline": "Tesla and SpaceX call off merger talks after valuation deadlock; Tesla slides (WSJ, The Straits Times)",
+        "sentiment": -1,
+        "why": "The collapse of one of the largest proposed deals ever led an overnight tech selloff."
+      },
+      {
+        "headline": "Nvidia leads chip stocks lower amid smuggling indictment and Micron downgrade",
+        "sentiment": -1,
+        "why": "The AI hardware trade keeps losing ground, with the semiconductor index down 9.6% in five days."
+      },
+      {
+        "headline": "Asian stocks shrug off Wall Street losses; Nikkei reclaims 60,000, KOSPI up 2% (WSJ, Korea Times)",
+        "sentiment": 1,
+        "why": "North Asian markets held up despite US tech weakness, though JPMorgan cut its Korea target by 42%."
+      },
+      {
+        "headline": "Southeast Asian stocks slip as Fed hike bets weigh; Singapore shares stay in the red on AI woes (The Edge Malaysia, Yahoo Finance)",
+        "sentiment": -1,
+        "why": "Rate-hike fears hit the region's markets, with the STI well below its recent average after a 1.3% drop on Dec 7."
+      }
+    ],
+    "sg_investor_note": "STI and REIT holders face Fed rate-hike risk this week, with the index already well below its recent average, and US tech and chip exposure has taken the biggest hit over the past week. CPF and SSB balances don't move with prices."
+  },
+  "bottom_line": "A Singaporean is not in danger today, but keeps paying for distant conflict: Gulf strikes on LNG and oil tankers keep energy costs high, and IATA expects airfares to rise next year. Portfolios with US tech or STI exposure are under pressure ahead of the Fed, while El Nino, haze and outbreak risks remain at one remove.",
+  "watch_next": [
+    "The Fed's rate decision this week and its effect on Singapore mortgage rates and REITs",
+    "Further strikes on LNG carriers in or beyond Hormuz and any change in Singapore electricity tariffs",
+    "El Nino-driven fires in Sumatra and Kalimantan, the NEA haze probe and Singapore PSI readings",
+    "Whether Standard Chartered restores online banking after the attempted cyberattacks",
+    "Spread of the suspected Nipah outbreak in India or the DRC Ebola outbreak"
+  ]
+}
