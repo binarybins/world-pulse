@@ -1,0 +1,218 @@
+{
+  "regions": [
+    {
+      "region": "singapore",
+      "mood": 0,
+      "mood_word": "steady",
+      "summary": "Local news is a mix of crime, scams and consumer stories: a Chinese CEO charged by the US over Nvidia shipments held a director role at a Singapore firm, four were arrested with over $11 million in cash and crypto seized, and Komala's central kitchen was suspended over pests. The Middle East conflict shows up only indirectly, through IATA figures on longer flight times, while DBS expects Singapore's growth to moderate to 3.5% in 2027.",
+      "top_stories": [
+        {
+          "headline": "Chinese CEO charged by US over illegal Nvidia shipments held director role at Singapore firm; Megaspeed denies authorising him (The Straits Times, Yahoo News Singapore)",
+          "sentiment": -1,
+          "why": "Singapore's role as a chip-trade hub is under US scrutiny for a second day, with local entities named in the case."
+        },
+        {
+          "headline": "4 arrested for alleged money laundering, over $11 million in cash and crypto seized; RWS casino employee suspended (The Straits Times)",
+          "sentiment": -1,
+          "why": "Adds to a run of scam-proceeds cases, including three men charged with turning crypto into casino chips."
+        },
+        {
+          "headline": "Singapore's growth to moderate to 3.5% in 2027 as AI boom continues at slower pace: DBS (The Straits Times)",
+          "sentiment": 0,
+          "why": "A bank forecast of slower but still positive growth, relevant to jobs and wages next year."
+        },
+        {
+          "headline": "Komala's Foods & Services central kitchen suspended over severe pest infestation (CNA, The Straits Times)",
+          "sentiment": -1,
+          "why": "A food safety action by the authorities affecting a well-known local food chain."
+        },
+        {
+          "headline": "Singapore to review regulatory frameworks amid privacy concerns over smart glasses; WhatsApp rolls out Scam Alert (CNA, The Straits Times)",
+          "sentiment": 0,
+          "why": "Everyday tech rules and anti-scam tools that affect ordinary users."
+        }
+      ]
+    },
+    {
+      "region": "world",
+      "mood": -3,
+      "mood_word": "strained",
+      "summary": "The US Federal Reserve raised rates by 25 basis points and signalled more hikes despite Trump's pressure, while Congress races to avoid a shutdown before Friday. The Iran war keeps squeezing energy: Iran shut its public sector over gas shortages and a flu outbreak, and two tankers caught fire east of Hormuz. In Europe, Zelensky said Trump doesn't want Ukraine to win, Russia vowed to take Zaporizhzhia and a Ukrainian strike killed 8 in Taganrog; in Israel, Eisenkot is set to oust Netanyahu.",
+      "top_stories": [
+        {
+          "headline": "Federal Reserve raises rates by 25 basis points and signals more hikes in 2027; Trump accuses Fed of trying to 'kill' the economy (AP, Bloomberg, Al Jazeera)",
+          "sentiment": -1,
+          "why": "Higher US rates ripple into global borrowing costs, including mortgages and REITs in Singapore."
+        },
+        {
+          "headline": "Iran shuts down government and schools over gas shortages and flu outbreak; two oil tankers catch fire east of Hormuz (BBC, NYT, Anadolu)",
+          "sentiment": -2,
+          "why": "The war is now straining Iran's own energy supply, and attacks on Gulf shipping continue."
+        },
+        {
+          "headline": "Zelensky says Trump administration doesn't want Ukraine to win; Rubio backs Trump's aid threats as Russia vows to take Zaporizhzhia (Meduza, Al Jazeera, AP)",
+          "sentiment": -2,
+          "why": "A visible rift between Kyiv and Washington while fighting continues, including a Ukrainian strike that killed 8 in Taganrog."
+        },
+        {
+          "headline": "US House passes stopgap funding bill as government shutdown looms before Friday deadline (Al Jazeera, NPR)",
+          "sentiment": -1,
+          "why": "A shutdown would add uncertainty to the world's largest economy before year-end."
+        },
+        {
+          "headline": "Israel's Eisenkot set to oust Netanyahu after deal with religious party; Knesset votes on new government (Reuters, CCTV)",
+          "sentiment": 0,
+          "why": "A change of Israeli government could shift policy on Gaza and the wider regional war."
+        }
+      ]
+    },
+    {
+      "region": "china",
+      "mood": 0,
+      "mood_word": "mixed",
+      "summary": "Domestic hot lists remain gripped by the killing of chef Jacky Liang and a Chinese woman worker in New York, alongside the execution of a corrupt Nanjing official and the Zhuhai air show; Baidu pins an order signed by Xi as military commission chair. State media (China edition of Google News) features celebrity support for Liang, the air show and claims that Japan's security strategy draft allows nuclear weapons in. Foreign coverage (SCMP) covers EU trade-defence tools, a possible EU-Xi meeting at the G20 in Miami and the US Nvidia smuggling case.",
+      "top_stories": [
+        {
+          "headline": "Outrage over killings of chef Jacky Liang and a Chinese woman worker in New York; celebrities speak out (Baidu, Toutiao, Zhihu, state media, SCMP)",
+          "sentiment": -2,
+          "why": "Dominates all three domestic hot lists and feeds anger about the safety of Chinese people in the US."
+        },
+        {
+          "headline": "Former Nanjing official Yang Youlin executed over 2.2 billion yuan in bribes; CCDI takes down three 'tigers' (Toutiao, Baidu, SCMP)",
+          "sentiment": 0,
+          "why": "A rare death sentence carried out for corruption, presented domestically as a deterrent."
+        },
+        {
+          "headline": "EU unveils trade-war tools including a 'kill switch' as leaders aim to meet Xi at the G20 in Miami (SCMP, Al Jazeera, CNA)",
+          "sentiment": -1,
+          "why": "Europe is arming itself against Chinese trade practices while keeping diplomacy open."
+        },
+        {
+          "headline": "Zhuhai air show shows mass-produced Cloud Shadow strike drones and a new-type submarine model (SCMP, state media, Baidu)",
+          "sentiment": 0,
+          "why": "A showcase of cheap, mass-produced weapons that regional militaries will watch closely."
+        },
+        {
+          "headline": "China, Russia and Mongolia pledge to resist 'external interference'; Chinese sources say Japan's security strategy draft allows nuclear weapons to be brought in (SCMP, state media, Baidu)",
+          "sentiment": -1,
+          "why": "Rising rhetoric between China and Japan raises the temperature in North-East Asia."
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "key": "war",
+      "intensity": 8,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "The Iran war reaches Singapore through energy prices, airfares and shipping costs, not direct danger; IATA says rerouting added 73 million km and 68,600 hours of flying.",
+      "evidence": "Iran shuts public sector over gas shortages; two tankers catch fire east of Hormuz; Russia claims Orikhiv and vows to take Zaporizhzhia; Ukrainian strike kills 8 in Taganrog; Zelensky says Trump doesn't want Ukraine to win; Saudi-led coalition strikes Houthis after Riyadh strike (Al Jazeera)."
+    },
+    {
+      "key": "regional_flashpoint",
+      "intensity": 7,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "South China Sea and North-East Asian tension threatens the sea lanes Singapore's trade relies on, but today it is diplomatic friction and arms displays, not disruption.",
+      "evidence": "International concern over China's water cannon attacks (Inquirer); new Philippine-Vietnam military pact; North Korea fires ballistic missiles; China unveils swarm and strike drones at Zhuhai; Chinese media say Japan's draft strategy allows nuclear weapons in; GIS Reports flags the Strait of Malacca as the next chokepoint."
+    },
+    {
+      "key": "oil_energy",
+      "intensity": 8,
+      "proximity": 4,
+      "trend": "steady",
+      "how_it_reaches_sg": "About 95% of Singapore's power comes from imported gas, so the Gulf energy squeeze keeps electricity and fuel costs high, though oil prices have eased this week.",
+      "evidence": "Iran shuts government to conserve fuel; tankers ablaze east of Hormuz; Brent at 88.13, down 2.9% on the day and 7.6% over 5 days (z -1.7); Morgan Stanley and the EIA cut oil forecasts on a 2027 glut; soaring freight costs wipe out Asian refiners' profits; Europe's energy crisis halts steel mills."
+    },
+    {
+      "key": "food",
+      "intensity": 7,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "Singapore imports over 90% of its food, so an El Nino-driven Asian rice crunch would feed into grocery prices over the coming months.",
+      "evidence": "Asia rice supply crunch fuels inflation as El Nino persists (The Straits Times, The Edge Singapore); famine looms in South Sudan and Yemen; UN says global food prices eased on cheaper sugar and cereal (WSJ); rough rice at 18.26, down 2.2% on the day (z +0.9); Ivory Coast cocoa deliveries down 48%."
+    },
+    {
+      "key": "environment",
+      "intensity": 6,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "El Nino raises fire risk in Sumatra and Kalimantan, the source of Singapore's haze; NEA's transboundary haze probe continues, but air is moderate today.",
+      "evidence": "NEA issues fresh notices to TSH Resources units in haze probe; ST maps Singapore links to Indonesian companies causing haze; haze tops Singapore's Google searches for 2026; ASEAN to discuss haze ahead of summit; record November heat hit one billion people; Singapore PSI 41-52 across regions."
+    },
+    {
+      "key": "migration",
+      "intensity": 4,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "Displacement reaches Singapore through ASEAN diplomacy and neighbours' policies, mainly over the Rohingya and Myanmar, not through arrivals.",
+      "evidence": "Malaysia plans to deport 6,803 refugees to Myanmar (DW via UA.NEWS); Bangladesh heightens security for Rohingya leaders; AfD vows work requirement for asylum seekers; US Supreme Court scrutinises third-country deportations."
+    },
+    {
+      "key": "financial",
+      "intensity": 8,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "Fed hikes and AI-credit worries reach Singapore through bank shares, REITs, mortgage rates and US tech holdings.",
+      "evidence": "Fed hikes 25bp and signals more in 2027; Nvidia credit default swaps up over 290% as S&P weighs a rating cut; Oracle CDS imply about 30% default probability; STI drops 0.7% as banks slip (The Business Times), STI z -1.6; Australian pension funds flag recession risk; Atlas Kitchen and Megaport cyber incidents."
+    },
+    {
+      "key": "pandemic",
+      "intensity": 8,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "Outbreaks reach Singapore through air travel; nothing in today's inputs shows local spread.",
+      "evidence": "Nipah outbreak in southern India kills five, nearly 700 quarantined (Al Jazeera, Reuters, The Straits Times); Iran shuts down public facilities partly over a flu outbreak; Pennsylvania measles cases at 1,864; bird flu rising in Europe including Ireland; chikungunya advisory in Costa Rica."
+    },
+    {
+      "key": "shipping",
+      "intensity": 8,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "As a top bunkering and transshipment port, Singapore feels higher freight, insurance and fuel costs when Gulf tankers are attacked and containers back up.",
+      "evidence": "More vessels attacked around Hormuz and two tankers ablaze; Covid-era container congestion as global trade surges (TradeWinds); soaring freight costs hit Asian refiners; Strait of Malacca flagged as the next chokepoint; Red Sea undersea cable risk. Singapore-linked shipping feed failed today (HTTP 429)."
+    }
+  ],
+  "markets": {
+    "mood": -1,
+    "mood_word": "wary",
+    "summary": "The Fed raised rates by 25 basis points and signalled more hikes in 2027, and the S&P 500 ended flat after a volatile session while chips jumped 3.3% on Broadcom's strong AI guidance. Asian markets fell ahead of the decision, and Singapore shares lost 0.7% as banks slipped, with AEM down nearly 14% after a downgrade. Brent fell to 88.13 and gold rose 1.6%.",
+    "top_stories": [
+      {
+        "headline": "Fed hikes 25bp and flags more increases; US stocks end near flat after rollercoaster (AP, AFP, WSJ)",
+        "sentiment": -1,
+        "why": "Confirms a higher-for-longer rate path, which weighs on rate-sensitive assets worldwide."
+      },
+      {
+        "headline": "Broadcom beats earnings as AI chip sales soar 245%; chip index up 3.3% (CNBC)",
+        "sentiment": 1,
+        "why": "Strong AI demand lifted semiconductors after last week's heavy losses."
+      },
+      {
+        "headline": "Nvidia cuts Jensen Huang's salary to $1, discloses broader probes and lawsuits tied to Megaspeed; its CDS jump (NBC, Google Trends GB, PrimeXBT)",
+        "sentiment": -1,
+        "why": "Legal and credit risk around the biggest AI stock keeps the trade fragile."
+      },
+      {
+        "headline": "Singapore shares fall as banks slip further; STI drops 0.7%; AEM falls nearly 14% after Jefferies downgrade (The Business Times, The Straits Times)",
+        "sentiment": -1,
+        "why": "Local banks and a key tech stock dragged the STI, already well below its recent average."
+      },
+      {
+        "headline": "Asian stocks fall ahead of Fed; Citi cuts Kospi target 25%, Nikkei drops on China AI chip concerns (WSJ, Bloomberg, BigGo Finance)",
+        "sentiment": -1,
+        "why": "Regional markets lost ground on rate and chip worries despite Wall Street's tech rebound."
+      }
+    ],
+    "sg_investor_note": "STI, bank and REIT holders face a Fed that is still hiking, with the STI well below its recent average, while US tech exposure swings on AI news and Nvidia's legal issues. CPF and SSB balances don't move with prices."
+  },
+  "bottom_line": "A Singaporean is not in danger today, but distant pressures keep reaching household budgets: the Gulf energy squeeze and shipping attacks keep fuel and freight costs high even as oil prices ease, and the Fed's hike points to higher borrowing costs. El Nino rice and haze risks, and the Nipah outbreak in India, stay one step removed.",
+  "watch_next": [
+    "Whether the Fed's signalled 2027 hikes push up Singapore mortgage rates and weigh further on REITs and banks",
+    "Further attacks on tankers around Hormuz and any change in Singapore electricity tariffs",
+    "Asian rice prices under El Nino and any effect on Singapore food prices",
+    "NEA haze probe actions, ASEAN haze talks and Singapore PSI readings",
+    "Spread of the Nipah outbreak in India beyond the quarantine zone"
+  ]
+}
