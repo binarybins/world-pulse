@@ -1,0 +1,75 @@
+{
+ "regions": [
+  {
+   "region": "singapore",
+   "mood": -1,
+   "mood_word": "uneasy",
+   "summary": "A cyberattack on Changi Airport Group exposed passport data of 1.7 million passengers, on top of breaches at Atlas Kitchen (340,000 diners) and James Cook University's Singapore campus, and two teenagers drowned off Sentosa. Against that, HDB will launch 20,000 BTO flats in 2027 including a record 7,400 two-room flexi units, and NEA's haze probe now covers Bumitama Agri and Golden Agri. The Straits Times warns the Fed's latest hike may raise Singapore loan repayments while helping savers.",
+   "top_stories": [
+    {"headline": "Passport data of 1.7 million passengers exposed in cyberattack on Changi Airport Group (Reuters, ST)", "sentiment": -2, "why": "A large breach of travel identity data at a core national asset, though CAG says no critical airport systems were affected."},
+    {"headline": "20,000 BTO flats to be launched in 2027, including a record 7,400 two-room flexi units for singles and seniors (ST)", "sentiment": 1, "why": "Steady public housing supply, with 3,800 flats on waits of under three years."},
+    {"headline": "NEA probing palm oil producers Bumitama Agri and Golden Agri over possible haze-related offences (CNA, ST)", "sentiment": 0, "why": "Singapore is using its transboundary haze law after a year in which 'haze' topped local Google searches."},
+    {"headline": "Singapore borrowers could face higher loan repayments after the US rate hike; savers stand to gain (ST)", "sentiment": -1, "why": "The Fed's hike to 4-4.25% and signalled 2027 hikes feed through to local mortgage and deposit rates."},
+    {"headline": "Two teenage boys die after getting into difficulty in waters off Sentosa's Tanjong Beach (CNA, ST)", "sentiment": -1, "why": "A local tragedy; a third teen was rescued and taken to hospital."}
+   ]
+  },
+  {
+   "region": "world",
+   "mood": -3,
+   "mood_word": "turbulent",
+   "summary": "Gadi Eisenkot won a 58-50 Knesset vote and was sworn in as Israel's prime minister, ending Netanyahu's rule, while Hamas urges pressure on the new government over the Gaza ceasefire. Putin used his year-end news conference to stick to his Ukraine war aims and boast of Russia's nuclear arsenal as ballistic missiles hit Kyiv, and the US House demanded an end to the Iran war. Wall Street fell about 3% as hot inflation data and the Fed's hike fed AI and rate fears.",
+   "top_stories": [
+    {"headline": "Gadi Eisenkot ousts Netanyahu and is sworn in as Israel's prime minister (NBC, CNA, Al Jazeera)", "sentiment": 1, "why": "The biggest change in Israeli leadership in years, with Hamas already pressing the new government on the Gaza ceasefire."},
+    {"headline": "Putin sticks to Ukraine war demands and touts nuclear arsenal as Russian missiles hit Kyiv infrastructure (AP, Reuters, Kyiv Independent)", "sentiment": -2, "why": "No end date for the war, with Putin targeting full control of Donetsk by spring per Al Jazeera."},
+    {"headline": "US House demands an end to the Iran war in a fresh rebuke to Trump, as shutdown deadline nears (Yahoo News Singapore, Reuters)", "sentiment": -1, "why": "Congressional pressure on the Iran war is rising, though Democrats relented on defunding it in shutdown talks."},
+    {"headline": "Wall Street tumbles about 3% as CPI data and Fed hike cement rate-hike bets and AI fears hit tech (WSJ, ST, NBC)", "sentiment": -2, "why": "A US$1 trillion selloff that sets the tone for Asian markets."},
+    {"headline": "Critical Microsoft Windows flaw under mass exploitation, Britain warns (Ars Technica, ST)", "sentiment": -1, "why": "An actively exploited flaw adds to a run of large data breaches, from Changi to Tesco's supplier in the UK."}
+   ]
+  },
+  {
+   "region": "china",
+   "mood": 0,
+   "mood_word": "steadying",
+   "summary": "The Central Economic Work Conference is pinned on Baidu, and the hot lists track its signals: higher pensions in 2027, more trade-in subsidies, policies to raise household income, rate and reserve-ratio cuts and a stance on births. The killing of chef Jacky Liang in New York still dominates Zhihu and Toutiao, with state media and Al Jazeera reporting Trump called Xi about it. Foreign coverage (SCMP) reports Trump will extend the trade truce before meeting Xi in Miami, while the EU readies a trade 'kill-switch' and the US House passed a Chinese connected-car ban.",
+   "top_stories": [
+    {"headline": "Central Economic Work Conference sets 2027 agenda: higher pensions, continued trade-in subsidies, rate and RRR cuts, income growth (People's Daily, Baidu pinned, Toutiao)", "sentiment": 1, "why": "Official messaging signals support for household income and consumption next year."},
+    {"headline": "Trump says the US will extend the China trade truce before his G20 meeting with Xi in Miami (SCMP)", "sentiment": 1, "why": "Lowers the near-term risk of renewed US-China tariff escalation, though a military crisis-communication deal is unlikely to be ready."},
+    {"headline": "Trump calls Xi over the New York murder of chef Jacky Liang; Chinese platforms drop rapper Azealia Banks over her comments (VOA, Al Jazeera, SCMP, Zhihu)", "sentiment": -1, "why": "The case remains the top domestic emotional story and now touches leader-level diplomacy."},
+    {"headline": "EU unveils 'kill-switch' trade defences against Chinese imports as European ministers visit Beijing (SCMP, CNA)", "sentiment": -1, "why": "Europe is hardening trade defences even as it courts Beijing ahead of the G20."},
+    {"headline": "US House passes ban on Chinese-linked connected vehicles; MOFCOM objects to China clauses in the 2027 NDAA (SCMP, Xinhua)", "sentiment": -1, "why": "US tech decoupling keeps advancing in Congress despite the trade truce."}
+   ]
+  }
+ ],
+ "themes": [
+  {"key": "war", "intensity": 8, "proximity": 3, "trend": "steady", "how_it_reaches_sg": "The Iran and Ukraine wars reach Singapore through fuel and freight costs, rerouted flights and market risk appetite.", "evidence": "US House demands end to Iran war; CENTCOM note on Iran war planning (Al Jazeera); Putin sticks to Ukraine war aims and Russian missiles hit Kyiv; IATA says Mid-East conflict added 73 million km to flights; ESG loans in South-east Asia down 36.1% in Q3 amid the Iran war."},
+  {"key": "regional_flashpoint", "intensity": 7, "proximity": 2, "trend": "steady", "how_it_reaches_sg": "Tension in the Taiwan Strait, South China Sea or Korean peninsula would threaten the sea lanes and trade that Singapore depends on.", "evidence": "China shows mass-producible strike drones and an autonomous platoon at the Zhuhai air show; US Army moves its Typhon missile battalion to Pacific command; People's Daily reports Japan deploying long-range missiles in Hokkaido; SCMP says a US-China crisis-communication deal is unlikely in Miami; Papuans protest for an independence referendum in Indonesia."},
+  {"key": "oil_energy", "intensity": 8, "proximity": 4, "trend": "easing", "how_it_reaches_sg": "About 95% of Singapore's power comes from imported gas, so Gulf supply risk keeps electricity and fuel costs high, though oil prices are drifting lower.", "evidence": "Iran says it downed a US drone over Qeshm Island; US pushes shipowners to transit Hormuz despite Iranian attacks; Brent jumps after an attack on South Pars, yet closes at 89.59, down 3.6% over 5 days (z -1.5); Goldman lowers oil forecasts on a deal to reopen Hormuz; Merz says the EU will stop importing Russian oil and gas."},
+  {"key": "food", "intensity": 7, "proximity": 3, "trend": "steady", "how_it_reaches_sg": "Singapore imports over 90% of its food, so higher Asian rice prices and Hormuz-driven freight costs pass into grocery bills.", "evidence": "UN says Hormuz disruptions drive up food costs; India rice export rates at a 20-month high and rough rice z +1.1; 'Asia rice crunch fuels inflation, with El Nino still a threat'; FAO vegetable oil index up 20% year-on-year; eight areas of South Sudan at risk of famine."},
+  {"key": "environment", "intensity": 6, "proximity": 3, "trend": "steady", "how_it_reaches_sg": "El Nino dryness raises the risk of Sumatra and Kalimantan fires and transboundary haze, and threatens regional harvests.", "evidence": "NOAA sees strong-to-very-strong El Nino through Jan-March; Indonesia wildfires burned 3.5 million hectares in 11 months; NEA probes Bumitama Agri and Golden Agri; haze law amendments due at next Parliament sitting; PSI 33-47 across Singapore today."},
+  {"key": "migration", "intensity": 4, "proximity": 2, "trend": "steady", "how_it_reaches_sg": "Displacement reaches Singapore mainly through regional instability and sea routes, not arrivals; the nearest signal is unrest in Papua.", "evidence": "Global migration feed failed today (429), so this rests on other feeds: Gaza storms flood tents of displaced families; UK visa ban on Eritreans; US ends TPS for Lebanese; Somalia fighting around Baidoa displaces people; Papuans protest for a referendum (Al Jazeera)."},
+  {"key": "financial", "intensity": 8, "proximity": 3, "trend": "rising", "how_it_reaches_sg": "Fed hikes lift Singapore loan rates and weigh on REITs and banks, and a US tech selloff hits the regional and US equities Singaporeans hold.", "evidence": "Global financial feed failed today (429). Fed raised rates to 4-4.25% and flagged more 2027 hikes; S&P 500 -2.9%, Nasdaq -3.0%, semiconductors -4.7% (5d -12.1%), VIX +26.5% to 26.23; USD/SGD z +2.4; Vista Land faces default contagion risk; ST says Singapore borrowers face higher repayments."},
+  {"key": "pandemic", "intensity": 8, "proximity": 2, "trend": "steady", "how_it_reaches_sg": "Travel links to India and Africa could carry Nipah or Ebola cases, which would mean health advisories and border screening.", "evidence": "Nipah death toll in southern India rises to five and Hong Kong steps up airport checks for travellers from India; WHO calls for a truce to contain the Congo Ebola outbreak; Iran shuts the country for a day over a major flu outbreak; US measles spreading."},
+  {"key": "shipping", "intensity": 8, "proximity": 3, "trend": "steady", "how_it_reaches_sg": "As a top transshipment and bunkering port, Singapore feels congestion and chokepoint risks through freight costs and port volumes.", "evidence": "Global port congestion near pandemic levels and Covid-era container congestion as trade surges; tanker owners wary of transfers outside Hormuz; Filipino seafarers refuse a dangerous route; Taiwan Strait called shipping's next tinderbox; El Nino clouds the Panama Canal outlook for 2027."}
+ ],
+ "markets": {
+  "mood": -3,
+  "mood_word": "rattled",
+  "summary": "Wall Street fell about 3% after November CPI data and the Fed's hike to 4-4.25% cemented expectations of more hikes, with AI fears driving a 4.7% drop in chip stocks as Nvidia neared a 2026 low and the VIX jumped 26.5%. Asian markets had rallied on Dec 10 (KOSPI +1.7%, STI +0.06%) before the US rout, so Singapore and the region open into a weaker lead. The US dollar strengthened, with USD/SGD at 1.30 (z +2.4).",
+  "top_stories": [
+   {"headline": "Wall St tumbles about 3% as AI fears jolt tech and more rate hikes are seen; Dow drops about 1,595 points (ST, WSJ, CNBC)", "sentiment": -2, "why": "Hot inflation data cemented rate-hike bets, wiping US$1 trillion off US stocks."},
+   {"headline": "Fed raises rates to 4-4.25% and signals more hikes in 2027; Trump calls the policy 'insane' (ST, Yahoo Finance)", "sentiment": -2, "why": "Higher-for-longer US rates pressure equities, REITs and borrowers worldwide."},
+   {"headline": "Nvidia nears a 2026 low as Jensen Huang faces Congress over chip diversion to China; Nscale halts an Anthropic data centre (SCMP, Reuters)", "sentiment": -2, "why": "Political and funding risks are hitting the AI trade that led markets."},
+   {"headline": "STI inches up 0.06% and Asian markets stage a relief rally after the Fed hike; KOSPI +1.71% (Business Times, Businesskorea)", "sentiment": 1, "why": "Asia read the Fed as less hawkish on Dec 10, before the US selloff."},
+   {"headline": "SIA shares close 6.5% higher in a comeback; Sea to build a S$1.2 billion AI data centre on Jurong Island (ST)", "sentiment": 1, "why": "Bright spots for Singapore stocks amid regional rate worries."}
+  ],
+  "sg_investor_note": "STI stocks and REITs face rate pressure from the Fed's signalled hikes, and holders of US tech and semiconductor funds took a sharp hit this week (chips -12.1% over 5 days). Savers may see better deposit rates, while CPF and SSB balances don't move with prices."
+ },
+ "bottom_line": "A Singaporean is not in danger today, but the effects are nearer home: a data breach exposed 1.7 million Changi passengers' passport details, and the Fed's hike and the Wall Street rout point to higher loan repayments and weaker investments. Gulf energy and shipping strain keep fuel, freight and food costs elevated even as oil eases, while El Nino haze and rice risks and the Nipah outbreak in India stay one step removed.",
+ "watch_next": [
+  "Changi Airport Group's breach findings and any wider exposure of travellers' passport data",
+  "Asian and Singapore market response to the US tech selloff, and local mortgage rate moves after the Fed hike",
+  "Whether a deal to reopen the Strait of Hormuz holds and Brent keeps falling",
+  "Trump-Xi meeting at the G20 in Miami and the trade truce extension",
+  "Nipah spread in India and any Singapore health advisory or border screening"
+ ]
+}
