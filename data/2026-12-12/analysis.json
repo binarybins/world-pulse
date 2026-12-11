@@ -1,0 +1,75 @@
+{
+ "regions": [
+  {
+   "region": "singapore",
+   "mood": -1,
+   "mood_word": "uneasy",
+   "summary": "Local coverage is weighed down by fallout from the Changi Airport Group data breach (1.7 million passengers affected, per ST), a CPF scam that cost one victim S$410,000, two teenagers dying off Sentosa, and DBS, UOB and OCBC shares sliding after the US Fed hike. Offsetting this, enhanced childcare leave is confirmed (mandatory from Jan 2028), Punggol Digital District opened at over 70% occupancy, and Sea plans a $1.2 billion data centre on Jurong Island. NEA is still pressing companies under the haze law, but PSI readings are good (37-47).",
+   "top_stories": [
+    {"headline": "Changi Airport Group data breach: how to check if your passport details are exposed", "sentiment": -2, "why": "ST says 1.7 million passengers are affected, and it adds to a run of cyberattacks in Singapore, including 340,000 diners exposed at restaurant platform Atlas."},
+    {"headline": "Banks under pressure: DBS, UOB and OCBC shares slide after US Fed rate hike", "sentiment": -1, "why": "The three local banks are core holdings for many Singaporeans, and 'dbs uob ocbc shares falling' is trending in SG searches as the STI fell 2.7%."},
+    {"headline": "Enhanced childcare leave mandatory from Jan 2028; Public Service from July 2027", "sentiment": 1, "why": "Working parents with children aged 12 and below get up to 12 days of paid leave, with the government covering the cost, though CNA reports some parents are dismayed by the 2028 start."},
+    {"headline": "CPF Board and police warn of scams targeting CPF savings after S$410,000 loss", "sentiment": -1, "why": "Scammers impersonating Chinese officials got a victim to give up PR status and withdraw CPF savings, and the story is among the top SG searches (10,000+)."},
+    {"headline": "NEA issues fresh notices to 10 Singapore-based companies under haze law; Bumitama Agri under investigation", "sentiment": 0, "why": "Enforcement of the transboundary haze law is escalating, with Bumitama given until Dec 18 to submit outstanding materials."}
+   ]
+  },
+  {
+   "region": "world",
+   "mood": -3,
+   "mood_word": "violent",
+   "summary": "Violence dominates: a shooting at a Milwaukee Islamic centre with reported fatalities, a car bomb in Kyiv killing senior military officers, and a Russian strike on a bus in Zaporizhzhia that Al Jazeera reports killed 20. Peace signals run alongside them: Trump says Putin agreed to holiday ceasefires in Ukraine, Al Jazeera reports Zelenskyy also backs the idea, and the change of Israeli government under Eisenkot plus a House vote to curb the Iran war pushed oil to its lowest since August. Cyberattacks remain a cross-cutting theme, from Maryland's state of emergency to a passport data leak across six countries.",
+   "top_stories": [
+    {"headline": "Putin agrees to holiday ceasefires in Ukraine, Trump says; Zelenskyy supportive", "sentiment": 1, "why": "This is the first concrete pause in the war in the inputs, though Kushner says 'considerable' work remains to end it."},
+    {"headline": "Car bomb kills three senior military officers in Kyiv; Russian strike on Zaporizhzhia bus kills 20", "sentiment": -2, "why": "Both attacks came as the ceasefire was being discussed, which shows how fragile it is."},
+    {"headline": "Oil falls to lowest since August on US-Iran peace hopes, House vote to curb Iran war and Netanyahu's departure", "sentiment": 1, "why": "Brent fell 8.3% in a day to $82.74, the biggest relief for energy importers in weeks."},
+    {"headline": "Milwaukee mosque shooting leaves reported fatalities", "sentiment": -2, "why": "AP via Al Jazeera reports two dead at the Islamic Dawah Center, adding to a week of hate-violence stories in the US."},
+    {"headline": "Maryland declares emergency over cyberattacks; passport data leak hits millions across six countries", "sentiment": -1, "why": "AI-linked cyberattacks are now disrupting public services and identity systems in several countries at once."}
+   ]
+  },
+  {
+   "region": "china",
+   "mood": 0,
+   "mood_word": "steady",
+   "summary": "In the official lens (China edition of Google News, Baidu pinned item), the messaging centres on Xi's trip to the Miami G20 (Dec 13-16), the Central Economic Work Conference, and a record 2026 grain harvest, plus anti-corruption cases against Hubei's former governor Wang Xiaodong. On the domestic hot lists, users focus on the killing of chef Jacky Liang in New York and Beijing's response, Netanyahu's fall, cold snaps and heating failures in Shandong, and everyday stories. Foreign coverage (SCMP) is mixed: Zhuhai air-show military displays and US warnings about China's arsenal, set against a US poll favouring engagement and Trump calling Xi about the Liang case.",
+   "top_stories": [
+    {"headline": "Xi to attend Miami G20 on Dec 13-16 and meet Trump for the fourth time this year", "sentiment": 1, "why": "Official media and SCMP both frame it as a chance to extend the trade truce, though SCMP sources say a military crisis-communication deal is unlikely to be ready."},
+    {"headline": "Central Economic Work Conference: rate cuts reaffirmed, focus on consumption and stabilising property", "sentiment": 1, "why": "This is the official narrative on 2027 economic policy, and Zhihu users are discussing the pension increases and rate cuts it promises."},
+    {"headline": "Jacky Liang killing in New York: Trump calls Xi, Chinese social media anger grows", "sentiment": -1, "why": "This story appears across Baidu, Zhihu and SCMP, and it turns violence against Chinese people abroad into a diplomatic issue."},
+    {"headline": "Over 100,000 residents in Shandong's Yanggu county left without heating for 20+ days in a cold snap", "sentiment": -1, "why": "Reported by CCTV and SCMP and discussed on Zhihu, it is a rare domestic governance failure that made the hot lists."},
+    {"headline": "Zhuhai air show: CASIC markets a full coastal-defence 'kill chain' and hardened jet shelters", "sentiment": -1, "why": "Foreign coverage (SCMP, Taipei Times) reads the show as a signal of growing military reach, which matters for South China Sea balance."}
+   ]
+  }
+ ],
+ "themes": [
+  {"key": "war", "intensity": 8, "proximity": 3, "trend": "steady", "how_it_reaches_sg": "Through oil and LNG prices from the Iran war, and through markets and supply chains, not direct conflict.", "evidence": "Putin and Zelenskyy reportedly back holiday ceasefires, but a Kyiv car bomb killed senior officers and a Russian strike killed 20 on a bus in Zaporizhzhia; the US Congress is still fighting over Iran war funding; Iran says it seized a US underwater drone in Hormuz."},
+  {"key": "regional_flashpoint", "intensity": 7, "proximity": 2, "trend": "steady", "how_it_reaches_sg": "South China Sea and Taiwan Strait tension would threaten the sea lanes and trade that Singapore depends on; today it shows only in sentiment and defence spending.", "evidence": "Zhuhai air show displays of coastal-defence systems; US warns China's arsenal challenges regional stability; US-Philippine-Japan naval sails in the South China Sea; Japan raising defence spending to 3% of GDP; a US-China crisis-communication MOU unlikely at Miami (SCMP)."},
+  {"key": "oil_energy", "intensity": 7, "proximity": 4, "trend": "easing", "how_it_reaches_sg": "About 95% of Singapore's electricity comes from imported gas, and pump and tariff prices follow crude and LNG with a lag, so lower oil should flow through to costs.", "evidence": "Brent fell 8.3% in a day to $82.74 (z -2.3), lowest since August, on Iran peace hopes and Netanyahu's departure; but Iranian attacks still disrupt the Hormuz VLCC shuttle, and Invezz says the supply crisis is far from over."},
+  {"key": "food", "intensity": 7, "proximity": 3, "trend": "steady", "how_it_reaches_sg": "Singapore imports over 90% of its food, so higher rice prices and El Nino crop losses show up in import costs.", "evidence": "India rice export rates at a 20-month high; El Nino crop warnings (rice output forecast down 2.5%); famine risk in South Sudan (8.7 million facing acute hunger), Sudan and Yemen's Taiz; rough rice z +1.1."},
+  {"key": "environment", "intensity": 6, "proximity": 3, "trend": "steady", "how_it_reaches_sg": "Through transboundary haze from Indonesian plantations, flash floods from thundery showers, and El Nino heat and dryness.", "evidence": "NEA issues fresh haze-law notices to 10 Singapore-based companies and is investigating Bumitama Agri; flash-flood warning for western and central Singapore; record El Nino coverage; PSI is currently good at 37-47."},
+  {"key": "migration", "intensity": 4, "proximity": 2, "trend": "steady", "how_it_reaches_sg": "Through regional instability: Rohingya flows and Myanmar's place in ASEAN, not arrivals in Singapore.", "evidence": "CNA: Myanmar threatens to leave ASEAN after the Rohingya genocide ruling; UN warns millions of displaced people face winter cold as aid is cut; Malaysian employers call for refugees to be allowed to work."},
+  {"key": "financial", "intensity": 8, "proximity": 3, "trend": "steady", "how_it_reaches_sg": "Through the STI and bank shares, and through higher mortgage and loan repayments after the US rate hike (savers gain on deposits).", "evidence": "STI fell 2.7% below 4,800 on Dec 11 and local bank shares slid; ST says Singapore borrowers face higher repayments; Oracle and CoreWeave credit-default swaps at records; Musk warns of a data-centre debt crisis; Ackman calls the Fed hike a recession-size mistake; US stocks rebounded partly on Friday."},
+  {"key": "pandemic", "intensity": 8, "proximity": 2, "trend": "steady", "how_it_reaches_sg": "Through imported cases and travel advisories; Singapore's own case levels are low in the inputs.", "evidence": "Ebola in Congo tops 13,000 confirmed cases; India quarantines 400+ people over Nipah; US measles passes 7,000-7,800 cases; H5 bird flu found at an LA live-bird market; Lianhe Zaobao says Singapore COVID cases remain low."},
+  {"key": "shipping", "intensity": 8, "proximity": 3, "trend": "steady", "how_it_reaches_sg": "As a top transshipment and bunkering hub, Singapore feels Hormuz and Red Sea disruption through freight costs, rerouting and fuel-oil flows.", "evidence": "Iranian attacks disrupt the Hormuz VLCC shuttle; the US military is meeting shipowners to increase transits; Houthis threaten Jeddah port; Qatar resumes occasional Red Sea LNG transits; Singapore fuel-oil stocks up 7%; high freight rates keep bulk carriers from scrapping."}
+ ],
+ "markets": {
+  "mood": -2,
+  "mood_word": "shaky",
+  "summary": "Asia took the hit from Wall Street's AI-led rout and the Fed's signal of two more hikes: the STI fell 2.7% below 4,800 on Dec 11, the Nikkei 3.8% and the Kospi 5.4%, with local banks sliding. US stocks then partly rebounded as oil dropped 8.3%, chips rose 4.2% (Broadcom up nearly 9%) and the Nasdaq gained 1.1%, but the S&P 500 still lost 3.2% for the week. Credit stress around AI infrastructure (Oracle and CoreWeave CDS) remains the worry in the background.",
+  "top_stories": [
+   {"headline": "Regional rout: STI down 2.7%, Nikkei down 3.8%, Kospi down 5.4% on AI fears and further US rate hikes", "sentiment": -2, "why": "Singapore's index fell below 4,800 as worries about AI credit and a higher-for-longer Fed spread to Asia."},
+   {"headline": "Nasdaq and S&P 500 end higher as tech selling pauses and oil falls; Dow slips", "sentiment": 1, "why": "Semiconductors rose 4.2% and the US 10-year yield eased to 4.88%, a partial relief after a bruising week."},
+   {"headline": "Brent slumps 8.3% to lowest since August on Iran peace hopes", "sentiment": 1, "why": "Lower energy costs ease inflation pressure, though energy stocks fell."},
+   {"headline": "DBS, UOB and OCBC shares slide after the Fed hike", "sentiment": -1, "why": "The banks are the STI's heavyweights, so their slide drives the index and many dividend portfolios."},
+   {"headline": "Temasek's Mapletree reportedly files for Singapore IPO", "sentiment": 1, "why": "A potential large SGX listing as early as Q1 drew strong local search interest."}
+  ],
+  "sg_investor_note": "STI and bank-heavy portfolios took a sharp drop this week, and Asian tech and US AI names are swinging hard on credit and rate fears, while higher rates help deposit and fixed-deposit savers and raise floating mortgage costs. CPF and SSB balances don't move with these prices."
+ },
+ "bottom_line": "A Singaporean's most direct exposure today is financial: the STI and bank shares fell sharply after the US rate hike, and borrowers face higher repayments. Energy pressure eased as oil fell to its lowest since August on Iran peace hopes, though Hormuz is not yet calm. Cyber incidents such as the Changi Airport Group breach and CPF scams are the most personal risks in the local news.",
+ "watch_next": [
+  "Whether Brent holds near $80-85 or Hormuz attacks reverse the drop, which would affect electricity tariffs and fuel prices",
+  "The Trump-Xi meeting at the Miami G20 (Dec 13-16), for the trade truce and chip controls",
+  "Whether the STI and local bank shares stabilise or extend losses on further Fed hikes",
+  "Whether the Ukraine holiday ceasefires actually begin over New Year and Orthodox Christmas",
+  "NEA's haze-law cases, including Bumitama's Dec 18 deadline"
+ ]
+}
