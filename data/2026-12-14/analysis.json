@@ -1,0 +1,75 @@
+{
+ "regions": [
+  {
+   "region": "singapore",
+   "mood": -1,
+   "mood_word": "uneasy",
+   "summary": "Cyber risk stays at the top: the shared membership database of Sgcarmart and MyCarForum was breached, which ST calls the latest in a wave of breaches since October, with cyberdefenders cancelling year-end leave. Weekend tragedies add to the tone: two teenage boys died off Sentosa's Tanjong Beach and a cyclist died after an accident with a rubbish truck in Woodlands, and an SIA flight from Amsterdam was diverted to Istanbul after cabin smoke. On the steadier side, PM Wong is in the US for the Miami G20 (Dec 13-16), new recreation spaces for migrant workers opened, and PSI readings are good (28-43).",
+   "top_stories": [
+    {"headline": "Sgcarmart and MyCarForum shared membership database compromised in cyber breach", "sentiment": -2, "why": "ST says it is the latest in a run of breaches since October, and AI-fuelled attacks have Singapore's cyberdefenders cancelling year-end leave."},
+    {"headline": "Two teenage boys die after getting into difficulty in waters off Sentosa's Tanjong Beach", "sentiment": -2, "why": "A double drowning at a popular public beach is a prominent local tragedy."},
+    {"headline": "PM Wong visits the US from Dec 13 to 16 for the Miami G20 summit", "sentiment": 1, "why": "Singapore has a seat at a summit where US-China trade, energy and AI are on the agenda, all central to its trade-dependent economy."},
+    {"headline": "SIA flight SQ323 from Amsterdam diverted to Istanbul after cabin smoke", "sentiment": -1, "why": "Singapore Airlines is investigating the cause; no injuries are reported in the headlines."},
+    {"headline": "52 Singaporeans barred from leaving Vietnam over outstanding tax obligations", "sentiment": -1, "why": "The travel bans directly affect Singaporeans doing business in Vietnam (ST)."}
+   ]
+  },
+  {
+   "region": "world",
+   "mood": -3,
+   "mood_word": "tense",
+   "summary": "The Gulf flared again: Iran says five tankers hit naval mines in the Strait of Hormuz, with some on fire per Iranian media, though the US denies any ships were hit, while Axios reports Trump will meet Israel's new PM Eisenkot as he weighs Iran strikes. The Serbian explosives-plant blast death toll rose to 14, and Fortune warns it leaves US and European military supply chains vulnerable. Leaders are gathering for the Trump-hosted Miami G20, with Putin joining by video and Vance declaring 'the era of globalism is over' (SCMP); Gaza strikes continue despite the ceasefire and drew condemnation from eight Arab and Islamic states.",
+   "top_stories": [
+    {"headline": "Iran says five tankers hit naval mines in Strait of Hormuz; US denies any ships hit", "sentiment": -2, "why": "Contested mine claims in the world's key oil chokepoint, covered by Reuters, ST, CNA and Iranian media, keep supply risk alive."},
+    {"headline": "Trump to meet Israel's Eisenkot at Mar-a-Lago as he weighs Iran strikes", "sentiment": -1, "why": "Axios frames the meeting around possible new strikes on Iran, which would escalate the war."},
+    {"headline": "Serbian explosives plant death toll rises to 14; Western military supply chains exposed", "sentiment": -2, "why": "It is a large industrial disaster, and Fortune says it leaves US and European munitions supply vulnerable."},
+    {"headline": "World leaders arrive for Trump-hosted G20 in Miami; Putin to join by video, Vance says globalism is over", "sentiment": 0, "why": "The summit sets the tone for trade and energy policy, though companies tell SCMP a US-China breakthrough is unlikely."},
+    {"headline": "Israeli strikes in Gaza kill three including a girl; eight Arab and Islamic states condemn", "sentiment": -1, "why": "Al Jazeera, Xinhua and Al Arabiya report continued strikes despite a year-old ceasefire, even as the new Israeli government seeks a reset with the West (NBC)."}
+   ]
+  },
+  {
+   "region": "china",
+   "mood": 0,
+   "mood_word": "steady",
+   "summary": "The official lens (Baidu pinned item, China edition of Google News) centres on Xi's arrival in Miami for the G20 and 'Chinese solutions' from APEC to G20, alongside the Nanjing Massacre memorial and its warning about Japanese militarism. Domestic hot lists add a harsh winter storm (heavy snow in eight provinces, freezing rain, Yangtze Delta train suspensions, Hubei school closures), a magnitude 5.8 quake in Huining, Gansu, and Sun Yingsha's WTT title. Foreign coverage (SCMP) expects no trade breakthrough at the fourth Xi-Trump meeting, with the trade truce expiring next month, and details Zhuhai air-show weaponry and Taiwan quadrupling its US advisory budget.",
+   "top_stories": [
+    {"headline": "Xi lands in Miami for G20 and his fourth meeting with Trump this year", "sentiment": 1, "why": "State media present it as China shaping global governance, while SCMP says the fragile trade truce expiring next month is the real test."},
+    {"headline": "Winter storm brings heavy snow and freezing rain to central and western China; Yangtze Delta trains suspended", "sentiment": -1, "why": "The National Meteorological Center issued four warnings, and Hubei cities are closing schools, per ThePaper and regional media."},
+    {"headline": "Magnitude 5.8 earthquake strikes Huining, Gansu", "sentiment": -1, "why": "It trends on Baidu; the hot list gives no casualty details."},
+    {"headline": "Nanjing Massacre memorial: vice-premier warns of the 'lingering poison of Japanese militarism'", "sentiment": -1, "why": "SCMP and the hot lists show the anniversary sharpening China-Japan friction."},
+    {"headline": "Taiwan quadruples US military advisory budget as China shows off drones and carriers", "sentiment": -1, "why": "SCMP's coverage of Taiwan's deeper US ties and Zhuhai's CH-9 drone points to growing cross-strait military competition."}
+   ]
+  }
+ ],
+ "themes": [
+  {"key": "war", "intensity": 8, "proximity": 3, "trend": "steady", "how_it_reaches_sg": "Through oil and LNG prices from the Iran war and Hormuz attacks, and through markets and supply chains, not direct conflict.", "evidence": "Trump weighs Iran strikes ahead of a Mar-a-Lago meeting with Eisenkot (Axios); Iran claims mine hits on five tankers; Gaza strikes continue and draw condemnation from eight states; Putin says the Sarmat missile is in active service; WSJ: 'Europe is on the brink of war'."},
+  {"key": "regional_flashpoint", "intensity": 7, "proximity": 2, "trend": "steady", "how_it_reaches_sg": "South China Sea and Taiwan Strait tension would threaten the sea lanes and trade Singapore depends on; today it shows only in sentiment and military signalling.", "evidence": "China Coast Guard fleet held a Nanjing memorial off Scarborough Shoal (Zaobao); Taiwan quadruples its US advisory budget; Zhuhai air show's CH-9 drone, Type 076 drone carrier and Fujian's third catapult (SCMP); Maritime Executive on China-Russia cooperation stretching Japan's defences."},
+  {"key": "oil_energy", "intensity": 7, "proximity": 4, "trend": "steady", "how_it_reaches_sg": "About 95% of Singapore's electricity comes from imported gas, and pump and tariff prices follow crude and LNG with a lag.", "evidence": "Brent at $83.04 on Dec 11, down 7.9% on the day and 9.4% over five days (z -2.2), which should ease costs; but Iran says five tankers hit mines in Hormuz (US denies), Iran is shutting schools and offices and cutting gas to its largest mall amid an energy crisis, and Europe's power market turmoil raises fears of a deeper winter crisis."},
+  {"key": "food", "intensity": 7, "proximity": 3, "trend": "steady", "how_it_reaches_sg": "Singapore imports over 90% of its food, so rice prices, El Nino crop losses and regional food inflation feed into import costs.", "evidence": "India's November inflation seen at 6.3% on food prices, and a draft quality-control order for non-basmati rice exports; El Nino droughts in Madagascar, Tonga and Telangana; SCMP: weaker peso and dearer rice in the Philippines; UN warns of famine in South Sudan; rough rice $18.51 (z +1.1)."},
+  {"key": "environment", "intensity": 6, "proximity": 3, "trend": "steady", "how_it_reaches_sg": "Through transboundary haze from Indonesian plantations, flash floods from thundery showers, and El Nino heat and dryness.", "evidence": "Public advised to avoid western and central Singapore over flash-flood risk (top SG search); NEA presses Wilmar and First Resources in its haze probe; one of the strongest El Ninos on record about to peak; Met Office says 2027 is virtually certain to be the hottest year; Bangkok air unhealthy; Maldives hit by its first cyclonic storm in 150 years (Toutiao); PSI good at 28-43."},
+  {"key": "migration", "intensity": 4, "proximity": 2, "trend": "steady", "how_it_reaches_sg": "Through regional instability: Rohingya flows and Myanmar's place in ASEAN, not arrivals in Singapore.", "evidence": "Myanmar threatens to leave ASEAN and forms a panel to review the ICJ Rohingya genocide ruling; Rohingya in Bangladesh resist repatriation (DW); Indonesia vows stronger protection against migrant-worker trafficking."},
+  {"key": "financial", "intensity": 8, "proximity": 3, "trend": "steady", "how_it_reaches_sg": "Through the STI and local bank shares, S-REIT valuations under higher rates, and higher mortgage and loan repayments (savers gain on deposits).", "evidence": "STI at 4,777 after a 2.7% fall on Dec 11 (5d -4.6%, z -2.0); Bloomberg: Wall Street fears a deeper 'washout' is needed; Zaobao: wealthy economies risk a debt crisis in 2027; South Korean lenders freeze credit lines as two moneylenders default; Vista Land bonds cut 21 notches to near default; Business Times: rates cast a long shadow on S-REITs."},
+  {"key": "pandemic", "intensity": 8, "proximity": 2, "trend": "steady", "how_it_reaches_sg": "Through imported cases and travel advisories; Singapore's 2026-high mpox weekly count shows a local channel, but there is no sign of wide spread.", "evidence": "Singapore records a 2026 high of 14 mpox cases in a week; Ebola in Congo passes 13,000 cases with deaths near 6,500; India steps up Nipah surveillance after a Telangana outbreak; H5N1 'here to stay' (CBC); Ho Chi Minh City dengue tops 2,300 a week; US measles response criticised."},
+  {"key": "shipping", "intensity": 8, "proximity": 3, "trend": "steady", "how_it_reaches_sg": "As a top transshipment and bunkering hub, Singapore feels Hormuz and Red Sea disruption through freight costs, rerouting and fuel-oil flows.", "evidence": "Iran claims five tankers hit mines in Hormuz, some on fire, while the US denies any ships were hit; Panama Canal to cap transits due to El Nino drought (DW); AP: holiday delivery costs rise on fuel surcharges; one report of good news for Red Sea ports from Yemen."}
+ ],
+ "markets": {
+  "mood": -2,
+  "mood_word": "fragile",
+  "summary": "No new trading since Friday: the STI ended the week at 4,777 after a 2.7% fall on Dec 11 (5d -4.6%), while Wall Street steadied with semiconductors up 4.2% but the S&P 500 still down 3.2% for the week. Weekend coverage stays cautious, with Bloomberg reporting fears that a deeper 'washout' is needed and Asia set for a tight range as AI fears linger, and local coverage asks whether DBS, OCBC and UOB can withstand the Fed hike and deposit competition. Brent's slide to $83 eases one pressure, but Iran's Hormuz mine claims could reverse it when markets open.",
+  "top_stories": [
+   {"headline": "Wall Street fears a deeper 'washout' is needed for stocks to rebound", "sentiment": -1, "why": "Bloomberg says investors doubt the selloff has run its course, with AI investment durability the key question in a rate-hike phase."},
+   {"headline": "DBS, OCBC and UOB shares face a test from the Fed hike and deposit competition", "sentiment": -1, "why": "ST notes bank shares led the STI's slide, though SBR says rising rates and wealth fees should buoy 2027 bank earnings."},
+   {"headline": "Interest rates cast a long shadow on S-REITs; domestic assets and data centres favoured for 2027", "sentiment": -1, "why": "Business Times says higher rates weigh on REIT valuations, a core holding for local income investors."},
+   {"headline": "Kospi has halved in five months as the AI unwind hits Asia's chip-heavy markets", "sentiment": -2, "why": "Korean coverage counts a 46% fall, showing how hard the AI credit scare has hit regional tech."},
+   {"headline": "Anthropic to join the Nasdaq 100 on Dec 21; Broadcom and Toppan reportedly plan a Singapore glass-substrate line", "sentiment": 1, "why": "Index changes and a possible chip-packaging investment in Singapore are bright spots amid the gloom."}
+  ],
+  "sg_investor_note": "STI, bank and S-REIT holdings enter the week after a sharp fall and remain sensitive to rates, while regional and US tech exposure is swinging on AI credit fears; floating-rate mortgages cost more, and deposits pay more. CPF and SSB balances don't move with these prices."
+ },
+ "bottom_line": "A Singaporean's closest exposures today are digital and financial: another local database breach (Sgcarmart and MyCarForum) extends the cyber wave, and the STI and local banks enter the week bruised. Oil at a four-month low should ease energy costs, but Iran's claim that five tankers hit mines in Hormuz, and Trump weighing new strikes, keep that relief fragile.",
+ "watch_next": [
+  "Whether Iran's Hormuz mine claims are confirmed and reverse Brent's fall when markets open, which would feed into electricity tariffs and fuel prices",
+  "The Trump-Xi dinner and Miami G20 outcomes (Dec 14-15), especially any extension of the US-China trade truce expiring next month",
+  "Whether Trump orders new strikes on Iran after meeting Eisenkot",
+  "Whether the STI and local bank shares stabilise or extend losses this week",
+  "Further data breaches in Singapore and any official cyber advisories, plus flash-flood warnings in western and central Singapore"
+ ]
+}
