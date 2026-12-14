@@ -1,0 +1,218 @@
+{
+  "regions": [
+    {
+      "region": "singapore",
+      "mood": -1,
+      "mood_word": "uneasy",
+      "summary": "Google News SG failed today, so this rests on The Straits Times and Google Trends. Local coverage is mostly routine courts and crime, but a Parking.sg data breach touching more than 47,800 session records adds to the recent run of local cyber incidents, and SIA has pushed its Dubai flight cancellations out to March 2027. On the positive side, AWS plans 100MW of new data-centre capacity and PM Wong met Finland's president.",
+      "top_stories": [
+        {
+          "headline": "Over 47,800 Parking.sg session records accessed in data breach; personal and payment details said to be safe",
+          "sentiment": -1,
+          "why": "A government-linked app used by most motorists is the latest local breach, though ST says payment and personal details are safe."
+        },
+        {
+          "headline": "SIA extends Singapore-Dubai flight cancellations to March 2027",
+          "sentiment": -1,
+          "why": "The Gulf conflict keeps disrupting a key air link for Singapore travellers, and the disruption is now expected to last longer."
+        },
+        {
+          "headline": "Amazon Web Services looks to add 100MW of data centre capacity in Singapore",
+          "sentiment": 1,
+          "why": "A large new investment that ST says strengthens Singapore's position as a hub for AI and chip technology."
+        },
+        {
+          "headline": "Micron, Apple and Visa record nearly US$12 billion in Singapore top-up tax charges",
+          "sentiment": 0,
+          "why": "Singapore's 15% minimum tax is raising revenue from large multinationals while reducing the value of long-used tax incentives."
+        },
+        {
+          "headline": "WhatsApp and other Meta services restored after outage hits thousands of Singapore users",
+          "sentiment": -1,
+          "why": "A short disruption to everyday communication, resolved by 3.35pm."
+        }
+      ]
+    },
+    {
+      "region": "world",
+      "mood": -3,
+      "mood_word": "fractious",
+      "summary": "The Google News world and theme feeds failed, so this draws mainly on Al Jazeera, the SCMP and Google Trends. The G20 in Miami shows open division: SCMP reports it may end without a joint declaration for the first time since 2008, Trump defends tariffs while Xi and Lula push back, and Al Jazeera says Russia's war on Ukraine dominated heated talks. The Iran war goes on in the background: an Indonesian Google Trends result reports Tehran saying eight tankers struck mines in Hormuz, and Al Jazeera reports Houthi attacks on Saudi Arabia and an attack on a UAE vessel off Oman.",
+      "top_stories": [
+        {
+          "headline": "G20 risks first summit without a joint declaration as China and developing nations resist US trade language (SCMP)",
+          "sentiment": -1,
+          "why": "A failure to agree a declaration would signal that global coordination on trade and energy is breaking down."
+        },
+        {
+          "headline": "Iran war: Tehran says eight tankers strike mines in Strait of Hormuz (via Google Trends Indonesia)",
+          "sentiment": -2,
+          "why": "Up from five tankers in yesterday's claim; if true, the threat to the main oil chokepoint is growing."
+        },
+        {
+          "headline": "India says sailors missing after attack on UAE boat near Oman; Houthis step up attacks on Saudi Arabia (Al Jazeera)",
+          "sentiment": -2,
+          "why": "Attacks on Gulf shipping and on Saudi Arabia are spreading, and oil rebounded on fear of more Houthi attacks."
+        },
+        {
+          "headline": "Russia agrees an additional holiday pause in hostilities against Ukraine, but peace efforts remain stalled (Al Jazeera)",
+          "sentiment": 0,
+          "why": "Short pauses continue while the war itself dominated G20 talks."
+        },
+        {
+          "headline": "US and India announce trade deal at G20, with India to buy $500bn of goods over five years (Al Jazeera)",
+          "sentiment": 1,
+          "why": "One concrete trade deal emerged from a divided summit."
+        }
+      ]
+    },
+    {
+      "region": "china",
+      "mood": -1,
+      "mood_word": "sombre",
+      "summary": "Domestic hot lists are led by the Gansu Huining earthquake (Toutiao: 62 dead), with a pinned Baidu item on Xi's instructions for the rescue, alongside heavy official coverage of Xi at the G20 and a promise to raise pensions next year. The China edition of Google News failed, so the official lens comes only from pinned and state-linked items on the hot lists. Foreign coverage through the SCMP frames Xi as the critic of protectionism ahead of a Tuesday meeting with Trump, and reports two more scientists quietly removed from the Chinese Academy of Sciences list.",
+      "top_stories": [
+        {
+          "headline": "Gansu Huining earthquake death toll rises to 62; Xi orders all-out rescue (Baidu pinned, Toutiao, SCMP)",
+          "sentiment": -2,
+          "why": "A deadly 5.8-magnitude quake is the top domestic story, and Baidu has a trending item on why casualties were so heavy."
+        },
+        {
+          "headline": "Xi attends G20 summit and delivers important speech; warns against protectionism (Baidu, SCMP)",
+          "sentiment": 1,
+          "why": "Domestic platforms present Xi's red-carpet welcome and speech as prestige, while the SCMP frames them as a counter to Trump's tariffs."
+        },
+        {
+          "headline": "Trump and Xi set out competing visions before Tuesday meeting; trade breakthrough 'unlikely', companies say (SCMP)",
+          "sentiment": 0,
+          "why": "The fourth Trump-Xi meeting will decide whether the fragile trade truce is extended."
+        },
+        {
+          "headline": "Ministry of Finance: pensions to be raised appropriately next year, tilted toward lower-paid groups (Toutiao, Baidu)",
+          "sentiment": 1,
+          "why": "A welfare signal from the economic work agenda that trends on several platforms."
+        },
+        {
+          "headline": "Bank wealth-management products see widespread drawdowns; gold prices fall sharply (Baidu, Toutiao)",
+          "sentiment": -1,
+          "why": "Trending searches show household worry about savings products and gold."
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "key": "war",
+      "intensity": 8,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "Through oil and LNG prices from the Iran war and Gulf shipping attacks, air links to the Gulf, and markets, not direct conflict.",
+      "evidence": "The theme feed failed today. From other inputs: Tehran says eight tankers struck mines in Hormuz (Google Trends ID); Trump at the G20 wants to 'get Iran done' (Al Jazeera); Houthis attack Saudi Arabia more often, and a Yemen coalition hits the Houthis around Taiz (Al Jazeera); Russia-Ukraine war dominates G20 talks while a third holiday pause is agreed; SIA extends Dubai cancellations to March 2027 (ST)."
+    },
+    {
+      "key": "regional_flashpoint",
+      "intensity": 7,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "South China Sea and Taiwan Strait tension would threaten the sea lanes and trade Singapore depends on; today it shows only in military signalling and US-China diplomacy.",
+      "evidence": "The theme feed failed today. SCMP reports an accelerating Indo-Pacific submarine race, with a US commander warning that China could build up to 40 nuclear attack submarines within a decade; AVIC markets its J-10CSE at Zhuhai; the Trump-Xi meeting on Tuesday is the next signal."
+    },
+    {
+      "key": "oil_energy",
+      "intensity": 7,
+      "proximity": 4,
+      "trend": "steady",
+      "how_it_reaches_sg": "About 95% of Singapore's electricity comes from imported gas, and pump and tariff prices follow crude and LNG with a lag.",
+      "evidence": "Brent at $84.52 (1d -0.3%, 5d -6.0%, z -2.0) after ST reports that oil rebounded from four-month lows on fear of more Houthi attacks; Tehran says eight tankers struck mines in Hormuz (Google Trends ID); OPEC chief says it can handle instability from Iran and Yemen (Al Jazeera); Brazil objected to the G20 energy text (SCMP). The theme feed failed."
+    },
+    {
+      "key": "food",
+      "intensity": 7,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "Singapore imports over 90% of its food, so rice prices, El Nino crop losses and regional food inflation feed into import costs.",
+      "evidence": "The theme feed failed today, so there is little new evidence. Rough rice at $18.35 (1d -0.9%, z +0.9); the EU sanctions an Iranian cyber unit over supermarket hacks that wasted food (Al Jazeera). The score is carried from recent days."
+    },
+    {
+      "key": "environment",
+      "intensity": 6,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "Through transboundary haze from Indonesian fires, flash floods from heavy showers, and El Nino heat and dryness.",
+      "evidence": "Singapore PSI 28-39 across regions (good air); Jakarta warned of afternoon and evening rain (Google Trends ID); a US search spike on El Nino winter storms. The theme feed failed, so the score is carried from recent days."
+    },
+    {
+      "key": "migration",
+      "intensity": 4,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "Through regional instability, Rohingya flows and Myanmar's place in ASEAN, not arrivals in Singapore.",
+      "evidence": "The theme feed failed and no other input covers migration today. The score is carried from recent days."
+    },
+    {
+      "key": "financial",
+      "intensity": 8,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "Through the STI and local bank shares, S-REIT valuations under higher rates, regional AI-linked equities, and mortgage and loan repayments.",
+      "evidence": "S&P 500 down 1.2% to 6,985 (z -2.4) and the semiconductor index down 3.1% as AI concerns persist (ST); VIX 24.6 (+5.8%); ST: KOSPI has lost 40% since mid-year as governments step in on the AI trade; STI last at 4,777 (5d -4.6%, z -2.0); Chinese bank wealth products see wide drawdowns (Baidu); a US search trend on a 2027 housing recession."
+    },
+    {
+      "key": "pandemic",
+      "intensity": 8,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "Through imported cases and travel advisories; Singapore's recent mpox rise shows a local channel, but there is no sign of wide spread.",
+      "evidence": "The theme feed failed and no other input covers outbreaks today. The score is carried from recent days (Ebola in Congo, mpox in Singapore, Nipah in India)."
+    },
+    {
+      "key": "shipping",
+      "intensity": 8,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "As a top transshipment and bunkering hub, Singapore feels Hormuz and Red Sea disruption through freight costs, rerouting and fuel-oil flows.",
+      "evidence": "Tehran says eight tankers struck mines in Hormuz (Google Trends ID); India says sailors are missing after an attack on a UAE-flagged boat off Oman (Al Jazeera); Houthi attacks are intensifying (Al Jazeera, ST oil report). The theme feed failed."
+    }
+  ],
+  "markets": {
+    "mood": -2,
+    "mood_word": "jittery",
+    "summary": "Wall Street fell about 1% on Monday as AI concerns persisted: the S&P 500 lost 1.15% to 6,985 (5d -3.3%, z -2.4) and semiconductors fell 3.1%, while the VIX rose 5.8% to 24.6. Asian stocks had started the week higher on bargain-hunting in tech (ST), but the STI's latest reading is still Friday's 4,777 after a 4.6% weekly drop. The Google News market feeds failed today, so this rests on ST business and the indicators.",
+    "top_stories": [
+      {
+        "headline": "Wall Street indexes fall 1% as AI concerns persist",
+        "sentiment": -2,
+        "why": "The Dow lost 494 points and the S&P 500 1.15%, with chip stocks down 3.1%, reviving the AI-valuation worries that drove last week's selloff."
+      },
+      {
+        "headline": "Asian stocks start week on front foot as tech leads gains",
+        "sentiment": 1,
+        "why": "Investors picked up bargains after recent tech volatility, but ST says AI worries tempered the gains."
+      },
+      {
+        "headline": "Doubt abounds in Asia's once-hot AI trade as governments step in",
+        "sentiment": -1,
+        "why": "KOSPI doubled in the first half of 2026 but has since lost 40%, showing how far the regional AI trade has unwound."
+      },
+      {
+        "headline": "Oil rebounds from four-month lows on fear of more Houthi attacks",
+        "sentiment": -1,
+        "why": "Brent at $84.5 has steadied as Gulf shipping risk returns, although the IEA still expects a surplus in 2027."
+      },
+      {
+        "headline": "DBS, OCBC and UOB shares to face test with Fed rate hike and deposit competition",
+        "sentiment": -1,
+        "why": "The three banks are the STI's heaviest weights, and their margins and wealth-business momentum are now in question."
+      }
+    ],
+    "sg_investor_note": "STI and local bank exposure is down sharply over the past week and may face another soft open after Wall Street's fall, while US tech and regional AI-linked holdings remain the most volatile part of a typical portfolio. SGD deposits and CPF balances are unaffected by the price moves."
+  },
+  "bottom_line": "Today a Singaporean is closest to the turmoil through their devices and their portfolio: the Parking.sg breach extends a run of local data incidents, and Wall Street's 1% AI-driven drop points to more pressure on an already bruised STI. The Gulf war still reaches Singapore through oil and air links: Brent has steadied near $84.5 amid new Hormuz mine claims, and SIA's Dubai cancellations now run to March 2027. Most Google News feeds failed today, so the theme scores are carried forward from recent days, with only partial new evidence.",
+  "watch_next": [
+    "Outcome of Tuesday's Trump-Xi meeting and whether the trade truce is extended",
+    "Whether the G20 ends without a joint declaration",
+    "Confirmation or denial of the claim that eight tankers struck mines in Hormuz, and Brent's reaction",
+    "STI and local bank shares at Tuesday's open after Wall Street's AI-led drop",
+    "Any further fallout or findings from the Parking.sg breach"
+  ]
+}
