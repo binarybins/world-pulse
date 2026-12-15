@@ -1,0 +1,218 @@
+{
+  "regions": [
+    {
+      "region": "singapore",
+      "mood": -1,
+      "mood_word": "uneasy",
+      "summary": "Local news is dominated by data breaches: Koufu confirmed a May breach of archived customer records, Changi Airport Group says stolen data relates to flights before Aug 1, and CNA reports two security lapses behind the Parking.sg breach. Local bank shares are falling, with UOB at a 52-week low and DBS down 2.2%, and SIA has extended its Singapore-Dubai cancellations to May 2027. Against that, an MAS survey of economists lifts 2027 growth to 3.8%, business sentiment for Q1 2027 is up moderately, and AWS is adding 100MW of data-centre capacity.",
+      "top_stories": [
+        {
+          "headline": "Koufu and Changi Airport Group confirm data breaches as two security lapses are blamed for the Parking.sg leak",
+          "sentiment": -1,
+          "why": "Three breaches in the news at once add to the run of local cyber incidents affecting everyday services."
+        },
+        {
+          "headline": "UOB hits 52-week low and DBS closes 2.2% down as Singapore bank sell-off deepens",
+          "sentiment": -1,
+          "why": "Local banks are the largest STI weights and widely held by retail investors, and ST says the sell-off is deepening."
+        },
+        {
+          "headline": "SIA extends Singapore-Dubai flight cancellations to May 2027",
+          "sentiment": -1,
+          "why": "Yesterday's reports said March; the Iran war's disruption of a key air link is now expected to last longer."
+        },
+        {
+          "headline": "Economists lift Singapore's 2027 GDP forecast to 3.8% but flag an AI bubble burst as the key risk: MAS survey",
+          "sentiment": 1,
+          "why": "A firmer growth outlook, with a Middle East de-escalation named as an upside and an AI-led correction as the main downside."
+        },
+        {
+          "headline": "CPF Basic Healthcare Sum to rise to $83,000 for those under 65 from Jan 1, 2027",
+          "sentiment": 0,
+          "why": "A routine change that touches every CPF member's MediSave, with the SMRA interest rate held at the 4% floor."
+        }
+      ]
+    },
+    {
+      "region": "world",
+      "mood": -3,
+      "mood_word": "fractious",
+      "summary": "The G20 in Miami ended with a 'Doral Declaration' adopted without Brazil, breaking the consensus tradition (SCMP), while Reuters reports leaders charting their own course and exposing rifts with Trump. There are some signs of movement on Ukraine, with the largest prisoner swap of the war and Zelenskiy telling Reuters he would step down if Russia stopped the war, but the Iran war continues in the Gulf: a fourth Nakilat LNG carrier was hit in Hormuz and a tanker was attacked at an Iraqi port. Wall Street's Dow fell nearly 800 points and wiped out its 2026 gains.",
+      "top_stories": [
+        {
+          "headline": "G20 adopts Doral Declaration without Brazil as China signs on after US trade fight (SCMP)",
+          "sentiment": -1,
+          "why": "A text was agreed, but dropping the consensus rule shows how divided the main forum for economic coordination has become."
+        },
+        {
+          "headline": "Fourth Nakilat LNG carrier hit in Strait of Hormuz; tanker attacked at Iraqi port",
+          "sentiment": -2,
+          "why": "Attacks on Qatari LNG carriers threaten the gas supply chain, and Energy Intelligence reports QatarEnergy may spread supply cuts across buyers."
+        },
+        {
+          "headline": "Russia and Ukraine conduct largest prisoner swap of the war; Zelenskiy says he is ready to step down if Russia stops the war",
+          "sentiment": 1,
+          "why": "A US- and UAE-mediated exchange and Zelenskiy's offer are the clearest signs of movement toward a ceasefire, which France says it wants to turn into an armistice."
+        },
+        {
+          "headline": "Dow tumbles nearly 800 points and wipes out 2026 gains as Nvidia shares drop",
+          "sentiment": -2,
+          "why": "The AI-led selloff is now hitting the broad market, with Goldman Sachs raising its US recession odds."
+        },
+        {
+          "headline": "UN decries Haiti anti-gang raids that killed nearly 300 people",
+          "sentiment": -1,
+          "why": "A large death toll in a security operation that the UN says may breach human rights law."
+        }
+      ]
+    },
+    {
+      "region": "china",
+      "mood": -1,
+      "mood_word": "strained",
+      "summary": "Domestic hot lists mix official G20 prestige (a pinned Baidu item 'From Shenzhen to Miami', the Xi-Trump meeting, the G20 photo craze) with a severe winter storm in central China, which the SCMP says cancelled over 830 flights; Wuhan has closed schools for another day. The official lens on Google News China leads with Xi's G20 energy speech, the Russia-Ukraine prisoner swap and quake relief in Gansu, while Toutiao carries a Defence Ministry line that Japan 'has torn off its mask of peace'. Foreign coverage via the SCMP stresses Xi's VIP treatment at the G20, a brief 90-second Xi-Takaichi exchange, and the 7,500 people relocated after the Gansu quake exposed fragile rural housing.",
+      "top_stories": [
+        {
+          "headline": "Freezing blizzards shut down central China, with more than 830 flights cancelled; Wuhan suspends classes for another day (SCMP, Baidu)",
+          "sentiment": -1,
+          "why": "Four simultaneous weather alerts disrupted rail, road and air links across central China, and stranded drivers and snow misinformation trend on hot lists."
+        },
+        {
+          "headline": "Xi to meet Trump; Xi stands at the centre of G20 family photos (Baidu pinned, Toutiao, SCMP)",
+          "sentiment": 1,
+          "why": "Domestic platforms present the G20 as a prestige moment, while the SCMP reports middle powers worrying about a 'G2'."
+        },
+        {
+          "headline": "Gansu quake: rescuers relocate 7,500 as aid continues to arrive in Huining (SCMP, Baidu, Google News China)",
+          "sentiment": -1,
+          "why": "Search operations have largely ended at 62 dead, and online commenters are questioning the state of rural housing, according to the SCMP."
+        },
+        {
+          "headline": "Defence Ministry: Japan has openly torn off its mask of peace; Xi and Takaichi speak for 90 seconds at G20 (Toutiao, SCMP)",
+          "sentiment": -1,
+          "why": "The official line on Japan stays hostile even as the two leaders had their longest exchange since the Taiwan row began."
+        },
+        {
+          "headline": "Venture Global signs 20-year LNG supply deal with PetroChina",
+          "sentiment": 1,
+          "why": "A long-term US-China energy deal that points to a working trade relationship despite the tariff fight."
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "key": "war",
+      "intensity": 8,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "Through oil and LNG prices and supply from the Iran war, disrupted air links to the Gulf, and markets, not direct conflict.",
+      "evidence": "Fourth Nakilat LNG carrier hit in Hormuz and a tanker attacked at an Iraqi port; Trump says he is 'proud' of the Iran war despite the effect on oil (CNN); Democrats want Iran war limits in the defence bill; Russia and Ukraine conduct the war's largest POW swap and Zelenskiy offers to step down if Russia stops the war (Reuters); SIA extends Dubai cancellations to May 2027 (ST); Sudan accuses Ethiopia of backing an RSF build-up (Al Jazeera)."
+    },
+    {
+      "key": "regional_flashpoint",
+      "intensity": 7,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "South China Sea and Taiwan Strait tension would threaten the sea lanes and trade Singapore depends on; today it shows only in military signalling and diplomacy.",
+      "evidence": "Philippine Defence Secretary Teodoro says China's aggressive actions in the West Philippine Sea intensified in 2026 and will persist in 2027; six US Coast Guard cutters shift from the Gulf to the South China Sea; PLA activity around Taiwan reported by Taiwan's defence ministry; China's Defence Ministry attacks Japan (Toutiao); Shanghai's vice mayor visits Taiwan for the twin-city forum."
+    },
+    {
+      "key": "oil_energy",
+      "intensity": 7,
+      "proximity": 4,
+      "trend": "steady",
+      "how_it_reaches_sg": "About 95% of Singapore's electricity comes from imported gas, including LNG, so Qatari LNG disruption and crude prices feed into tariffs and pump prices with a lag.",
+      "evidence": "Brent fell 3.4% to $81.90 (5d -9.8%, z -2.2), its lowest since early August on surplus fears; but a fourth Nakilat LNG carrier was hit in Hormuz and QatarEnergy may spread LNG supply cuts across buyers (Energy Intelligence); Sembcorp buys stakes in B.Grimm's Thai gas and LNG businesses; Venture Global-PetroChina 20-year LNG deal. Cheaper oil offsets the LNG risk, so proximity stays at 4."
+    },
+    {
+      "key": "food",
+      "intensity": 7,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "Singapore imports over 90% of its food, so El Nino crop losses in Southeast Asia, rice prices and regional food inflation feed into import costs.",
+      "evidence": "FAO warns El Nino is already costing Southeast Asian farmers millions; Philippine El Nino farm damage nears P11 billion; basic food prices rise in Rakhine; famine in Sudan outpaces aid (UN experts); Bloomberg says falling wholesale prices may not ease grocery bills; rough rice $18.40 (z +0.9)."
+    },
+    {
+      "key": "environment",
+      "intensity": 6,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "Through El Nino heat and dryness, flash floods from heavy showers, and transboundary haze from Indonesian fires.",
+      "evidence": "Singapore records its warmest start to December on record (CNA); public advised to avoid parts of western and central Singapore over flash-flood risk (Google Trends SG); scientists warn El Nino has not yet peaked and could make 2027 very hot (Malay Mail); Vietnam warns of its highest wildfire threat in years; PSI 32-41 (good)."
+    },
+    {
+      "key": "migration",
+      "intensity": 4,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "Through regional instability, Rohingya flows and Myanmar's place in ASEAN, not arrivals in Singapore.",
+      "evidence": "Coverage of the ICJ genocide ruling in Gambia v. Myanmar and its effect on the Rohingya crisis in Thailand; fighting continues in Mindat, Myanmar (The Diplomat); Germany's new far-right state premier plans a 'remigration' office (ST); EU asylum applications at a five-year low."
+    },
+    {
+      "key": "financial",
+      "intensity": 8,
+      "proximity": 3,
+      "trend": "rising",
+      "how_it_reaches_sg": "Through the STI and local bank shares, S-REIT valuations under higher rates, regional AI-linked equities, and loan and mortgage repayments.",
+      "evidence": "S&P 500 -1.3% (5d -5.0%, z -2.7); Dow down nearly 800 points, erasing 2026 gains; Nvidia down 50% from its October peak; Goldman raises US recession odds; Bank of Canada warns of risk from the tech-driven selloff; STI fell 1.3% on Dec 15 (Business Times) with UOB at a 52-week low; S-REITs down nearly 20% in 2026 (ST); Bitcoin below US$44,000; USD/SGD at 1.30 (z +2.6). The broad selloff is deepening, so the trend is rising."
+    },
+    {
+      "key": "pandemic",
+      "intensity": 8,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "Through imported cases and travel advisories; regional dengue and new variants are the most plausible channels, but there is no sign of local spread.",
+      "evidence": "Congo's Ebola outbreak reaches a 50% fatality rate and MSF reports a health post attacked; health authorities react to a new Covid variant, PJ.2.1, in South Africa (BBC); Hong Kong bans poultry products from several regions over bird flu; Ho Chi Minh City reports a year-end dengue surge; New York measles cases reach 449 and Ohio reports its first measles death in four decades."
+    },
+    {
+      "key": "shipping",
+      "intensity": 8,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "As a top transshipment and bunkering hub, Singapore feels Hormuz and Red Sea disruption through freight costs, rerouting and fuel-oil flows.",
+      "evidence": "Fourth Nakilat LNG carrier hit in Hormuz and a tanker attacked at an Iraqi port; Engine says Hormuz may end 2026 as an active conflict zone; Asia-Europe freight rates surge and bottlenecks push up ex-Asia rates (Loadstar, Breakbulk); Red Sea container redeployment gathers pace; Philippine port congestion hits exports."
+    }
+  ],
+  "markets": {
+    "mood": -3,
+    "mood_word": "rattled",
+    "summary": "Wall Street fell again on Monday: the Dow lost 780 points (1.6%) and wiped out its 2026 gains, and the S&P 500 fell 1.3% (5d -5.0%, z -2.7) as Nvidia dropped 3% and energy shares weighed, though Oracle jumped on its forecast. In Asia stocks hit a three-week low on AI worries and Fed rate-hike bets, and the Business Times reports the STI fell 1.3% on Dec 15 as the local bank sell-off deepened. Brent slid 3.4% to $81.90 on surplus fears, and Bitcoin fell below US$44,000.",
+    "top_stories": [
+      {
+        "headline": "Dow tumbles nearly 800 points and wipes out 2026 gains as Nvidia shares drop",
+        "sentiment": -2,
+        "why": "Nvidia is now down about 50% from its October peak, and the AI selloff has spread to the broad market."
+      },
+      {
+        "headline": "UOB hits 52-week low, DBS closes 2.2% down as Singapore bank sell-off deepens; STI falls 1.3%",
+        "sentiment": -2,
+        "why": "Bank weakness, Fed rate-hike bets and the regional tech selloff are pulling down the STI's heaviest weights."
+      },
+      {
+        "headline": "Asia stocks hit 3-week low as Nvidia and Oracle add to AI worries",
+        "sentiment": -1,
+        "why": "Oracle's revenue beat did not reassure the region, KOSPI briefly slid below 5,000, and the Nikkei fell 485 points."
+      },
+      {
+        "headline": "Goldman Sachs raises its recession odds and warns the Fed could push the economy over the edge",
+        "sentiment": -1,
+        "why": "Expectations of Fed rate hikes are firming while growth fears rise, a poor mix for equities and REITs."
+      },
+      {
+        "headline": "Brent hits lowest since early August as surplus fears bite",
+        "sentiment": 1,
+        "why": "Cheaper oil at $81.90 eases cost pressure, even as energy shares weighed on Wall Street."
+      }
+    ],
+    "sg_investor_note": "Local bank shares and the STI, S-REITs (down nearly 20% this year on higher rates) and US tech holdings are all under pressure at once, so a typical Singapore portfolio is likely lower over the past week. A stronger US dollar (USD/SGD 1.30) partly cushions USD assets in SGD terms; CPF and SSB balances do not move with prices."
+  },
+  "bottom_line": "Today a Singaporean feels the turmoil mainly in their portfolio and their personal data: the global AI selloff has reached local banks and the STI, and three local data breaches are in the news. The Gulf war still reaches Singapore through energy and air links, with attacks on Qatari LNG carriers and SIA's Dubai cancellations now running to May 2027, although Brent's fall to about $82 eases fuel costs for now.",
+  "watch_next": [
+    "Outcome of the Trump-Xi meeting and dinner, and whether the trade truce is extended",
+    "Further attacks on LNG carriers in Hormuz and any QatarEnergy supply cuts to Asian buyers",
+    "STI and local bank shares after the Dow's 780-point fall, and Fed rate-hike expectations",
+    "Whether the Russia-Ukraine prisoner swap and Zelenskiy's offer lead to ceasefire talks",
+    "Singapore flash-flood warnings and El Nino heat after the warmest start to December on record"
+  ]
+}
