@@ -1,0 +1,218 @@
+{
+  "regions": [
+    {
+      "region": "singapore",
+      "mood": -1,
+      "mood_word": "uneasy",
+      "summary": "Local news is mostly crime, scams and court cases: an NSF who deserted to fight for Ukraine was jailed for 3.5 years, 239 people are under probe for scams with $3.3m in losses, and a Singpass takeover syndicate's mastermind was jailed. The money side is soft, with DBS below $60 after a Citi downgrade, all three banks lower, a weak EC land bid and NODX growth slowing to 28.3%. Bright spots are better MRT reliability, a new High Commission in Ottawa and an economic partnership framework with Canada.",
+      "top_stories": [
+        {
+          "headline": "NSF who went AWOL to fight in the Russia-Ukraine war jailed for 3 years and 6 months",
+          "sentiment": -1,
+          "why": "The most widely covered local story (CNA, ST, Zaobao, SCMP, Mothership) shows a foreign war reaching into National Service discipline."
+        },
+        {
+          "headline": "DBS falls under $60 as Citi downgrades it to 'neutral'; all three local banks close lower",
+          "sentiment": -1,
+          "why": "Bank shares have been in a sustained decline since November, which weighs on the STI and on many Singaporeans' dividend holdings (ST, The Edge Singapore)."
+        },
+        {
+          "headline": "239 people under probe for scams with $3.3m in losses; Singpass takeover syndicate mastermind jailed",
+          "sentiment": -1,
+          "why": "Scams and identity fraud remain the most direct everyday threat, and ST also reports a Robinsons loyalty-vendor data breach and a brief YouTrip card outage."
+        },
+        {
+          "headline": "Singapore and Canada sign six-pillar economic partnership framework; High Commission in Ottawa to open in 2027",
+          "sentiment": 1,
+          "why": "PM Wong's Ottawa visit adds cooperation on supply chains, energy and food security, all channels Singapore depends on (AsiaOne, Reuters, ST)."
+        },
+        {
+          "headline": "NODX growth slows to 28.3% in November despite surge in electronics shipments",
+          "sentiment": 0,
+          "why": "Exports are still very strong (33% growth in the first 11 months) but slowing, while PM Wong warns Singapore is 'not moving fast enough' on AI value (ST, CNA)."
+        }
+      ]
+    },
+    {
+      "region": "world",
+      "mood": -3,
+      "mood_word": "volatile",
+      "summary": "Iran struck at least eight tankers in a single day, the most since the war began, and ships are hitting mines near Hormuz, while Tehran says no serious negotiation with the US is under way (Al Jazeera, Anadolu, ST). US politics is consumed by Congress overriding Trump's Epstein files veto and a bipartisan grilling of Lutnick over the Nvidia chip scandal. Elsewhere, Israeli strikes killed UN peacekeepers in Syria, Putin says Russia is adding forces on NATO's border, and Nigeria suffered a nationwide blackout.",
+      "top_stories": [
+        {
+          "headline": "Iran attacks most tankers in a single day since the start of the war",
+          "sentiment": -2,
+          "why": "Eight tankers struck across the Gulf, six carrying crude, plus mine strikes near Hormuz, pushed oil up and keep the war's energy shock alive (Al Jazeera, ST, Anadolu)."
+        },
+        {
+          "headline": "Congress overrides Trump's veto of the Epstein files bill",
+          "sentiment": -1,
+          "why": "A rare check on the White House adds to US political turmoil, alongside the firing of the deputy UN ambassador (NYT, Al Jazeera, PBS)."
+        },
+        {
+          "headline": "Lutnick grilled by both parties over restricted Nvidia chips reaching China; Alice Huang indictment expected soon",
+          "sentiment": -1,
+          "why": "The scandal could harden US chip policy toward China just after the G20 truce signals (Reuters, SCMP, Barron's)."
+        },
+        {
+          "headline": "Putin says Russia will deploy forces where NATO threatens; Russia extends holiday ceasefires with Ukraine to the Black Sea",
+          "sentiment": -1,
+          "why": "Mixed signals from Europe's war: nuclear-tinged sabre-rattling over Kaliningrad alongside a limited ceasefire extension (Guancha, Google Trends US, ST)."
+        },
+        {
+          "headline": "India and the EU sign landmark free trade agreement",
+          "sentiment": 1,
+          "why": "A large new trade deal is a counterweight to rising protectionism such as the US ban on Chinese cars (Al Jazeera)."
+        }
+      ]
+    },
+    {
+      "region": "china",
+      "mood": -1,
+      "mood_word": "pressured",
+      "summary": "The official narrative (Xinhua, People's Daily) stresses Xi's G20 diplomacy, earthquake relief, Hainan's free-trade port and cross-strait forums, while Baidu pins Xi's G20 schedule. Domestic hot lists are dominated by a State Council-supervised probe into near-dead pork in Harbin, blizzards during the postgraduate exam, a rural bank's 800m yuan overdue loans and a debunked earthquake rumour. Foreign coverage, from SCMP and Reuters, focuses on the US Congress passing a ban on Chinese cars until 2042, the Nvidia smuggling scandal and Beijing's protest at Japan's new economic pact with Taiwan.",
+      "top_stories": [
+        {
+          "headline": "US Congress passes ban on Chinese cars until at least 2042, sending it to Trump",
+          "sentiment": -2,
+          "why": "Foreign lens (SCMP, Reuters): a 405-7 House vote right after Xi left Miami signals tougher US-China trade ahead despite leader-level rapport."
+        },
+        {
+          "headline": "State Council supervises investigation into Harbin 'near-dead pork' case; People's Daily: must be investigated to the end",
+          "sentiment": -1,
+          "why": "Domestic lens (Toutiao, Baidu): a food-safety scandal is top of the hot lists and has drawn central government attention."
+        },
+        {
+          "headline": "Beijing warns Japan to 'stop crossing the line' after it signs Taiwan economic pact",
+          "sentiment": -1,
+          "why": "Foreign lens (SCMP): China-Japan strain deepens, while hot lists mock Takaichi's G20 complaints as ignored."
+        },
+        {
+          "headline": "Hunan raises freezing-rain emergency response to level two as blizzards hit exam day",
+          "sentiment": -1,
+          "why": "Official and domestic lenses: a cold wave with heavy snow across several provinces, including during the postgraduate entrance exam (Economic Observer, Baidu)."
+        },
+        {
+          "headline": "Trump: if the US does not sell, China will soon build good chips itself",
+          "sentiment": 0,
+          "why": "Domestic lens (Toutiao) highlights US leverage fading, while SCMP says Trump's chip and Taiwan olive branches may not survive the new Congress."
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "key": "war",
+      "intensity": 8,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "The Iran war hits Singapore through oil and LNG prices, shipping risk and Gulf-route cargo; the Russia-Ukraine war reached Singapore directly this week through an NSF who deserted to fight.",
+      "evidence": "Iran struck eight tankers in a day, the most since the war began (Al Jazeera); Iran's army says it is preparing for 'war beyond the region' (Asharq Al-Awsat); Iran says no serious negotiation with the US is under way (ST); a Singaporean NSF was jailed 3.5 years for fighting in Ukraine; Putin says Russia is adding weapons on NATO's border; Russia extends holiday ceasefires to the Black Sea (ST)."
+    },
+    {
+      "key": "regional_flashpoint",
+      "intensity": 7,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "A Taiwan Strait or South China Sea escalation would hit Singapore through trade, chips and shipping lanes; so far it shows only in sentiment and talk of Malacca transit fees.",
+      "evidence": "Beijing warns Japan after it signs a Taiwan economic pact (SCMP); the Liaoning carrier sets a record two-month far-sea deployment (ST); the US NDAA Taiwan warning strategy stalls (SCMP); 17 killed in Papua clashes after independence protests (The Diplomat); offsetting this, mainland China and Taiwan agree flight-safety measures and hold a city forum in Taipei."
+    },
+    {
+      "key": "oil_energy",
+      "intensity": 8,
+      "proximity": 4,
+      "trend": "rising",
+      "how_it_reaches_sg": "About 95% of Singapore's electricity comes from imported gas, partly LNG, and its port is a top bunkering hub, so Gulf tanker attacks feed straight into power tariffs, fuel and transport costs.",
+      "evidence": "Iran hit at least eight oil tankers in a day and several ships struck mines near Hormuz (ST, Anadolu); Brent rose 1.5% to $87.46 though it is still down 3.0% over five days (z -1.4); WSJ says oil extends its rally on shipping attacks; TradeWinds says a Hormuz 'volume war' could send oil to $140 or below $60; TotalEnergies and Sembcorp plan a Singapore LNG bunkering JV."
+    },
+    {
+      "key": "food",
+      "intensity": 7,
+      "proximity": 3,
+      "trend": "rising",
+      "how_it_reaches_sg": "Singapore imports over 90% of its food and relies heavily on Thai and Indian rice, so export-curb fears and El Nino crop damage show up in grocery prices within months.",
+      "evidence": "Fears of Indian rice export curbs pushed prices to a near two-year high and Thai rates jumped (The Edge Malaysia); rough rice rose 3.2% to $19.25 (5d +4.4%, z +1.9); FAO warns of a 2027 rainfall deficit and rising sourcing risks as El Nino weakens; BBC reports rising food prices squeezing families; SFA ordered a recall of Tasti muesli bars."
+    },
+    {
+      "key": "environment",
+      "intensity": 6,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "El Nino heat and dry spells raise cooling costs and fire risk in Sumatra and Kalimantan, and haze reaches Singapore mainly from July to October; the air is clean in December.",
+      "evidence": "PSI is 24-31 across all regions; MSS expects more wet weather for the rest of December with some days up to 35C (ST); cold drink sales at a coffeeshop are up 20% in the hot December (Mothership); NEA ordered Wilmar, First Resources and Kencana to hand over haze documents; reports warn El Nino could trigger another mass coral bleaching."
+    },
+    {
+      "key": "migration",
+      "intensity": 4,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "Singapore is not a party to the Refugee Convention, so migration crises reach it through regional instability, such as Rohingya movements by sea, rather than mass arrivals.",
+      "evidence": "Rohingya refugees still face hurdles returning to Myanmar despite a diplomatic thaw (Zaobao); Germany seeks to revoke protections for Syrians (DW); Rwanda says it will receive EU deportees by mid-2027 (ST); US Census shows the lowest migration rate in 72 years (Al Jazeera); Gaza storms affect over 500,000 displaced people (Anadolu)."
+    },
+    {
+      "key": "financial",
+      "intensity": 8,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "Rate hikes abroad and a strong US dollar hit Singapore bank shares, REITs and the STI, and regional currency stress feeds into trade and the Singapore dollar.",
+      "evidence": "The STI is near a one-year low as banks weigh (The Edge Malaysia), DBS fell below $60 after a Citi downgrade; the ECB raised rates and Bank Indonesia has hiked 150bp since May to defend the rupiah; JPMorgan says banks trade as if a recession is coming (CNBC); S&P warns ageing could push 75% of sovereigns to junk by 2070; USD/SGD z +2.5; Southeast Asian stocks are set for a bear market (The Edge Singapore)."
+    },
+    {
+      "key": "pandemic",
+      "intensity": 8,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "Singapore is a global air hub, so a spreading outbreak would arrive through travel screening and advisories; for now the risk is distant and seasonal flu is the local concern.",
+      "evidence": "The NYT reports Ebola inching toward a megacity in the DRC, and armed violence makes the fight 'nearly impossible' (Yahoo News Singapore); an early seasonal flu surge renews bird-flu concern (Healio, CNN); Pennsylvania records two more measles deaths; Hong Kong's health department urges flu vaccination before the holidays; WHO says South-East Asia is putting its pandemic preparedness roadmap into action."
+    },
+    {
+      "key": "shipping",
+      "intensity": 8,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "Singapore sits on the Strait of Malacca and is a top transshipment and bunkering port, so Gulf and Red Sea attacks raise freight and insurance costs and reroute cargo through or around it.",
+      "evidence": "Eight tankers struck in the Gulf and ships hitting mines near Hormuz (Al Jazeera, Anadolu); a Red Sea attack lifted container futures, though oversupply clouds 2027 (Lloyd's List); China reportedly sought safe Houthi transit for Red Sea oil (Middle East Eye); Global Finance raises the spectre of Malacca transit fees; ClassNK flags maritime cyber risks after an attack."
+    }
+  ],
+  "markets": {
+    "mood": -1,
+    "mood_word": "rebounding",
+    "summary": "Wall Street ripped higher on a revival of the AI trade: the S&P 500 rose 3.2%, the Nasdaq 4.1% and the semiconductor index 8.6%, with Nvidia up about 12% and the VIX down 14% to 20.4, though Micron slid despite strong results. Asia had not yet caught the rally: the STI slipped 0.1% on Dec 16 (5d -3.1%, near a one-year low) as DBS fell below $60, the Hang Seng lost 0.8% and Jakarta 0.9%, with Southeast Asian stocks heading for a bear market. The ECB hiked rates, the US 10-year yield rose to 4.97%, oil climbed on Gulf tanker attacks and the dollar stays strong (USD/SGD z +2.5).",
+    "top_stories": [
+      {
+        "headline": "Stocks surge, Nasdaq jumps about 4% as tech powers rally; Nvidia up about 12%",
+        "sentiment": 2,
+        "why": "A broad AI-led rebound, Nvidia's biggest daily gain since Nov 23, sets Asian stocks up to rise (Reuters, ST, Bloomberg)."
+      },
+      {
+        "headline": "Singapore stocks drop to near one-year low as banks weigh; Citi downgrades DBS",
+        "sentiment": -2,
+        "why": "Lower deposit growth and wealth income forecasts hit the three banks that dominate the STI, though JPMorgan calls the decline a better entry point for 2027 (The Edge, ST, BT)."
+      },
+      {
+        "headline": "ECB raises rates again as Bank Indonesia defends a 'too cheap' rupiah",
+        "sentiment": -1,
+        "why": "Tightening in Europe and the region keeps yields high, hurting REITs and emerging Asian assets (Reuters, ST)."
+      },
+      {
+        "headline": "Micron beats estimates as revenue more than quadruples, but stock slides",
+        "sentiment": 0,
+        "why": "Results were very strong but expectations were higher, showing how fragile the AI trade remains (CNBC, Barron's)."
+      },
+      {
+        "headline": "Singapore's three data centre REITs fall amid doubts over AI spending",
+        "sentiment": -1,
+        "why": "Keppel DC REIT fell 2.45% and Digital Core REIT 1.18% on the previous session's AI worries, before the US rebound (ST)."
+      }
+    ],
+    "sg_investor_note": "An ordinary Singapore investor's STI and bank exposure has been sliding for weeks, and REITs face higher global yields, while any US tech holdings jumped sharply overnight. Regional equities are weak on a strong dollar, and CPF and SSB balances don't move with prices."
+  },
+  "bottom_line": "A Singaporean is affected mainly through energy and money: Iran's biggest single-day wave of tanker attacks lifts oil and threatens the gas behind Singapore's power, and rice is near a two-year high on Indian export-curb fears. Bank shares and the STI are near a one-year low even as Wall Street rebounds. Locally there is no physical emergency, the air is clean, and the direct daily risks are scams and data breaches.",
+  "watch_next": [
+    "Further Iranian tanker or LNG-carrier attacks near Hormuz, or Brent moving back above $90, which would feed into Singapore electricity tariffs.",
+    "Whether India actually curbs rice exports, which would push food proximity toward direct impact.",
+    "Whether the STI and DBS follow Wall Street's rebound or break to new one-year lows.",
+    "Trump's signature on the Chinese car ban and any Chinese retaliation that hits regional trade.",
+    "Any January Fed hike signals or further rupiah stress after Bank Indonesia's hikes."
+  ]
+}
