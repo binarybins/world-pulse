@@ -1,0 +1,218 @@
+{
+  "regions": [
+    {
+      "region": "singapore",
+      "mood": -1,
+      "mood_word": "uneasy",
+      "summary": "Singapore's coverage mixes diplomacy with low-grade local worries. PM Wong signs an economic partnership framework with Canada and sets out ASEAN-chair priorities, while saying Singapore takes its trusted-business reputation seriously amid the Megaspeed probe. Alongside that come more data breaches (MyRepublic, Drinkies.sg), a 641-arrest anti-crime blitz, scam probes, and Instarem shutting its Amaze card.",
+      "top_stories": [
+        {
+          "headline": "PM Wong: Singapore takes its reputation as a trusted place for business seriously amid Megaspeed probe",
+          "sentiment": -1,
+          "why": "The US has added a Megaspeed Indonesia subsidiary to its trade blacklist (Al Jazeera), so the chip-smuggling scandal touches Singapore's standing as a tech and trade hub."
+        },
+        {
+          "headline": "Singapore and Canada sign economic partnership framework covering six areas",
+          "sentiment": 1,
+          "why": "It widens Singapore's trade ties as US tariffs and chip controls tighten, and PM Wong says 2027 as ASEAN chair will be a busier year for diplomacy."
+        },
+        {
+          "headline": "MyRepublic and Drinkies.sg report data breaches exposing NRIC numbers and contact details",
+          "sentiment": -1,
+          "why": "ST says these join a growing list of breaches in the last two weeks, which raises scam exposure for ordinary residents."
+        },
+        {
+          "headline": "Anti-crime blitz: 2,037 under probe and 641 arrested; separately 239 probed over scams with $3.3m in losses",
+          "sentiment": -1,
+          "why": "Scams and money mules stay the most direct everyday risk to Singaporeans' money."
+        },
+        {
+          "headline": "Instarem to shut its consumer business and the Amaze card programme by end-January 2027",
+          "sentiment": -1,
+          "why": "Amaze card users need to move their spending and travel payments before the holidays end."
+        }
+      ]
+    },
+    {
+      "region": "world",
+      "mood": -3,
+      "mood_word": "tense",
+      "summary": "Iran's campaign against tankers has spread beyond the Strait of Hormuz, with mines hitting more ships and war-insurance costs rising. Israel's new prime minister says troops will stay in Gaza, a magnitude 7.2 quake hit off Hokkaido, and Japan approved a security plan that tells citizens to prepare for prolonged conflict. Against that, Ukraine proposes extending holiday ceasefires and the UN approved a phased UNIFIL withdrawal from Lebanon.",
+      "top_stories": [
+        {
+          "headline": "Iran's tanker attacks spread beyond Hormuz as mines hit more vessels; war-insurance costs rise",
+          "sentiment": -2,
+          "why": "Eight tankers have been hit, including a Singapore-flagged one, threatening Gulf oil and LNG flows and shipping costs (Splash247, Bloomberg, Tasnim)."
+        },
+        {
+          "headline": "Japan approves security overhaul with record defence spending and tells citizens to prepare for prolonged conflict",
+          "sentiment": -1,
+          "why": "China warns Japan on nuclear weapons and North Korea calls Japan a 'war state', so North Asian tension is rising."
+        },
+        {
+          "headline": "Magnitude 7.2 quake off Hokkaido; Japan warns of a possible major earthquake",
+          "sentiment": -1,
+          "why": "A follow-on quake could disrupt a major economy and the supply chains that run through it."
+        },
+        {
+          "headline": "Israeli PM Eisenkot says troops will stay in Gaza 'a very long time'; a Gaza baby dies of extreme cold",
+          "sentiment": -2,
+          "why": "Al Jazeera reports the humanitarian crisis deepening, and aid groups say curbs persist under the new government (ST)."
+        },
+        {
+          "headline": "Ukraine strikes Kerch bridge again while proposing to extend holiday ceasefires with Russia",
+          "sentiment": 0,
+          "why": "Ceasefire talk and continued strikes, plus a NATO minister warning that Moscow is preparing a possible attack, keep Europe's war unresolved."
+        }
+      ]
+    },
+    {
+      "region": "china",
+      "mood": -1,
+      "mood_word": "wintry",
+      "summary": "On the domestic hot lists (Baidu, Toutiao), people click on the Hokkaido quake, severe snow and freezing weather in Wuhan, Hubei and the south, and two new anti-corruption 'tigers'; the pinned item is official messaging about serving the world's people. The state media lens (China edition of Google News) stresses the rural work conference, Xi at the Miami G20, and quake rescue in Gansu. In foreign coverage, SCMP highlights Beijing's warning to Japan on nuclear weapons and the State Department rejecting Beijing's account of Trump's Taiwan remarks, and the US Congress passed a Chinese car ban.",
+      "top_stories": [
+        {
+          "headline": "Cold wave brings blizzards and freezing rain; Anhui raises its emergency response to level 3 and Wuhan police say don't go out unless necessary",
+          "sentiment": -1,
+          "why": "Hot lists and state media both show severe winter weather disrupting daily life across central and southern China."
+        },
+        {
+          "headline": "China warns Japan its non-nuclear obligations are absolute after Tokyo revises its defence documents (SCMP)",
+          "sentiment": -1,
+          "why": "Rising China-Japan friction, also on Toutiao ('experts: Japan steadily readying nuclear war capability'), is a regional risk."
+        },
+        {
+          "headline": "US State Department calls Beijing's account of Trump's Taiwan remarks 'inaccurate' (SCMP)",
+          "sentiment": -1,
+          "why": "It undercuts the post-G20 thaw that state media and Toutiao ('why the US suddenly wants to sell chips to China') present."
+        },
+        {
+          "headline": "US Congress passes ban on Chinese-linked vehicles, pending Trump's signature",
+          "sentiment": -1,
+          "why": "It extends tech decoupling to cars, though Bessent's hint of more advanced chip sales (Zhihu) points the other way."
+        },
+        {
+          "headline": "China reports its first MERS cases since 2015, with one death (CNA, ST)",
+          "sentiment": -1,
+          "why": "This comes from foreign coverage, not the hot lists, and it matters ahead of Lunar New Year travel across the region."
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "key": "war",
+      "intensity": 8,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "The Iran war reaches Singapore through oil, LNG and shipping costs, and the Russia-Ukraine war through energy markets and Southeast Asians recruited to fight.",
+      "evidence": "Iran escalates its Hormuz tanker campaign and demands compensation from five Arab states (Al Jazeera); Miliband warns the US against renewing hostilities with Iran; Ukraine strikes the Kerch bridge again while proposing extended holiday ceasefires; Southeast Asians and an Indonesian are caught up in Russia's war (CNA, Japan Today); Houthis tighten their siege of Taiz."
+    },
+    {
+      "key": "regional_flashpoint",
+      "intensity": 7,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "Through market sentiment and trade risk: Singapore's trade is over 3x GDP and its sea lanes pass the South China Sea, so a Taiwan or Japan-China crisis would hit it, but nothing is physically disrupted yet.",
+      "evidence": "Japan approves record defence spending and the option of nuclear-powered subs, and tells citizens to prepare for conflict; China warns Japan on nuclear weapons; the US rejects Beijing's account of Trump's Taiwan remarks; a think tank says 'time running out' as China bends the Taiwan Strait status quo (Nikkei); the Liaoning sets a far-sea training record; FMT flags Sabah's Balabac waters as a chokepoint."
+    },
+    {
+      "key": "oil_energy",
+      "intensity": 8,
+      "proximity": 4,
+      "trend": "steady",
+      "how_it_reaches_sg": "About 95% of Singapore's electricity comes from imported gas, partly LNG, and it is a top bunkering port: Gulf tanker and LNG disruption feeds into electricity tariffs, bunker costs and fuel prices.",
+      "evidence": "Brent at 88.23 (1d -1.6%, 5d +4.1%); oil gained over 5% this week as attacks spread beyond Hormuz (CNBC); a mine struck a tanker east of Hormuz and three more vessels were hit (Tasnim); a Singapore-flagged tanker was attacked (Hindustan Times); East of Suez bunker prices are up more than half since January (Engine); Asian refiners are rethinking Middle East contracts."
+    },
+    {
+      "key": "food",
+      "intensity": 7,
+      "proximity": 3,
+      "trend": "rising",
+      "how_it_reaches_sg": "Singapore imports over 90% of its food, and Asian rice is the staple most exposed to Indian export curbs, El Nino crop losses and energy costs.",
+      "evidence": "Rough rice up 5.8% in a day and 7.2% in 5 days (z +2.6); Indian ethanol makers urge a broken-rice export ban (Reuters); El Nino and the energy crisis threaten Vietnam's Mekong Delta rice crop (Nikkei); China steps up a food-security push for 2027 (SCMP); FAO warns El Nino threatens Southeast Asian agriculture."
+    },
+    {
+      "key": "environment",
+      "intensity": 6,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "Through El Nino heat and drought in the region, the risk of haze from Sumatra and Kalimantan fires in the dry season, and higher food prices.",
+      "evidence": "Singapore PSI 26-39 (good); Singapore to strengthen its transboundary haze law and Wilmar submits documents to the regulator; Thailand's PM orders governors to prepare for haze and fires and a warm El Nino winter; a Peru landslide kills 21, Paraguay floods displace thousands, and a severe heatwave builds in southern Australia."
+    },
+    {
+      "key": "migration",
+      "intensity": 4,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "Through regional instability and sea routes, mainly Rohingya and Myanmar outflows testing ASEAN, which Singapore chairs in 2027, rather than arrivals in Singapore.",
+      "evidence": "Rohingya seek justice and reparations after the ICJ genocide ruling, and Lowy says ASEAN's relevance is at stake; more than 90,000 Sudanese fled to Chad this year (UN); asylum policies harden in Belgium and Switzerland."
+    },
+    {
+      "key": "financial",
+      "intensity": 8,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "Through higher global rates and recession risk affecting Singapore bank shares, REITs, the STI, mortgage rates and jobs in a trade-dependent economy.",
+      "evidence": "The BOJ hikes to its highest rate since 1995 and signals more; central banks head into 2027 hiking (Bloomberg); banks are trading as if a recession is coming (CNBC) and 70% of CEOs fear one (Fortune); US 10-year at 4.98%; STI 1d -1.4%, 5d -4.5% (z -2.0) as of Dec 17. Wall Street rose a third day and VIX fell 14.7%."
+    },
+    {
+      "key": "pandemic",
+      "intensity": 8,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "Through regional travel, especially around Lunar New Year, and health advisories. There is no local outbreak in the inputs.",
+      "evidence": "China reports its first MERS cases since 2015 with one death (CNA, ST); WHO urges a pause in hostilities to curb Ebola in Congo and the IMF approves $755m; Pennsylvania measles cases reach 1,978; cholera hospitalises 150 in Mozambique; Vietnam's south goes on alert for outbreaks before Lunar New Year; holiday flu and Covid (NBC)."
+    },
+    {
+      "key": "shipping",
+      "intensity": 8,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "Singapore is a top transshipment and bunkering port, so Gulf attacks raise insurance, freight and bunker costs and shift trade flows through its port.",
+      "evidence": "Eight tankers hit as Iran escalates its Hormuz campaign (Splash247); Hormuz war-insurance costs rise (Bloomberg); eight nations call in Berlin for an end to attacks on commercial shipping (ST); fears that a pre-Lunar New Year rush will congest ports (Loadstar); the tanker market weakened in November."
+    }
+  ],
+  "markets": {
+    "mood": 0,
+    "mood_word": "mixed",
+    "summary": "Wall Street rose for a third day, with the S&P 500 up 1.5%, the Nasdaq up 1.9% and VIX down 14.7%, after Nvidia's surge on hints of more China chip sales. Micron's weak guidance capped the chip rally, so semiconductors were flat. Asian stocks rose and the yen firmed after the BOJ's hike to a 31-year high; the STI opened 0.84% higher on Friday after a 1.4% fall on Dec 17 left it near the bottom of its 60-day range.",
+    "top_stories": [
+      {
+        "headline": "Stocks close higher for a third day; Nasdaq jumped about 4% in the earlier rally as Nvidia surged about 12%",
+        "sentiment": 1,
+        "why": "Lutnick defended chip controls and Bessent hinted that more advanced chips could be sold to China, which revived the AI trade after weeks of selling."
+      },
+      {
+        "headline": "Micron flags pressure on chip demand from export controls and China weakness",
+        "sentiment": -1,
+        "why": "Its guidance and forecast of sharply lower smartphone and PC shipments pulled down Nvidia, Sandisk and other chip stocks and dampened Asian tech."
+      },
+      {
+        "headline": "Bank of Japan raises rates to a 31-year high and signals more hikes",
+        "sentiment": -1,
+        "why": "This adds to a global hiking cycle; the yen firmed but Japanese stocks still rose 1.1%."
+      },
+      {
+        "headline": "STI gains 0.4% and Singapore shares open 0.84% higher, tracking Wall Street's tech rally",
+        "sentiment": 1,
+        "why": "This is a rebound from a 4.5% five-day slide that left the index at z -2.0."
+      },
+      {
+        "headline": "Sembcorp jumps 2% on a Micron power deal and a $2.5b Senoko expansion",
+        "sentiment": 1,
+        "why": "Demand for electricity from chipmakers and data centres benefits Singapore-listed utilities."
+      }
+    ],
+    "sg_investor_note": "An STI and REIT holder has seen a sharp slide this week that is only starting to recover, while US tech exposure rebounded strongly but stays sensitive to chip export-control news. Rising global rates (BOJ, US 10-year near 5%) are the main pressure on REIT valuations; CPF and SSB balances don't move with prices."
+  },
+  "bottom_line": "A Singaporean is affected mainly through energy and food prices: Iran's tanker attacks have spread beyond Hormuz and hit a Singapore-flagged ship, and rice jumped almost 6% in a day on Indian export-curb and El Nino worries. Markets bounced with Wall Street, but the STI is still near the bottom of its two-month range. Locally the air is clean and there is no physical emergency; the direct daily risks are scams and a run of data breaches.",
+  "watch_next": [
+    "More Iranian mine or tanker attacks, especially on LNG carriers or Singapore-flagged ships, or Brent back above $90.",
+    "Whether India bans broken-rice exports, which would push food proximity toward direct impact.",
+    "Further MERS cases in China ahead of Lunar New Year travel, or any Singapore health advisory.",
+    "Whether the STI holds Friday's rebound or makes new lows as global rate hikes continue.",
+    "How far the Megaspeed probe reaches into Singapore firms, and Trump's decision on the Chinese car ban."
+  ]
+}
