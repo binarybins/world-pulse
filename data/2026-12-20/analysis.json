@@ -1,0 +1,218 @@
+{
+  "regions": [
+    {
+      "region": "singapore",
+      "mood": -1,
+      "mood_word": "uneasy",
+      "summary": "Singapore's coverage is dominated by trade and tech exposure to the US: Washington has barred 13 Singaporean firms from buying Nvidia chips, while PM Wong says the US is open to tariff relief if Singapore puts 'certain measures' in place. Locally, the run of data breaches continues with Seedly and MoneyMax, scammers stole BTS tickets, and ICA warns of waits of 2 hours or more at Woodlands over the holidays. The first RSAF F-35B was unveiled in Texas, and Singapore will open a High Commission in Ottawa.",
+      "top_stories": [
+        {
+          "headline": "US bans 13 Singaporean firms and dozens of others from buying Nvidia chips",
+          "sentiment": -2,
+          "why": "Following the Megaspeed probe, this puts Singapore's role as a chip and data-centre hub directly in the path of US export controls (The Edge Singapore)."
+        },
+        {
+          "headline": "US open to tariff relief for Singapore if it puts 'certain measures' in place: PM Wong",
+          "sentiment": 1,
+          "why": "A possible easing of US tariffs matters for a trade-dependent economy, though it comes with conditions that aren't spelled out in the inputs (Business Times)."
+        },
+        {
+          "headline": "Seedly and MoneyMax hit by data breaches; Seedly users' financial account details exposed",
+          "sentiment": -1,
+          "why": "These add to the MyRepublic and Drinkies.sg breaches, raising scam exposure for ordinary residents just as scammers stole at least $5,000 in BTS tickets."
+        },
+        {
+          "headline": "Expect waits of 2 hours or longer at Woodlands Checkpoint over the festive holidays: ICA",
+          "sentiment": -1,
+          "why": "A practical disruption for anyone crossing to Johor in the coming days."
+        },
+        {
+          "headline": "Singapore's first F-35B unveiled in Texas; Singapore to set up High Commission in Ottawa",
+          "sentiment": 0,
+          "why": "Defence and diplomatic milestones that strengthen ties but don't change daily life."
+        }
+      ]
+    },
+    {
+      "region": "world",
+      "mood": -3,
+      "mood_word": "tense",
+      "summary": "Iran has suspended shipping through the Strait of Hormuz until Sunday, and Iranian state media says more tankers are on fire east of the strait, while AFP analysis says the ships were hit by strikes, not mines. The Gulf war is widening: Houthis claim strikes on Saudi power stations and threaten Saudi Red Sea ports as Saudi-led jets hit Sanaa (Al Jazeera, ST). Elsewhere, Hamas accuses Israel's PM Eisenkot of disregarding the Gaza ceasefire, Israel launched a major West Bank operation (Al Jazeera), Bangladesh clashes killed five, and the US is moving to deport thousands of Somali refugees.",
+      "top_stories": [
+        {
+          "headline": "Iran suspends shipping through the Strait of Hormuz until Sunday as more tankers catch fire",
+          "sentiment": -2,
+          "why": "A halt at Hormuz, plus tankers on fire and both the US and Iran firing at ships (ABC), directly threatens Gulf oil and LNG flows to Asia."
+        },
+        {
+          "headline": "Houthis claim strikes on Saudi power stations and threaten Jeddah and all Saudi Red Sea ports",
+          "sentiment": -2,
+          "why": "It opens a second front on the Red Sea shipping route as Saudi-led strikes hit Sanaa (Al Jazeera, ST)."
+        },
+        {
+          "headline": "US Senate to probe how Trump took the US to war in Iran; Iran warns US troops of greater risks if conflict resumes",
+          "sentiment": -1,
+          "why": "Political pushback in Washington and Iranian threats show the war is unresolved (Reuters, Anadolu)."
+        },
+        {
+          "headline": "Hamas accuses Eisenkot of 'blatant disregard' for the Gaza ceasefire; Israel imposes sweeping West Bank restrictions",
+          "sentiment": -2,
+          "why": "The ceasefire looks fragile, a newborn died of cold in Gaza (ST), and Israel's biggest protest since Eisenkot took office shows domestic strain (AP)."
+        },
+        {
+          "headline": "US blames Russian spies for deadly Serbian factory explosions; Poland says Russia paid teenagers to deface monuments",
+          "sentiment": -1,
+          "why": "Russian sabotage in Europe keeps the Ukraine war's spillover risk high even as ceasefire talk continues (NYT)."
+        }
+      ]
+    },
+    {
+      "region": "china",
+      "mood": -1,
+      "mood_word": "frosty",
+      "summary": "On the domestic hot lists, people click on the cold snap, the higher risk of a magnitude 8 quake in Japan, Japan's interest in Iwo Jima, and Trump's remark that chips are made in 'China, more precisely Taiwan'; the pinned Baidu item is Xi shaking hands with world leaders. The state media lens (China edition of Google News) stresses Xi's prescription for world growth, rural work, cold-wave warnings across 11 provinces, Wang Yi launching the World AI Cooperation Organisation, and Iran's report of two more tankers ablaze at Hormuz. In foreign coverage, SCMP highlights Beijing's nuclear warning to Japan, the US rejecting Beijing's account of Trump's Taiwan remarks, US bills fast-tracking Taiwan arms sales, and the Fujian carrier's new YJ-15 missile.",
+      "top_stories": [
+        {
+          "headline": "Cold wave and freezing rain: central weather bureau warns temperatures 7C below normal across 11 provinces; Wuhan keeps a level-4 emergency response",
+          "sentiment": -1,
+          "why": "Both state media and the hot lists show winter weather disrupting daily life across central and southern China."
+        },
+        {
+          "headline": "China warns Japan on nuclear weapons after Tokyo revises its defence policy; North Korea, Russia and South Korea all condemn Japan on the same day (Toutiao)",
+          "sentiment": -1,
+          "why": "China-Japan friction is rising (SCMP), though an 80-member Kansai business delegation visiting Beijing (Baidu, Zhihu) suggests contact continues."
+        },
+        {
+          "headline": "US State Department calls Beijing's account of Trump's Taiwan remarks 'inaccurate' as Congress passes bills to fast-track Taiwan arms sales (SCMP)",
+          "sentiment": -1,
+          "why": "It undercuts the post-G20 thaw that state media presents, while Zhihu users debate Trump's 'chips made in China, more precisely Taiwan' remark."
+        },
+        {
+          "headline": "Wang Yi announces the China-led World AI Cooperation Organisation is formally operating",
+          "sentiment": 1,
+          "why": "State media presents it as global AI leadership; SCMP calls it a rival to the US Pax Silica chip bloc."
+        },
+        {
+          "headline": "China reports its first MERS cases since 2015, and Taiwan urges precautions after cases in Xinjiang",
+          "sentiment": -1,
+          "why": "This comes from foreign and regional coverage (AsiaOne, Lianhe Zaobao), not the hot lists, and matters before Lunar New Year travel."
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "key": "war",
+      "intensity": 8,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "The Iran war reaches Singapore through oil, LNG and shipping costs, and the Russia-Ukraine war through energy markets and Southeast Asians recruited to fight.",
+      "evidence": "US and Iran both fire at ships near Hormuz (ABC); Iran warns US troops of greater risks if conflict resumes; the US Senate will probe how Trump took the US to war in Iran (Reuters); Houthis strike Saudi power stations as Saudi-led jets hit Sanaa (Al Jazeera); Hamas accuses Eisenkot over the Gaza ceasefire; Russian shelling kills two in Zaporizhzhia; Russia checks claims on Thais lured to fight and an Indonesian wants to return home (Bangkok Post, CNA)."
+    },
+    {
+      "key": "regional_flashpoint",
+      "intensity": 7,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "Through market sentiment and trade risk: Singapore's trade is over 3x GDP and its sea lanes pass the South China Sea, so a Taiwan or Japan-China crisis would hit it, but nothing is physically disrupted yet.",
+      "evidence": "China warns Japan on nuclear weapons after Japan's defence overhaul (SCMP); the US rejects Beijing's account of Trump's Taiwan remarks and Congress fast-tracks Taiwan arms sales; a UN-backed tribunal says China has no historic rights to South China Sea resources (ST); the US-Philippines Balabac build-up brings HIMARS near Sabah; China issues rules for joint drills with foreign forces and arms the Fujian carrier with YJ-15 missiles."
+    },
+    {
+      "key": "oil_energy",
+      "intensity": 8,
+      "proximity": 4,
+      "trend": "rising",
+      "how_it_reaches_sg": "About 95% of Singapore's electricity comes from imported gas, partly LNG, and it is a top bunkering port: Gulf tanker and LNG disruption feeds into electricity tariffs, bunker costs and fuel prices.",
+      "evidence": "Brent back above $90 at 90.02 (1d +0.4%, 5d +6.2%); Iran suspends shipping through Hormuz until Sunday (Middle East Online, Economic Times); two to four tankers on fire east of Hormuz (Tasnim, Al Arabiya, Anadolu); an Indian tanker with 15 crew attacked; Houthis claim strikes on Saudi power stations; NYT says the Iran war could usher in a new energy world order."
+    },
+    {
+      "key": "food",
+      "intensity": 7,
+      "proximity": 3,
+      "trend": "rising",
+      "how_it_reaches_sg": "Singapore imports over 90% of its food, and Asian rice is the staple most exposed to Indian export curbs, El Nino crop losses and energy costs.",
+      "evidence": "Rough rice up another 3.3% in a day and 4.6% in 5 days (z +2.0); Indian ethanol makers urge rice export curbs (Business Recorder); the strongest El Nino in 76 years may hit farm output (NDTV Profit, Mena FN); Gulf shipping disruption is driving up food prices in Dubai (Arab Times); Afghanistan's 5 million facing emergency hunger (Toutiao); UN warns of famine risk in Taiz."
+    },
+    {
+      "key": "environment",
+      "intensity": 7,
+      "proximity": 3,
+      "trend": "rising",
+      "how_it_reaches_sg": "Through El Nino heat and drought in the region, the risk of haze from Sumatra and Kalimantan fires in the coming dry season, and higher food prices.",
+      "evidence": "The UN says the El Nino warming spell is the strongest ever recorded (AFP) and NYT says a record El Nino is disrupting global markets; Ecuador floods kill at least 12; Fiji extends its drought state of disaster; Wales and Italy in drought; CNA asks how to hold those responsible for this year's haze to account. Singapore PSI 26-30 (good)."
+    },
+    {
+      "key": "migration",
+      "intensity": 4,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "Through regional instability and sea routes, mainly Rohingya and Myanmar outflows testing ASEAN, which Singapore chairs in 2027, rather than arrivals in Singapore.",
+      "evidence": "Myanmar threatens to leave ASEAN over the Rohingya genocide ruling (CNA); Rohingya hope to return home as the ruling looms (AFP); the US moves to deport about 4,400 Somali refugees (NPR, Reuters); over 5,000 displaced in Sudan's Blue Nile need urgent aid."
+    },
+    {
+      "key": "financial",
+      "intensity": 8,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "Through higher global rates and recession risk affecting Singapore bank shares, REITs, the STI, mortgage rates and jobs in a trade-dependent economy.",
+      "evidence": "Goldman raises US recession odds to 20% and cuts its 2027 growth forecast; the ECB is set for a third rate hike after the BOJ's hike; Fortune warns of a cracking US housing market; US 10-year at 4.98%; STI 4705 (1d +0.4%, 5d -1.5%, z -1.9). Wall Street rose a third day and VIX fell 14.7%."
+    },
+    {
+      "key": "pandemic",
+      "intensity": 8,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "Through regional travel, especially around Lunar New Year, and health advisories. There is no local outbreak in the inputs.",
+      "evidence": "China confirms its first MERS cases since 2015 with one death, and Taiwan urges travellers to take precautions; WHO reports Nipah in India; Africa CDC says Ebola cases top 13,400 and the WHO chief is in eastern Congo; US measles deaths jump; Thailand ramps up dengue control. Singapore's CDA uses AI to forecast Covid and flu four weeks ahead."
+    },
+    {
+      "key": "shipping",
+      "intensity": 8,
+      "proximity": 3,
+      "trend": "rising",
+      "how_it_reaches_sg": "Singapore is a top transshipment and bunkering port, so Gulf and Red Sea attacks raise insurance, freight and bunker costs and shift trade flows through its port.",
+      "evidence": "Iran suspends all ship traffic through Hormuz until Sunday; tankers on fire east of the strait and AFP analysis says ships were hit by strikes, not mines; Houthis threaten Jeddah and all Saudi Red Sea ports after the Ras Isa operation (ST); a Panama-flagged tanker hit by a drone in the Black Sea."
+    }
+  ],
+  "markets": {
+    "mood": 0,
+    "mood_word": "mixed",
+    "summary": "Friday's close is unchanged in the inputs: Wall Street rose a third day (S&P 500 +1.5%, Nasdaq +1.9%, VIX -14.7%) on renewed AI optimism, while Micron's guidance kept semiconductors flat and Asian stocks rose after the BOJ hike. The macro backdrop is darker, with Goldman lifting US recession odds to 20%, the ECB set to hike again and Brent back above $90 as Iran halts Hormuz traffic. The STI gained 0.4% but remains near the bottom of its 60-day range (z -1.9).",
+    "top_stories": [
+      {
+        "headline": "Stocks close higher for a third day, but Micron weighs on the chip rally",
+        "sentiment": 1,
+        "why": "The Dow rose 1.2% and Nvidia jumped as Lutnick defended China chip controls, reviving the AI trade after weeks of selling."
+      },
+      {
+        "headline": "Goldman raises US recession odds to 20% and cuts its 2027 growth forecast",
+        "sentiment": -1,
+        "why": "It cites AI spending concerns and Fed risk, and JPMorgan asks whether Wall Street has already priced in a recession."
+      },
+      {
+        "headline": "ECB set to close the year with a third rate hike, after the BOJ's hike to a 31-year high",
+        "sentiment": -1,
+        "why": "A global hiking cycle pressures rate-sensitive assets such as REITs."
+      },
+      {
+        "headline": "US bans 13 Singaporean firms from buying Nvidia chips as US export controls blacklist 47 entities",
+        "sentiment": -1,
+        "why": "It brings chip-control risk onto Singapore's own doorstep, alongside Micron's warning about export controls and China weakness."
+      },
+      {
+        "headline": "Singapore market ends in the green as Sembcorp jumps 2% on a Micron power deal",
+        "sentiment": 1,
+        "why": "The STI gained 0.4% on trading above S$2.3 billion, rebounding from a sharp weekly slide, with utilities benefiting from data-centre demand."
+      }
+    ],
+    "sg_investor_note": "An STI and REIT holder has had a weak fortnight with only a small Friday rebound, and the ECB and BOJ hikes plus a US 10-year near 5% keep pressure on REIT valuations. US tech exposure bounced but stays sensitive to chip export-control news; CPF and SSB balances don't move with prices."
+  },
+  "bottom_line": "A Singaporean is affected mainly through energy and food prices: Iran has halted shipping through Hormuz until Sunday with more tankers on fire, Brent is back above $90, and rice rose another 3.3% as the UN calls this El Nino the strongest on record. The US blacklisting of 13 Singaporean firms from Nvidia chips brings trade risk closer to home. Locally the air is clean and there is no emergency; the direct daily risks are scams, a run of data breaches and long holiday queues at Woodlands.",
+  "watch_next": [
+    "Whether Iran reopens Hormuz on Sunday as announced, or extends the halt or hits an LNG carrier.",
+    "Houthi follow-through on threats to Saudi Red Sea ports, which would squeeze a second shipping route.",
+    "India imposing rice or broken-rice export curbs, which would push food proximity toward direct impact.",
+    "Which Singapore firms are on the US Nvidia ban list, and what 'measures' the US wants for tariff relief.",
+    "Further MERS cases in China ahead of Lunar New Year travel, or any Singapore health advisory."
+  ]
+}
