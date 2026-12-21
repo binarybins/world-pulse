@@ -1,0 +1,218 @@
+{
+  "regions": [
+    {
+      "region": "singapore",
+      "mood": -1,
+      "mood_word": "uneasy",
+      "summary": "The chip story dominates: the Government appointed an inspector under the Companies Act to probe Megaspeed and widened the probe to three more firms, Shanmugam says Singapore is prepared to consider new laws against abuse of chip export controls, and a minister says protecting Singapore's reputation is essential to keep access to advanced chips as the US Congress passes a sweeping export-control bill. Jobs news is mixed: employment rose by 25,100 in Q3 but retrenchments climbed, PMET vacancies fell, and a MOM survey finds more firms cutting hiring and headcount as they adopt AI. Next door, Malaysia's political crisis deepens as UMNO/BN withdraw from Anwar's government and the ringgit hits over one-year lows; locally there is another data incident (Aspial Lifestyle app) and INTERPOL flags a nearly $17m scam on a Singapore company.",
+      "top_stories": [
+        {
+          "headline": "Singapore appoints inspector to investigate Megaspeed and three more firms as US Congress passes chip export-control bill",
+          "sentiment": -1,
+          "why": "Singapore's standing as an AI and data-centre hub depends on keeping US chip access; ministers stress reputation and possible new laws (ST, Reuters, CNA)."
+        },
+        {
+          "headline": "More firms cutting hiring and headcount as they adopt AI; retrenchments climb and PMET vacancies fall in Q3",
+          "sentiment": -1,
+          "why": "Total employment rose, but more than half of AI-adopting firms say entry-level workers are affected, and UOB says labour softness may open the door to MAS easing (ST, FXStreet)."
+        },
+        {
+          "headline": "UMNO/BN withdraw from Anwar's unity government; Malaysian stocks and ringgit hit over one-year lows",
+          "sentiment": -1,
+          "why": "Political instability in Singapore's closest neighbour, which supplies pipeline gas and part of its water, weighs on regional sentiment (CNA, ST business, NST)."
+        },
+        {
+          "headline": "Aspial Lifestyle app user data exposed; scam involving nearly $17m from a Singapore company among the region's highest-value cases: INTERPOL",
+          "sentiment": -1,
+          "why": "The run of breaches and large scams keeps fraud risk high for residents and firms (ST)."
+        },
+        {
+          "headline": "Veteran diplomat Burhan Gafoor appointed Singapore's ambassador to the US",
+          "sentiment": 1,
+          "why": "An experienced envoy goes to Washington as chip access and US ties become a live policy issue (ST)."
+        }
+      ]
+    },
+    {
+      "region": "world",
+      "mood": -3,
+      "mood_word": "tense",
+      "summary": "The Iran war grinds on: a bulker and a tanker were hit within 90 minutes in the Strait of Hormuz, Iran reports tankers ablaze after striking mines, a fourth tanker was hit off Iraq, and the US reportedly struck Iranian targets in Iraq; Netanyahu urges striking Iran 'with or without the US' while Trump blames Democrats after the Pentagon funding bill failed and floats invading Cuba (CNN). In Gaza, Israeli shelling of an UNRWA building killed at least three, a drone attack in Sudan killed over 40 civilians (MSF), famine is projected in parts of South Sudan, and NATO deploys anti-drone assets to Romania as Black Sea attacks mount. The US House unanimously passed the chip export-control bill, and US Christmas travel faces snowstorms and tornadoes.",
+      "top_stories": [
+        {
+          "headline": "Bulker and tanker hit in Strait of Hormuz within 90 minutes; Iran reports tankers ablaze after hitting mines; fourth tanker hit off Iraq",
+          "sentiment": -2,
+          "why": "Gulf shipping attacks are widening rather than easing, keeping energy flows to Asia at risk (TradeWinds, Anadolu, Malay Mail, BBC)."
+        },
+        {
+          "headline": "US Senate fails to pass the defence bill, set to break a 65-year streak; Trump says Iran was given a 'hope certificate'",
+          "sentiment": -1,
+          "why": "Partisan deadlock over funding the Iran war is now blocking the whole Pentagon budget (SCMP, Al Jazeera)."
+        },
+        {
+          "headline": "Netanyahu urges striking Iran 'with or without the US' as Israel tightens protection for a minister warning of 'Netanyahu's intifada'",
+          "sentiment": -2,
+          "why": "Israeli politics is pushing toward further escalation with Iran while domestic unrest grows (Al Jazeera, Guardian)."
+        },
+        {
+          "headline": "Sudan drone attack kills over 40 civilians; famine projected in parts of South Sudan by March",
+          "sentiment": -2,
+          "why": "Two overlapping humanitarian crises in Africa are worsening, per MSF, the UN and Reuters."
+        },
+        {
+          "headline": "NATO allies deploy anti-drone assets to Romania as Black Sea attacks mount; Russia linked to deadly Serbia factory blasts",
+          "sentiment": -1,
+          "why": "The Russia-Ukraine war keeps spilling over into NATO and Balkan territory (Reuters, Al Jazeera)."
+        }
+      ]
+    },
+    {
+      "region": "china",
+      "mood": -1,
+      "mood_word": "frosty",
+      "summary": "On the domestic hot lists, the pinned Baidu item is Xi hearing John Lee's work report; users click on Tokyo's house-price slump, former official Yi Lianhong being expelled from the Party, DeepSeek charging ordinary users for the first time, a girl's death after drinking an industrial liquid the maker first called sulphuric acid, and People's Daily on the near-dead pork scandal, alongside calls for rate cuts. The state media lens (China edition of Google News) features Xi praising the Hong Kong and Macau leaders, Hainan's free-trade port one year after customs closure, a warning about Japan's new security documents, and cold-weather defences. Foreign coverage, led by SCMP, focuses on the US Congress passing sweeping chip export controls, the EU's WTO challenge on dairy duties, US visa revocations for alleged Party-linked figures in Panama and Jamaica, and Trump's 'made in China' remark unsettling Taipei; US outlets report China's first MERS cases in over a decade, with one death.",
+      "top_stories": [
+        {
+          "headline": "US Congress passes sweeping chip export controls targeting China, pending Trump's signature",
+          "sentiment": -1,
+          "why": "SCMP and Al Jazeera report it as a major tightening, and Zhihu users note it even covers model distillation; Toutiao carries a commentator saying the US can't decide whether China buys chips."
+        },
+        {
+          "headline": "China confirms three MERS cases to the WHO, one fatal, its first outbreak in more than a decade",
+          "sentiment": -1,
+          "why": "Foreign outlets (ABC, New Scientist, Al Jazeera) cover it while ST quotes experts calling it unusual but not alarming; it does not appear on the domestic hot lists."
+        },
+        {
+          "headline": "Former official Yi Lianhong expelled from the Party for serious violations",
+          "sentiment": 0,
+          "why": "Anti-corruption news trends on Baidu and Toutiao, which calls him 'boundlessly greedy'."
+        },
+        {
+          "headline": "Girl dies after drinking industrial liquid; maker first said sulphuric acid, then diluted hydrofluoric acid, delaying treatment",
+          "sentiment": -1,
+          "why": "A product-safety tragedy that tops Zhihu debate, alongside People's Daily commentary on the near-dead pork scandal (hot lists)."
+        },
+        {
+          "headline": "China to raise pensions next year, tilted toward those on low payouts",
+          "sentiment": 1,
+          "why": "A concrete household benefit reported by SCMP citing CCTV, while Toutiao pundits call for rate cuts to steady housing and stocks."
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "key": "war",
+      "intensity": 8,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "The Iran war reaches Singapore through oil, LNG and bunker costs and shipping insurance; the Russia-Ukraine war reaches it through energy markets.",
+      "evidence": "US reportedly struck Iranian targets in Iraq (ST); an Iranian 'expert' killed in a targeted assassination (Al Jazeera); Netanyahu urges striking Iran with or without the US; the NDAA fails over Iran war funding; Trump floats invading Cuba (CNN); Ukraine strikes the Crimean Bridge and rail is suspended; NATO deploys anti-drone assets to Romania; Israeli shells kill 3 at an UNRWA warehouse in Gaza; a Sudan drone strike kills 40+ (MSF); engine.online says the Gulf war nearly tripled LNG bunker prices in 2026."
+    },
+    {
+      "key": "regional_flashpoint",
+      "intensity": 7,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "Through market sentiment and trade risk: Singapore's trade is over 3x GDP and its sea lanes pass the South China Sea, so a Taiwan or Japan-China crisis would hit it, but nothing is physically disrupted.",
+      "evidence": "China's Liaoning carrier completes a record two-month deployment in the South China, Sulu and Celebes seas without a port call (USNI, GMA); satellite images show a fourth catapult on the Type 004 carrier (SCMP); Taiwan calls the planned Xiamen bridge a tool for invasion (Taipei Times); Trump's 'made in China' chip remark unsettles Taipei; a former TAO official says Strait tensions will rise before 2028; state media warns about Japan's new security documents; the Philippines and Cambodia team up on South China Sea security research."
+    },
+    {
+      "key": "oil_energy",
+      "intensity": 8,
+      "proximity": 4,
+      "trend": "steady",
+      "how_it_reaches_sg": "About 95% of Singapore's electricity comes from imported gas, partly LNG, and it is a top bunkering port: Gulf tanker and LNG disruption feeds into electricity tariffs, bunker costs and fuel prices.",
+      "evidence": "Bulker and tanker hit within 90 minutes in Hormuz (TradeWinds, Ship & Bunker); Iran reports two tankers ablaze after striking mines (Anadolu); fourth tanker hit by drones off Iraq (Malay Mail); Iran vows to break the US blockade; Kpler sees Qatar LNG exports constrained; Malaysia expects El Nino to raise power demand and tighten supply (ST); Brent 88.73 (1d -1.4%, 5d +4.7%); oil settles higher as attacks outweigh oversupply concerns (Reuters)."
+    },
+    {
+      "key": "food",
+      "intensity": 7,
+      "proximity": 3,
+      "trend": "rising",
+      "how_it_reaches_sg": "Singapore imports over 90% of its food, and Asian rice is the staple most exposed to El Nino crop losses in India and the region, Indian export policy and energy costs.",
+      "evidence": "Rough rice 19.64 (1d +1.4%, 5d +6.9%, z +2.2) and Bloomberg reports rice futures at their highest since 2008 as a fresh inflation risk; El Nino threatens India's rabi harvest and raises fears of costlier food (NDTV, NewsBytes); famine projected in three areas of South Sudan by March (WFP, Reuters); Sudan community kitchens struggle as food prices soar; Kopitiam's year-end 50-cent drinks offer small local relief."
+    },
+    {
+      "key": "environment",
+      "intensity": 7,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "Through El Nino heat and drought in the region, the risk of haze from Sumatra and Kalimantan fires in the coming dry season, regional power demand, and higher food prices.",
+      "evidence": "Malay Mail says El Nino threatens to cut Malaysian rainfall by up to 60%; Australia's third major heatwave brings catastrophic bushfire conditions not seen since 2019-20 (Guardian); Ecuador El Nino floods kill 19; Save the Children calls this the strongest El Nino on record; Indonesia's Supreme Court issues a landmark ruling on haze-causing fires (Eco-Business) and Bumitama Agri submits documents requested by NEA (Lianhe Zaobao); Singapore forecasts emissions rising until 2035 (ST). Singapore PSI 37-45 (good)."
+    },
+    {
+      "key": "migration",
+      "intensity": 4,
+      "proximity": 2,
+      "trend": "steady",
+      "how_it_reaches_sg": "Through regional instability and sea routes, mainly Rohingya and Myanmar outflows and trafficking that test ASEAN, which Singapore chairs in 2027, rather than arrivals in Singapore.",
+      "evidence": "Thailand rescues 240 Bangladeshis and Rohingya from trafficking camps on islands off Krabi and opens a trafficking probe (Reuters, BBC, CNA); Satun steps up patrols; ICE prepares arrests of Somali refugees (CBS); nearly 4,000 unaccompanied minors stranded in Ceuta (ST); EU eyes an asylum freeze for mass arrivals (Anadolu)."
+    },
+    {
+      "key": "financial",
+      "intensity": 8,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "Through higher global rates and recession risk affecting Singapore bank shares, REITs, mortgage rates and jobs in a trade-dependent economy, plus regional currency stress.",
+      "evidence": "US 10-year yield 5.01%; Reuters says the Fed could be hiking 'into a recession'; Australia may already be in a mild recession (AMP, Bloomberg); another record borrowing wave could shake markets in 2027 with weaker-borrower premiums jumping (ST); Malaysian stocks and ringgit at over one-year lows on political crisis; Singapore retrenchments climb and UOB says labour softness may open the door to MAS easing; Finland bankruptcies at 1990s highs."
+    },
+    {
+      "key": "pandemic",
+      "intensity": 8,
+      "proximity": 2,
+      "trend": "rising",
+      "how_it_reaches_sg": "Through regional travel, especially with China around Lunar New Year, and health advisories. There is no local outbreak in the inputs.",
+      "evidence": "China confirms three MERS cases to the WHO, one fatal, its first in over a decade, with New Scientist noting concern over how it is spreading and ST quoting experts calling it unusual but not alarming; the WHO chief says Congo's record Ebola outbreak could last until a vaccine is ready as violence disrupts the response; a US 'tripledemic' of viruses and measles; bird flu outbreaks in Hungary and the US."
+    },
+    {
+      "key": "shipping",
+      "intensity": 8,
+      "proximity": 3,
+      "trend": "steady",
+      "how_it_reaches_sg": "Singapore is a top transshipment and bunkering port, so Gulf and Red Sea attacks raise insurance, freight and bunker costs and shift trade flows through its port.",
+      "evidence": "Lloyd's List: tanker rates still far exceed pre-crisis levels and a Red Sea attack lifts container futures; Gulf shipping attacks intensify as security risks spread (Global Trade Magazine); KMTC takes slots on a Far East-Red Sea service; Saudi pushes Red Sea tourism despite Houthi attacks; Baltimore bridge disaster drives a third reinsurance hike for container ship owners (TradeWinds)."
+    }
+  ],
+  "markets": {
+    "mood": 0,
+    "mood_word": "mixed",
+    "summary": "Wall Street closed higher for a fourth straight day (S&P 500 +0.7%, VIX 17), and Asian markets followed with the STI up about 1.5% on Monday as banks gained (Business Times, Lianhe Zaobao); the indicator table still shows Friday's STI close. Under the surface, chip stocks fell (SOX -0.7%), Anthropic had its worst drop since its IPO, and the US Congress passed chip export controls, while Malaysian stocks and the ringgit hit over one-year lows. The US 10-year is at 5.01% and markets await US PCE inflation on Dec 23.",
+    "top_stories": [
+      {
+        "headline": "Singapore stocks rise as banks gain; STI up 1.5% as US tech lifts Asian markets",
+        "sentiment": 1,
+        "why": "Banks led a rebound after last week's 1.5% fall, helped by the US rally (Business Times, Yahoo Finance SG)."
+      },
+      {
+        "headline": "Wall Street closes higher for a fourth straight day as Alphabet and Meta climb",
+        "sentiment": 1,
+        "why": "AI optimism and improving risk appetite lifted US indices while the dollar dipped (ST, Reuters, Nasdaq)."
+      },
+      {
+        "headline": "US Congress passes sweeping chip export controls; US chip stocks fall and Anthropic has its worst drop since IPO",
+        "sentiment": -1,
+        "why": "Semiconductor and AI names face policy risk, with the bill now awaiting Trump's signature (SCMP, Nikkei Asia, Bloomberg, 21 Caijing)."
+      },
+      {
+        "headline": "Malaysian stocks and ringgit hit over one-year lows as BN withdraws support for Anwar",
+        "sentiment": -1,
+        "why": "Political risk next door hits regional equities and currencies (ST business)."
+      },
+      {
+        "headline": "Another record wave of borrowing could shake global markets in 2027; Fed could hike 'into a recession'",
+        "sentiment": -1,
+        "why": "Credit premiums for weaker borrowers have jumped and US yields sit near 5% ahead of PCE data (ST, Reuters)."
+      }
+    ],
+    "sg_investor_note": "STI and bank-heavy holdings recovered part of last week's loss, but REITs stay sensitive to a US 10-year at about 5%, Malaysian exposure is hit by political risk, and US/regional chip and AI exposure faces the new export-control bill. CPF and SSB balances don't move with prices."
+  },
+  "bottom_line": "A Singaporean is affected mainly through energy and food prices: more tankers and a bulker were hit near Hormuz, and rice futures are at their highest since 2008 as El Nino threatens India's harvest. Closer to home, the chip export-control crackdown puts Singapore's AI hub under scrutiny, Malaysia's political crisis is shaking the ringgit, and more firms are cutting hiring as they adopt AI. Locally the air is good and there is no emergency; China's first MERS cases in a decade are worth watching ahead of Lunar New Year travel.",
+  "watch_next": [
+    "More tanker or LNG carrier hits in Hormuz or off Iraq, or any Israeli strike on Iran, which would push energy costs higher.",
+    "Rice prices and any Indian export curbs as El Nino shrinks the rabi harvest; that could move food proximity to direct impact.",
+    "Whether China's MERS cluster grows or shows human-to-human spread, and any Singapore travel advisory.",
+    "Trump's signature on the chip export-control bill and the outcome of Singapore's Megaspeed inspection.",
+    "Malaysia's government crisis and ringgit, plus US PCE inflation on Dec 23 for rates and REITs."
+  ]
+}
