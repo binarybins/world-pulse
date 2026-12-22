@@ -1,0 +1,75 @@
+{
+ "regions": [
+  {
+   "region": "singapore",
+   "mood": -1,
+   "mood_word": "uneasy",
+   "summary": "Local coverage mixes good news with pressure on jobs and costs. The RTS Link fares are set and the East Coast depot and new stations open on Dec 26. Against that, Malaysia's political turmoil after BN quit Anwar's government, a MOM survey showing firms cutting hiring as they adopt AI, Grab fee rises from January, and the 13 Singapore firms on the latest US trade blacklist keep the tone cautious (ST, CNA).",
+   "top_stories": [
+    {"headline": "Anwar vows to serve full term after BN quits government; political jitters unsettle investors", "sentiment": -1, "why": "Instability next door has already pushed Malaysian stocks and the ringgit to over one-year lows, and it touches Singapore's trade, water and RTS links."},
+    {"headline": "More firms cutting hiring and headcount as they adopt AI: MOM survey", "sentiment": -1, "why": "More than half of AI-adopting firms say entry-level workers are affected, and Q3 data shows retrenchments up and fewer PMET vacancies even as employment rose."},
+    {"headline": "Who are the 13 Singapore firms hit by the latest US trade blacklist?", "sentiment": -1, "why": "With Congress passing chip export controls, Singapore's role as a billing hub for firms like Nvidia is under closer US scrutiny (ST)."},
+    {"headline": "RTS Link fares set at S$9 from Singapore, RM9 from Johor Bahru; East Coast depot and new TEL, DTL stations open Dec 26", "sentiment": 1, "why": "Concrete transport upgrades for daily commuters and the cross-border link."},
+    {"headline": "Grab rides and deliveries to cost more from January 2027 as platform fees rise", "sentiment": -1, "why": "A small but direct addition to everyday living costs, alongside reports that Singaporeans expect cost pressures to persist in 2027."}
+   ]
+  },
+  {
+   "region": "world",
+   "mood": -3,
+   "mood_word": "tense",
+   "summary": "The Iran war still dominates: Hegseth is summoned to testify on Jan 12, Iran vows to answer an attack that killed Iranians in Iraq, tankers hit mines in Hormuz and the Houthis struck a tanker and Saudi oil facilities. The NYT reports the US is ramping up planning for possible strikes on Cuba, while Russia and Ukraine trade attacks on bridges ahead of a first Christmas ceasefire. Health worries add to the gloom: MERS in China, Ebola near 13,700 cases in DR Congo, measles in Europe and the US, and a US 'tripledemic'.",
+   "top_stories": [
+    {"headline": "Iran war: Hegseth summoned to testify Jan 12; Iran vows response to attack that killed Iranians in Iraq", "sentiment": -2, "why": "The war keeps escalating on several fronts while US domestic politics turns against how it is run (Reuters, CBS, Al Jazeera)."},
+    {"headline": "Tankers hit mines in Hormuz; Houthis strike tanker off Saudi oil terminal and Saudi oil facilities", "sentiment": -2, "why": "Direct attacks on oil supply pushed Brent up about 10% in five days (Anadolu, TradeWinds, OilPrice)."},
+    {"headline": "US ramps up planning for possible strikes on Cuba", "sentiment": -1, "why": "A potential new US military front, reported by the NYT, as Al Jazeera describes blackouts and soaring prices in Cuba."},
+    {"headline": "Russia and Ukraine step up attacks ahead of first Christmas ceasefire; Europe dismisses Kushner's Ukraine ultimatum", "sentiment": -1, "why": "A ceasefire is scheduled but strikes on Kyiv and Zaporizhzhia intensify and the diplomacy is fractious (BBC, DW, Politico)."},
+    {"headline": "Israel's new PM Eisenkot meets Trump at Mar-a-Lago as Netanyahu urges toppling the new government", "sentiment": 0, "why": "Israel's leadership change could shift the Iran war and Lebanon, where Macron proposes a new multinational force."}
+   ]
+  },
+  {
+   "region": "china",
+   "mood": -1,
+   "mood_word": "defensive",
+   "summary": "Official media lead with Xi chairing a Politburo Standing Committee meeting on earthquake relief in Huining, Gansu, and with diplomacy (Wang Yi's call with Kallas, Wang Huning in Vietnam), while the semiconductor industry association tells firms to drop any 'illusions' after the US export-control bill. Domestic hot lists are dominated by the Liuyang fireworks factory blast report (38 dead, 73 officials held accountable), pensions, the fuel price change on Dec 24 and JD's investment in Dreame. Foreign coverage (SCMP, AP) centres on the chip bill and Beijing's threatened countermeasures, Taiwan's coastal defence overhaul, and MERS cases.",
+   "top_stories": [
+    {"headline": "US Congress passes sweeping chip export controls; China threatens countermeasures", "sentiment": -2, "why": "All three lenses cover it: SCMP and AP on the bill, the China Semiconductor Industry Association urging no 'illusions', and Zhihu users asking how it hits SMIC."},
+    {"headline": "Liuyang fireworks factory explosion investigation: 38 dead, 73 officials held accountable", "sentiment": -1, "why": "Tops the Toutiao and Zhihu domestic lists; the report blames workers' rule violations."},
+    {"headline": "Politburo Standing Committee meeting on Huining, Gansu earthquake relief, chaired by Xi", "sentiment": -1, "why": "The lead item in the state-media lens, which signals a serious disaster even though the inputs give no casualty figure."},
+    {"headline": "China reports first MERS cases in over a decade, one fatal; source still unexplained", "sentiment": -1, "why": "Foreign lens (BBC, CNA, Taipei Times); experts call it unusual but not alarming, and it does not appear on the domestic lists."},
+    {"headline": "Wang Yi urges EU to treat China as partner, not rival, while EU files WTO dairy challenge", "sentiment": 0, "why": "SCMP and state media describe a constructive call even as trade frictions continue."}
+   ]
+  }
+ ],
+ "themes": [
+  {"key": "war", "intensity": 8, "proximity": 3, "trend": "steady", "how_it_reaches_sg": "Through the Iran war's effect on oil, LNG and shipping costs that Singapore imports, and through great-power tensions that hit its trade and markets.", "evidence": "Hegseth summoned on the Iran war (ST, NYT, CNBC); Iran says an attack that killed Iranians in Iraq will not go unanswered (Reuters); US planning possible Cuba strikes (NYT); Russia strikes Kyiv before a Christmas ceasefire and Ukraine claims its first FP-7 ballistic missile strike (DW, CNA); ST notes Singapore gasoil backwardation back to pre-war levels."},
+  {"key": "regional_flashpoint", "intensity": 7, "proximity": 2, "trend": "steady", "how_it_reaches_sg": "A South China Sea or Taiwan incident would threaten sea lanes next to Singapore and regional trade and sentiment.", "evidence": "Liaoning carrier ends a record two-month deployment without a port call as China appears to test a giant replenishment ship (SCMP, Marine Insight); Taiwan overhauls coastal defence against PLA grey-zone activity (SCMP); Xinhua publicises Xianbin Jiao; Japan plans an 18-fold rise in arms exports. A minor M4.1 quake in the Strait of Malacca off Batu Pahat."},
+  {"key": "oil_energy", "intensity": 8, "proximity": 4, "trend": "rising", "how_it_reaches_sg": "About 95% of Singapore's electricity comes from imported gas, partly LNG priced off oil, so higher crude and Gulf disruption feed into electricity tariffs, pump prices and transport costs.", "evidence": "Brent 91.52 (1d +1.0%, 5d +10.0%); Brent Surges to $94 (OilPrice); Houthis strike Saudi oil facilities, crude up over 3% (BigGo); Iran reports two tankers on fire after hitting mines in Hormuz (Anadolu); RBC warns of $120 crude; ST: oil up as Middle East attacks stoke supply uncertainty. Offsetting: Singapore gasoil backwardation back to pre-war levels."},
+  {"key": "food", "intensity": 7, "proximity": 3, "trend": "rising", "how_it_reaches_sg": "Singapore imports over 90% of its food, so rice and palm oil price spikes from El Nino and possible Indian export curbs show up in local grocery and hawker prices.", "evidence": "Rough rice 19.71 (1d +2.5%, 5d +7.3%, z +2.2); Lianhe Zaobao: US rice futures at an 18-year high with weather risks to Southeast Asian rice; BigMint on potential Indian rice restrictions; El Nino may push palm oil prices higher in 2027; famine warnings for South Sudan and Yemen's Taiz."},
+  {"key": "environment", "intensity": 7, "proximity": 3, "trend": "steady", "how_it_reaches_sg": "A record El Nino brings drought and fire risk to Sumatra and Kalimantan, which means haze, plus lower rainfall in Johor and Malaysia and pressure on crops.", "evidence": "WMO: exceptional El Nino peaks in January and stays very strong through March, impacts into 2027 (CNA, ST, Guardian); Lianhe Zaobao: El Nino set to cut Malaysia's rainfall and raise power demand; ST on Singapore's haze-law probe of firms; ASEAN haze COP-21. Air in Singapore is good today (PSI 31-35)."},
+  {"key": "migration", "intensity": 4, "proximity": 2, "trend": "steady", "how_it_reaches_sg": "Through regional trafficking and sea routes (Rohingya, Myanmar refugees) and instability in neighbouring countries, not mass arrivals.", "evidence": "Thai police screen Bangladeshis and Rohingya in Krabi and arrest a trafficking-camp suspect (Nation, ST); five Myanmar refugees charged over a robbery-murder in Pagoh, Johor (Malay Mail); Yemen displacement soaring (UNHCR); US gives Somali refugees until Feb 15 to self-deport."},
+  {"key": "financial", "intensity": 8, "proximity": 3, "trend": "steady", "how_it_reaches_sg": "High US rates and recession risk move STI, REITs and the Singdollar; Malaysia's political crisis and US export controls hit regional markets and Singapore-based firms.", "evidence": "US 10-year 5.01%; StoneX 2027 outlook on rate hikes and recession fears; US recession risk rises in 2027 (Business Standard); ST: another record borrowing wave could shake markets, weaker borrowers' premiums jumping; 13 Singapore firms on US blacklist; Malaysian stocks and ringgit at one-year lows; UOB Kay Hian data breach widens by 10,000 clients."},
+  {"key": "pandemic", "intensity": 8, "proximity": 2, "trend": "steady", "how_it_reaches_sg": "As a travel hub with heavy China traffic, Singapore would see imported cases first; seasonal flu and measles already raise local caseloads.", "evidence": "China's first MERS outbreak in a decade, one dead and the source unexplained (BBC, Taipei Times, CDC monitoring); Ebola nears 13,700 cases and 6,800 deaths in DR Congo (Contagion Live); measles quarantine in Basel and over 500 cases in New York; CNA: Singapore flu cases to stay elevated; ST: Singapore measles cases fourth-highest in a decade."},
+  {"key": "shipping", "intensity": 8, "proximity": 3, "trend": "steady", "how_it_reaches_sg": "Singapore's port, bunkering and trade (over 3x GDP) depend on Gulf and Red Sea routes; attacks raise freight and insurance costs that pass into import prices.", "evidence": "Houthis hit a tanker off a key Saudi oil terminal in the Red Sea (TradeWinds); tankers mined in Hormuz (Anadolu); US-listed tanker shares surge as Iran steps up attacks; Engine: Hormuz war reshaped East of Suez bunker markets; Kuehne+Nagel calls 2026 a year of disruption for container shipping."}
+ ],
+ "markets": {
+  "mood": -2,
+  "mood_word": "jittery",
+  "summary": "Chips sold off after the US Congress passed AI chip export controls aimed at China and S&P cut Nvidia's credit rating: the Philadelphia semiconductor index fell 4.6%, the Nasdaq 1.1% and the S&P 500 0.4%, ending a four-day rally, with Nvidia down 4% and Marvell 9% at midday (Nasdaq, CNBC). Asian tech followed, with KOSPI and KOSDAQ down about 2%, while Singapore stocks held up (STI +0.2% despite weaker banks, Business Times). Brent is up about 10% in five days on Middle East attacks, the US 10-year sits at 5.01%, and markets await US PCE inflation on Dec 23.",
+  "top_stories": [
+   {"headline": "Chip stocks tumble as US Congress passes export-control bill targeting China", "sentiment": -2, "why": "The SOX fell 4.6% and the selling spread to Korea and the rest of Asian tech (CNA, Businesskorea)."},
+   {"headline": "S&P downgrades Nvidia one notch on governance concerns and export scrutiny", "sentiment": -1, "why": "A rare credit cut for the AI bellwether added to the chip sell-off (Nikkei Asia, Yahoo Finance)."},
+   {"headline": "Oil rallies as Middle East attacks stoke supply uncertainty; Brent near $91-94", "sentiment": -1, "why": "Tanker and Saudi facility attacks lift energy costs and inflation risk just as central banks weigh hikes (ST, OilPrice)."},
+   {"headline": "Singapore stocks rise despite drag from local banks; STI up 0.2%", "sentiment": 1, "why": "Singapore defied the regional tech-led drop, helped by its low tech weighting (Business Times, Yahoo Finance)."},
+   {"headline": "Malaysian stocks steady as Anwar says he will serve full term after BN exit", "sentiment": 0, "why": "After one-year lows, Malaysian shares and the ringgit firmed slightly, but political risk remains (The Edge Malaysia, ST)."}
+  ],
+  "sg_investor_note": "STI and REIT holders were shielded from the chip sell-off but remain exposed to 5% US yields and to Malaysian political risk through regional equities. US tech and semiconductor exposures took the direct hit from the export-control bill; CPF and SSB balances don't move with these prices."
+ },
+ "bottom_line": "A Singaporean is mostly affected through prices. Brent is up about 10% in five days after attacks on tankers and Saudi oil facilities, and rice futures are at an 18-year high as a record El Nino peaks, which points to higher electricity, transport and food costs ahead. Closer to home, Malaysia's political crisis, US export controls that name 13 Singapore firms, and AI-driven hiring cuts weigh on jobs and markets, but the air is clean and there is no local emergency.",
+ "watch_next": [
+  "Whether Brent holds above $90 after the Houthi strikes on Saudi facilities and the mined tankers in Hormuz, which would feed into Singapore electricity tariffs",
+  "Rice futures and any Indian rice export restriction as El Nino peaks in January",
+  "Whether Trump signs the chip export-control bill and how China retaliates, including action against Singapore-based firms",
+  "Malaysia's political crisis: whether Anwar's government survives and how the ringgit reacts",
+  "Spread of China's MERS cases ahead of Lunar New Year travel, and Singapore's flu and measles counts"
+ ]
+}
