@@ -1,0 +1,75 @@
+{
+ "regions": [
+  {
+   "region": "singapore",
+   "mood": -1,
+   "mood_word": "alert",
+   "summary": "Security and costs set the tone. The Cyber Security Agency raised the national cyberthreat alert and MAS put the financial sector on heightened alert, while a rogue bus driver who damaged at least 45 vehicles and injured 21 people on the CTE and BKE died after being shot by police. November core inflation rose to 1.9% on services and food (overall 2.3%), and Singapore passport holders must file Malaysia's Digital Arrival Card from Jan 1. Offsetting: CDA says there are no MERS cases in Singapore, most COE premiums fell, and commuters look forward to the RTS Link (ST, CNA, BT).",
+   "top_stories": [
+    {"headline": "Singapore raises cyberthreat alert to heightened level; MAS puts financial sector on alert", "sentiment": -2, "why": "CSA urges organisations not to wait for budget cycles, and the CapitaStar and UOB Kay Hian breaches show attacks already reaching consumers (ST, BT, Reuters)."},
+    {"headline": "Rogue bus driver on CTE dies after being shot by police; at least 45 vehicles damaged, 21 people injured", "sentiment": -1, "why": "A rare violent public-safety incident on major expressways; ST reports the driver had a history of mental illness."},
+    {"headline": "Core inflation rises to 1.9% in November on services and food; overall 2.3%", "sentiment": -1, "why": "It beat forecasts and is expected to rise further in Q1 2027, with hawker meal prices up 2.6% (ST, AsiaOne, Goody Feed)."},
+    {"headline": "Singapore passport holders must submit Malaysia Digital Arrival Card from Jan 1", "sentiment": -1, "why": "Adds friction for cross-border trips as Malaysia's Defence Minister Khaled Nordin resigns and BN cabinet members quit (ST, CNA, Google Trends)."},
+    {"headline": "No cases of MERS reported in Singapore; CDA steps up border precautions", "sentiment": 1, "why": "Reassurance as China's MERS cases draw attention, a top search in Malaysia too (ST, Lianhe Zaobao)."}
+   ]
+  },
+  {
+   "region": "world",
+   "mood": -2,
+   "mood_word": "wary",
+   "summary": "Pressure eased slightly: after meeting Israel's PM Eisenkot, Trump said strikes on Iran are 'not urgent', oil fell about 6%, and the US and China extended their trade truce to July 2027. But Russian missile strikes killed at least 20 in Ukraine hours before a 48-hour Christmas ceasefire, more tankers hit mines near Hormuz, Iraq halted oil exports after drone attacks near Basra (Al Jazeera), and US drills near Guantanamo keep Cuba tensions alive. Kenya was declared Ebola-free, while record El Nino floods and landslides killed dozens in Peru.",
+   "top_stories": [
+    {"headline": "Trump tells Axios Iran strikes 'not urgent' after meeting Eisenkot; oil settles 3-6% lower", "sentiment": 1, "why": "The clearest de-escalation signal on the Iran war in days, and markets reacted at once (Axios, Reuters, Guardian)."},
+    {"headline": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire; Zelensky ready to extend truce", "sentiment": -1, "why": "The ceasefire begins amid a mass attack that also hit a Canadian diplomatic building in Kyiv (CNA, BBC, Al Jazeera, Axios)."},
+    {"headline": "US and China extend Busan trade truce by six months as Trump warns chip bill could cause trade war", "sentiment": 1, "why": "Removes a January cliff, though Trump has not said whether he will sign the export-control bill (CNBC, SCMP, WSJ)."},
+    {"headline": "More tankers hit mines near Hormuz; Iraq halts oil exports after drone attacks near Basra", "sentiment": -2, "why": "Supply attacks continue despite softer rhetoric; the Iraq export halt rests on Al Jazeera's sourcing (Anadolu, CGTN, Tasnim, Al Jazeera)."},
+    {"headline": "Record El Nino floods and landslides kill dozens in Peru, displace thousands in Paraguay", "sentiment": -1, "why": "A visible sign of the El Nino peaking in January, with Paraguay declaring a 'climate catastrophe' (Al Jazeera, DW, ST)."}
+   ]
+  },
+  {
+   "region": "china",
+   "mood": 0,
+   "mood_word": "mixed",
+   "summary": "State media lead with energy cooperation, Wang Huning in Cambodia and Li Qiang heading to the Lancang-Mekong summit, and report a chemical plant explosion in Xinjiang county, Shanxi, with nine people rescued. Domestic hot lists are dominated by the Shanxi Yuncheng blast, the expulsion of Hu Henghua for 'family-style corruption', pensions, Shanghai's taxi reforms, and a semiconductor industry told to 'drop illusions' about US curbs. Foreign coverage (SCMP, CNBC) centres on the six-month truce extension and Trump's doubts about the chip bill, plus Taiwan's coastal defence overhaul.",
+   "top_stories": [
+    {"headline": "US and China extend Busan trade truce to July 10, 2027", "sentiment": 1, "why": "Foreign lens (SCMP, CNBC): avoids a January expiry days after the Trump-Xi meeting in Miami."},
+    {"headline": "Chemical plant explosion in Xinjiang county, Yuncheng, Shanxi; nine rescued so far", "sentiment": -1, "why": "Appears in both the state-media lens (China News Service) and all three domestic hot lists, with Zhihu users reporting shattered windows nearby."},
+    {"headline": "Chip industry body urges countermeasures and 'no illusions' over US export control bill", "sentiment": -1, "why": "Domestic lists (Toutiao, Zhihu) and Global Times push self-reliance, while OilPrice reports China is eyeing a rare-earth export ban."},
+    {"headline": "Hu Henghua expelled from the Party for 'family-style corruption'", "sentiment": -1, "why": "A high-profile anti-corruption case on the Toutiao domestic list, alongside a retired deputy bureau chief's 1.2m yuan 'salary'."},
+    {"headline": "Pension rises and longer minimum medical insurance contribution periods debated", "sentiment": -1, "why": "Domestic lists show household worry: median resident pension of 125 yuan, and how next year's pension rise will be set (Baidu, Toutiao)."}
+   ]
+  }
+ ],
+ "themes": [
+  {"key": "war", "intensity": 8, "proximity": 3, "trend": "easing", "how_it_reaches_sg": "Through the Iran war's effect on the oil, LNG and shipping costs that Singapore imports, and through great-power tensions that hit its trade and markets.", "evidence": "Trump says Iran strikes 'not urgent' and no immediate plan for further action after the Eisenkot meeting (Axios, Guardian); a 48-hour Ukraine Christmas ceasefire begins after Russian strikes kill at least 20 (CNA, BBC, Kyiv Independent); Myanmar military announces a Christmas ceasefire (DW); Pakistani airstrike in Afghanistan kills 12 (Reuters); US drills near Guantanamo raise Cuba tensions (Al Jazeera). The Singapore-linked war feed failed today."},
+  {"key": "regional_flashpoint", "intensity": 7, "proximity": 2, "trend": "steady", "how_it_reaches_sg": "A South China Sea or Taiwan incident would threaten sea lanes next to Singapore and regional trade and sentiment.", "evidence": "Philippine Defense Secretary sounds alarm on Chinese moves in the South China Sea (Japan News); China claims research rights in the West Philippine Sea (Manila Times); Russia's Pacific Fleet holds anti-submarine drills in the South China Sea; Taiwan overhauls coastal defence against PLA grey-zone activity (SCMP); a think tank says Taiwan could keep power for 79 days under blockade. Malaysia's Defence Minister resigns Dec 24 amid the BN exit."},
+  {"key": "oil_energy", "intensity": 8, "proximity": 4, "trend": "steady", "how_it_reaches_sg": "About 95% of Singapore's electricity comes from imported gas, partly LNG priced off oil, so crude prices and Gulf disruption feed into electricity tariffs, pump prices and transport costs.", "evidence": "Brent 88.30 (1d -6.0%, 5d +2.5%) after Trump ruled out immediate Iran strikes (Reuters, Guardian); but tankers keep hitting mines near Hormuz (Anadolu, Tasnim), LNG vessel attacks there doubled in December (Montel), Iraq halted oil exports after Basra drone attacks (Al Jazeera), and IEA chief Birol warns 2027 could bring a deeper energy crisis. ST: Asia-Europe LNG competition keeps the market tight; Sembcorp signs a S$660m gas supply deal."},
+  {"key": "food", "intensity": 7, "proximity": 3, "trend": "rising", "how_it_reaches_sg": "Singapore imports over 90% of its food, so rice and other staple price spikes from El Nino drought show up in local grocery and hawker prices.", "evidence": "Rough rice 19.85 (1d +2.8%, 5d +6.4%, z +2.4); Indonesia may need rice imports in 2027 as drought hits production (ST, CNA); El Nino threatens global food supply through 2027 (Anadolu); Kandla port rice export congestion (BigMint); Singapore core inflation 1.9% in November on food and services, hawker meals up 2.6% (ST, Goody Feed); famine likely in South Sudan's Jonglei by March."},
+  {"key": "environment", "intensity": 7, "proximity": 3, "trend": "steady", "how_it_reaches_sg": "A record El Nino brings drought and fire risk to Sumatra and Kalimantan, which means haze, plus lower rainfall in Johor and pressure on regional crops.", "evidence": "Exceptional El Nino peaks in January with impacts into 2027 (CGTN, EU Monitoring); El Nino-linked floods and mudslides kill 54 in Peru and prompt Paraguay's 'climate catastrophe' (DW, Bangkok Post, ST); Indonesian drought threatens rice harvests; Malaysia rolls out new haze forecasting and fire warning systems (NST); Singapore's public sector unlikely to meet its 2025 climate target (ST). Air in Singapore is good today (PSI 28-36)."},
+  {"key": "migration", "intensity": 4, "proximity": 2, "trend": "steady", "how_it_reaches_sg": "Through regional trafficking and sea routes (Rohingya, Myanmar refugees) and instability in neighbouring countries, not mass arrivals.", "evidence": "Nine Myanmar refugees charged with ARSA-linked terrorism offences in Kelantan (Malay Mail); US judge temporarily blocks the deportation of Somali refugees (Reuters, ST); UK migration tracking (BBC); UNHCR year in review on displacement."},
+  {"key": "financial", "intensity": 8, "proximity": 3, "trend": "steady", "how_it_reaches_sg": "High US rates and recession risk move STI, REITs and the Singdollar; cyberattacks on financial firms and Malaysia's political crisis add local risk.", "evidence": "US 10-year 5.03%, yields up after PCE data (WSJ); US-China truce extended six months; recession-in-2027 talk (Nasdaq, Motley Fool); Philippine builder Vista Land seeks a loan to avert bond default (Bloomberg); MAS puts the financial sector on heightened cyber alert (Reuters) and HK probes unauthorised trades at 13 brokers (ST); Nvidia's credit rating cut by S&P (Edge Singapore); ST: inflation, AI and debt will test central bankers in 2027."},
+  {"key": "pandemic", "intensity": 8, "proximity": 2, "trend": "steady", "how_it_reaches_sg": "As a travel hub with heavy China traffic, Singapore would see imported cases first; seasonal flu and measles already raise local caseloads.", "evidence": "China's first MERS cases since 2015, one fatal, puzzle scientists but experts see no wider threat yet (Health Policy Watch, The National); Singapore's CDA reports no cases and steps up border precautions (ST, Lianhe Zaobao); Kenya declared Ebola-free after 42 days (Reuters, BBC); Basel quarantines dozens after a measles outbreak; US CDC warns of a new mpox type and a holiday 'tripledemic'."},
+  {"key": "shipping", "intensity": 8, "proximity": 3, "trend": "steady", "how_it_reaches_sg": "Singapore's port, bunkering and trade (over 3x GDP) depend on Gulf and Red Sea routes; attacks and congestion raise freight and insurance costs that pass into import prices.", "evidence": "Tankers mined near Hormuz and LNG vessel attacks doubled in December (Anadolu, Montel, gCaptain); Liberia reiterates Red Sea security measures after a fatal tanker attack (safety4sea); container freight rates surge before Lunar New Year (TradeWinds); Asian port congestion absorbs capacity freed by Suez returns (Loadstar); containership charter rates at post-pandemic highs (Lloyd's List); Singapore HSFO backwardation at a five-month low (Quantum)."}
+ ],
+ "markets": {
+  "mood": 1,
+  "mood_word": "relieved",
+  "summary": "Markets steadied as Trump voiced doubts about the chip export bill, the US-China truce was extended and oil fell after he called Iran strikes 'not urgent': the S&P 500 rose 0.4% and the Dow 0.6% on an Nvidia rebound, though the semiconductor index still ended 2.9% lower and trade was choppy after PCE data showed elevated price pressures (Reuters, ST). Asian stocks mostly rose and Singapore shares gained (STI up 0.5% on banks, BT), while the US 10-year yield edged up to 5.03% and Brent fell 6% to 88.30.",
+  "top_stories": [
+   {"headline": "Trump questions chip export bill, warns of 'large-scale trade war'; Asian stocks rise", "sentiment": 1, "why": "His scepticism eased fears that hit chips earlier in the week, lifting Asian markets (WSJ, CNBC, Edge Singapore)."},
+   {"headline": "US and China extend trade truce by six months", "sentiment": 1, "why": "Removes the Jan 10 expiry risk for trade-exposed Asian markets (CNBC, Bloomberg)."},
+   {"headline": "Wall St ends higher on Nvidia, but trade choppy as PCE shows price pressures remain elevated", "sentiment": 0, "why": "Gasoline tempered monthly inflation, but Treasury yields climbed after the data (Reuters, WSJ)."},
+   {"headline": "Oil settles 3-6% lower after Trump rules out immediate military action against Iran", "sentiment": 1, "why": "Lower crude helped travel stocks in Europe and eases inflation pressure (Reuters, Investing.com)."},
+   {"headline": "Singapore shares rise as banks gain; MAS places financial sector on heightened cyber alert", "sentiment": 0, "why": "STI rose 0.5% even as regulators warned of rising cyberattacks on financial firms (BT, Reuters)."}
+  ],
+  "sg_investor_note": "STI and bank holders gained from the regional relief, but 5% US yields still weigh on REITs, and US tech and semiconductor exposures remain hostage to whether Trump signs the chip bill. CPF and SSB balances don't move with these prices."
+ },
+ "bottom_line": "A Singaporean is mostly affected through prices and, newly, cyber risk. Inflation is creeping up on food and services and rice prices keep rising as El Nino peaks, though Brent's 6% drop after Trump called Iran strikes 'not urgent' gives some relief on energy. The national cyberthreat alert has been raised, so scams and data breaches are the most immediate local risk; the air is clean and there are no MERS cases here.",
+ "watch_next": [
+  "Whether Brent stays below $90 as tankers and LNG carriers keep hitting mines near Hormuz and Iraq's oil exports stay halted",
+  "Rice prices and whether Indonesia confirms rice imports for 2027 as El Nino peaks in January",
+  "Whether Trump signs or vetoes the chip export-control bill, and China's response including any rare-earth curbs",
+  "Any major cyberattack on Singapore banks, payments or food supply under the heightened alert",
+  "Whether the Ukraine Christmas ceasefire holds or is extended, and China's MERS case count ahead of Lunar New Year travel"
+ ]
+}
