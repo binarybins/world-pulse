@@ -1,0 +1,218 @@
+{
+ "regions": [
+  {
+   "region": "singapore",
+   "mood": -1,
+   "mood_word": "rattled",
+   "summary": "Singapore's news is dominated by a spate of digital incidents: queues at Maybank branches after a cyberattack in which 138 of about 1,160 affected web banking users lost money, over 12,000 Mount Alvernia patient records potentially accessed, and a StanChart outage the bank says was not cyber-related. Prosecutors charged Megaspeed over US$161.84 million in benefits linked to Nvidia chips. On the brighter side, November factory output rose 10.8% on AI and semiconductor demand, and New Year's Eve preparations fill the local pages.",
+   "top_stories": [
+    {
+     "headline": "Long waits at Maybank branches after cyberattack led to unauthorised transfers",
+     "sentiment": -2,
+     "why": "About 1,160 web banking users were affected and 138 lost money (ST), and NEX branch customers were told waits could reach three hours."
+    },
+    {
+     "headline": "Over 12,000 patient records potentially accessed in Mount Alvernia Hospital IT incident",
+     "sentiment": -1,
+     "why": "A second sector hit in days, though ST reports no evidence yet that medical or financial records were accessed; CNA says cybersecurity teams are clocking longer hours."
+    },
+    {
+     "headline": "Singapore prosecutors charge Megaspeed in Nvidia chip case",
+     "sentiment": -1,
+     "why": "Two charges over crime benefits of US$161.84 million put Singapore at the centre of US-China chip enforcement, as ST explains why 98% of Nvidia chips booked here never land here."
+    },
+    {
+     "headline": "Singapore factory output up 10.8% in November",
+     "sentiment": 1,
+     "why": "Precision engineering and electronics grew on sustained AI- and semiconductor-related demand (ST)."
+    },
+    {
+     "headline": "SIA and Scoot ban power banks above 100Wh from Jan 1; rainy start to 2027 expected",
+     "sentiment": 0,
+     "why": "Practical changes for travellers and New Year crowds, alongside road closures and security checks for countdown events (ST, CNA)."
+    }
+   ]
+  },
+  {
+   "region": "world",
+   "mood": -3,
+   "mood_word": "escalating",
+   "summary": "US strikes on a military facility and naval shipyard in Havana dominate: Trump calls Cuba a 'direct threat', Cuba severs diplomatic ties and says the US seeks to 'exterminate' it, flights across the Americas are disrupted, and House Democrats plan a war powers action. Putin admitted a Russian missile entered Finland, blaming a technical fault, while Russian strikes killed 8 in Ukraine (Al Jazeera). Gaza's death toll reached 75,000 (Al Jazeera, ST citing Gaza's health ministry), and a bomb cyclone killed several people on the US East Coast.",
+   "top_stories": [
+    {
+     "headline": "US strikes Havana military sites; Cuba severs diplomatic ties",
+     "sentiment": -2,
+     "why": "A new US military front, with Cuba vowing to 'repel any aggression' and Trump saying more strikes are possible, while ST reports an expected retaliation never came."
+    },
+    {
+     "headline": "Flight disruptions ripple across the Americas; Democrats seek limits on war powers",
+     "sentiment": -1,
+     "why": "Major airlines halted Cuba flights under extended FAA restrictions (PBS, Al Jazeera), and the strike opens a fight in the new Congress."
+    },
+    {
+     "headline": "Putin admits Russian missile entered Finland, blames technical fault",
+     "sentiment": -1,
+     "why": "A confirmed incursion into a NATO member, as Russian strikes kill 8 in Ukraine and Russia rules out a permanent ceasefire (Taipei Times)."
+    },
+    {
+     "headline": "Gaza death toll reaches 75,000",
+     "sentiment": -2,
+     "why": "Gaza's health ministry figure, reported by Al Jazeera and ST, marks a grim milestone in the war since October 2023."
+    },
+    {
+     "headline": "Multiple dead as bomb cyclone nor'easter hammers US East Coast",
+     "sentiment": -1,
+     "why": "Severe weather on both US coasts, with California bracing for flooding rain and heavy Sierra snow (CNN, Weather Channel)."
+    }
+   ]
+  },
+  {
+   "region": "china",
+   "mood": -1,
+   "mood_word": "defiant",
+   "summary": "Across all three lenses the Cuba strike leads: state media (Xinhua) show Cubans protesting, the hot lists carry 'China strongly condemns' and a foreign ministry advisory against travel to Cuba, and SCMP reports the PLA denouncing 'naked imperial ambitions'. Trump's post calling Taiwan part of China trends on Baidu and Toutiao, framed as alarming the DPP, while the official lens features Li Qiang at the Lancang-Mekong summit and the NPC reviewing a first AI law. Foreign coverage (SCMP, ST) weighs the chip export bill Trump will let become law against the US removing CXMT from the Pentagon blacklist.",
+   "top_stories": [
+    {
+     "headline": "China strongly condemns US strikes on Cuba; Cuba announces it is breaking ties with the US",
+     "sentiment": -1,
+     "why": "Top of Baidu and Toutiao, backed by state media and SCMP, with the foreign ministry telling Chinese citizens not to travel to Cuba for now."
+    },
+    {
+     "headline": "Trump calls Taiwan part of China; Beijing responds",
+     "sentiment": 1,
+     "why": "Hot lists (Toutiao, Baidu) frame it as a win that 'scared' the DPP, while SCMP reports Taiwan's coastguard adding less-lethal weapons against maritime militia."
+    },
+    {
+     "headline": "Trump will not sign the China chip bill but will let it become law",
+     "sentiment": -1,
+     "why": "SCMP's analysts say it will test the stability built over four Xi-Trump summits this year, and the story appears on all three lenses."
+    },
+    {
+     "headline": "US removes CXMT from the Pentagon's Chinese military companies list",
+     "sentiment": 1,
+     "why": "A win for a leading Chinese memory chipmaker (SCMP, ST), citing a court ruling in the Hesai case."
+    },
+    {
+     "headline": "AI hackers breach bank-enterprise direct links, some firms lose tens of millions of yuan",
+     "sentiment": -1,
+     "why": "On Baidu and in state-linked Shangguan, banks issued urgent warnings, echoing the AI-linked breaches in Singapore."
+    }
+   ]
+  }
+ ],
+ "themes": [
+  {
+   "key": "war",
+   "intensity": 8,
+   "proximity": 3,
+   "trend": "rising",
+   "how_it_reaches_sg": "Through oil, shipping and market risk as the US opens a new front in Cuba while the Iran war and Ukraine continue; trade at over 3x GDP makes Singapore sensitive to each.",
+   "evidence": "US strikes destroyed a military facility and naval shipyard in Havana; Cuba severed ties and Trump said more strikes may follow (Reuters, SCMP, Al Jazeera, BBC); Putin admits a missile entered Finland and Russian strikes kill 8 in Ukraine (Al Jazeera, Reuters); Iran rejects direct US negotiations over the war (WSJ); Gaza toll reaches 75,000 (Al Jazeera, ST). The Cuba strike was a watch item yesterday and has now happened."
+  },
+  {
+   "key": "regional_flashpoint",
+   "intensity": 7,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "A Taiwan or South China Sea crisis would hit regional shipping lanes, chip supply chains and markets Singapore depends on; for now it shows up mainly in sentiment.",
+   "evidence": "Trump calls Taiwan part of China (ST, Toutiao); Taiwan's coastguard expands less-lethal weapons against Chinese maritime militia (SCMP); suspected Chinese underwater drone washes ashore in Taiwan (ClashReport); Global Times reports 170-plus Philippine operations around Scarborough Shoal; Nikkei panel warns a Taiwan gray-zone crisis could trigger cascading economic shocks; South China Sea Code of Conduct still unfinished (Manila Bulletin)."
+  },
+  {
+   "key": "oil_energy",
+   "intensity": 8,
+   "proximity": 4,
+   "trend": "steady",
+   "how_it_reaches_sg": "About 95% of Singapore's electricity comes from imported gas, and fuel and LNG costs feed tariffs and transport prices now; Singapore is also a bunkering hub exposed to Hormuz disruption.",
+   "evidence": "Brent 88.07 (1d -3.0%, 5d -2.2%, z -1.1) after a Cuba-driven spike stabilised (The Star); more tankers struck by projectiles and mines in the Strait of Hormuz (UKMTO via Anadolu and Ship & Bunker, Tasnim); Goldman Sachs sees Brent upside to $140 (EnergyNow); global gas prices rise on geopolitical risk (NGI); Garuda faces surging jet fuel costs (ST); US strategic petroleum reserve at a record low (Reuters)."
+  },
+  {
+   "key": "food",
+   "intensity": 7,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "Singapore imports over 90% of its food, so El Nino crop losses and higher regional rice and fuel costs reach grocery prices within months.",
+   "evidence": "Rough rice 19.82 (1d +1.2%, 5d +2.3%, z +2.2), off yesterday's high; Thai inflation at 3.13% on fuel and food (Nation Thailand); El Nino cuts rice and corn output in the Philippines and threatens Brazil's soy crop (AgroLatam); Saxo notes a rice rally as El Nino intensifies; famine projected in South Sudan (European Times); Olam Agri warns rival trade blocs could raise food prices. FairPrice extends CHAS discounts to Feb 26 (ST)."
+  },
+  {
+   "key": "environment",
+   "intensity": 7,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "El Nino raises the risk of a dry spell and Sumatra/Kalimantan haze in 2027 and strains regional harvests; today Singapore's air is clean and rain is forecast.",
+   "evidence": "PSI 19-33 across regions; thundery showers forecast for Dec 31 and Jan 1 (ST); El Nino floods in Paraguay and Ecuador (Google Trends SG, ST) and the 'super' El Nino reshaping weather from the US west to India (Guardian, NDTV); Taipei Times lists El Nino among five threats to the 2027 economy; villagers clash with Asia Pulp & Paper suppliers over Sumatra fires (Wood Central)."
+  },
+  {
+   "key": "migration",
+   "intensity": 4,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "Mainly through regional instability, Rohingya sea routes and Myanmar's conflict rather than arrivals in Singapore.",
+   "evidence": "MMC infographics on protection risks and access to aid for Rohingya in Southeast Asia (ReliefWeb); ST on Myanmar exiles' lives in Thailand; Greece urges the EU to suspend asylum during emergencies; UN rights chief 'appalled' by US plan to deport Somali refugees; Czech curbs on Ukrainian refugee benefits (Anadolu)."
+  },
+  {
+   "key": "financial",
+   "intensity": 8,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "Through bank security and household deposits, US rates passing into Singapore mortgages, and AI-linked credit stress feeding global equities that Singapore investors hold.",
+   "evidence": "Maybank Singapore breach drains about US$175,000 from 138 accounts (SCMP, ST) and police link recent breaches to AI tools (Stomp, Tempo); China banks warn of AI attacks on enterprise links (Shangguan); CDS on Nvidia and other tech giants at record highs, Oracle protection over 420bp (Moomoo, TokenPost); US 10-year at 5.04%; ST says Fed minutes may point to further hikes; Vista Land wins reprieve after a bond default (BigGo Finance); Coinbase says hackers stole corporate cash (ST)."
+  },
+  {
+   "key": "pandemic",
+   "intensity": 8,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "Through travel-linked imported cases and regional outbreaks; Singapore is a regional air hub, and nearby flu and MERS warnings could bring health advisories.",
+   "evidence": "DRC Ebola outbreak 'growing exponentially', now the second-deadliest on record (DW, Malaysia Sun); Thailand's DDC warns MERS could spread before symptoms appear (Nation Thailand), and Chosun lists China MERS in a travel disease alert; Hong Kong expert says flu season could last until Chinese New Year (SCMP); Bangladesh dengue outbreak accelerates; bird flu outbreaks continue (Portugal Resident). No local outbreak in Singapore is reported."
+  },
+  {
+   "key": "shipping",
+   "intensity": 8,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "As a top transshipment and bunkering port, Singapore feels Gulf disruption and freight costs through port activity and import prices.",
+   "evidence": "Tanker and Chinese bulker attacks at Hormuz (UKMTO, TradeWinds); Fortune flags the Straits of Florida as another chokepoint after the Cuba strike; Ningbo freight index climbs on Europe and Mediterranean routes (Xinde Marine News); container rates stay high amid oversupply fears (Chosunbiz); a retired general cites the Strait of Malacca among four arcs of instability (Euromaidan Press)."
+  }
+ ],
+ "markets": {
+  "mood": -1,
+  "mood_word": "jittery",
+  "summary": "The Cuba strike and the US chip export bill weighed on markets: the S&P 500 fell 0.2% and the Nasdaq 0.4% as money moved to the dollar and defence stocks, while Asian shares sank on chip concerns, with the KOSPI down 2%. Singapore held up, with the STI edging 0.04% higher, but gold fell below US$3,590 toward its worst year since 2013 on rising Fed hike expectations. VIX remains low at 15.4.",
+  "top_stories": [
+   {
+    "headline": "Asian stocks sink as Trump lets the US chip bill become law; KOSPI plunges 2%",
+    "sentiment": -2,
+    "why": "Investors worry about the AI trade's outlook under tighter China export curbs (ST, Businesskorea, WSJ)."
+   },
+   {
+    "headline": "Nasdaq and S&P 500 end lower as Cuba attack dampens risk appetite",
+    "sentiment": -1,
+    "why": "The S&P lost 0.16% to 7,418.97 and the Nasdaq 0.38% as investors moved to safe havens and the dollar gained (Reuters, ST)."
+   },
+   {
+    "headline": "Gold falls below US$3,590, heading for its worst year since 2013",
+    "sentiment": -1,
+    "why": "State-linked Southcn ties the drop to firmer Fed rate hike expectations; gold is at z -1.4."
+   },
+   {
+    "headline": "Singapore stocks notch slight gain; STI up 0.04%",
+    "sentiment": 0,
+    "why": "Singapore shares held marginally higher despite chip export concerns (Business Times, Yahoo Finance SG)."
+   },
+   {
+    "headline": "Credit default swap prices on Nvidia and other tech giants hit new highs",
+    "sentiment": -1,
+    "why": "Rising AI-linked borrowing is lifting default insurance costs (Moomoo, Forbes Middle East), a stress signal for US tech."
+   }
+  ],
+  "sg_investor_note": "STI and REIT holdings were steady, though a 5.04% US 10-year yield and talk of more Fed hikes weigh on REITs and local mortgage costs; US tech and regional chip exposures face the export-curb and AI-credit worries hitting the KOSPI and Nasdaq. CPF and SSB balances don't move with prices."
+ },
+ "bottom_line": "A Singaporean feels today's risks mainly through cyber threats to everyday banking and through energy and food costs. Maybank customers queued at branches after unauthorised transfers and a hospital breach followed, while tanker attacks at Hormuz continue and rice stays elevated. The US strike on Cuba adds a new war front and rattled markets, but it reaches Singapore only indirectly, and local air is clean.",
+ "watch_next": [
+  "Further unauthorised transfers or breaches at Singapore banks and hospitals, and MAS or CSA action after the Maybank and Mount Alvernia incidents",
+  "Whether the US carries out more strikes on Cuba or Cuba retaliates, and the effect on oil and flight routes",
+  "Tanker and mine incidents at Hormuz and Brent, given Goldman's $140 upside case",
+  "China's response once the chip export bill becomes law, and chip stocks in Korea, Taiwan and the US",
+  "Rice prices and regional El Nino harvest losses, plus any MERS or flu advisories ahead of Chinese New Year travel"
+ ]
+}
