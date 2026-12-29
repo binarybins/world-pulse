@@ -1,0 +1,218 @@
+{
+ "regions": [
+  {
+   "region": "singapore",
+   "mood": -2,
+   "mood_word": "breached",
+   "summary": "The cyberattack wave widened: Singapore Pools says a breach in its identity-verification system affects nearly 500,000 customers, Endowus was hit via a third-party vendor, Action for AIDS warns test results and sexual histories are being offered for sale online, and IHH took Mount Elizabeth and sister hospital websites offline, on top of the Maybank and Mount Alvernia incidents. Politically, Second Finance Minister Jeffrey Siow will deliver Budget 2027 on Feb 12, which analysts read as leadership renewal, and MFA said Singapore opposes the threat or use of force against any state after the US strikes on Cuba. Strong November factory output (+10.8%) and New Year's Eve preparations, with new police crowd-control measures, provide balance.",
+   "top_stories": [
+    {
+     "headline": "Singapore Pools, Endowus, Action for AIDS and IHH hospitals join the list of organisations hit by data breaches",
+     "sentiment": -2,
+     "why": "Personal, health and financial data of hundreds of thousands of residents is exposed, and ST's askST warns callers may use stolen details to seem genuine."
+    },
+    {
+     "headline": "Maybank breach raises bigger questions about Singapore banks' cyberdefences",
+     "sentiment": -1,
+     "why": "ST Business says hackers are shifting to the infrastructure that moves money, which puts everyday banking in the frame."
+    },
+    {
+     "headline": "Second Finance Minister Jeffrey Siow to deliver Budget 2027 speech on Feb 12",
+     "sentiment": 0,
+     "why": "The first Budget delivered by the second finance minister in 20 years signals PM Wong's leadership renewal, analysts told ST, and trends on Google SG."
+    },
+    {
+     "headline": "Singapore opposes threat or use of force against any state, MFA says after US strikes on Cuba",
+     "sentiment": -1,
+     "why": "Singapore restates its small-state principle on a US action; MFA says no Singaporeans are registered in Cuba."
+    },
+    {
+     "headline": "Singapore factory output up 10.8% in November on precision engineering and electronics",
+     "sentiment": 1,
+     "why": "Sustained AI and semiconductor demand keeps manufacturing strong despite the chip-curb worries in markets."
+    }
+   ]
+  },
+  {
+   "region": "world",
+   "mood": -3,
+   "mood_word": "tense",
+   "summary": "The US strike on Havana remains the dominant story: the UN Security Council met in emergency session but took no action, Brazil, Canada and Mexico jointly condemned it, the UK said it 'can't support' the attack, and House Democrats target a Jan 5 war powers vote (AP, Al Jazeera, Politico). Russia and Ukraine agreed to swap 1,400 prisoners of war, but Zelensky warns of a massive pre-ceasefire Russian attack, and Finland bought drone-detection radar after shooting down a Russian missile. Tankers keep being struck in the Strait of Hormuz, a report says Trump is 'seriously considering' renewing the Iran war, and El Nino storms are hitting California after deadly storms in the US northeast.",
+   "top_stories": [
+    {
+     "headline": "US faces criticism at UN over Cuba strike, but Security Council takes no action",
+     "sentiment": -2,
+     "why": "Allies and rivals alike question the legality of the strike, and with Cuba having cut ties the confrontation has no off-ramp yet."
+    },
+    {
+     "headline": "Attacks on shipping intensify in the Strait of Hormuz; Indian seafarer killed, tankers hit mines",
+     "sentiment": -2,
+     "why": "Continued attacks on a key oil and LNG route keep energy supply risk alive even as prices dip."
+    },
+    {
+     "headline": "Russia and Ukraine to exchange 1,400 prisoners of war as Zelensky warns of a massive pre-ceasefire attack",
+     "sentiment": 0,
+     "why": "A humanitarian step sits alongside warnings of escalation before any ceasefire takes effect."
+    },
+    {
+     "headline": "Trump 'seriously considering renewing Iran war', report says",
+     "sentiment": -1,
+     "why": "A Times of Israel report raises the risk that the Gulf conflict escalates again, with direct effects on oil."
+    },
+    {
+     "headline": "El Nino storms hit California after three die in US northeast storms",
+     "sentiment": -1,
+     "why": "The record El Nino continues to drive extreme weather across the Americas (BBC, LA Times)."
+    }
+   ]
+  },
+  {
+   "region": "china",
+   "mood": -1,
+   "mood_word": "defiant",
+   "summary": "All three lenses centre on Cuba: the official lens (Xinhua, China News) highlights China's strong condemnation at the UN Security Council and Putin's call to Diaz-Canel, the hot lists carry Cuba's military strength and Raul Castro saying he would rather die than be captured, and SCMP reports the US-China clash at the UN and analysts saying Beijing will help through diplomacy and aid, not arms. Domestically, Baidu and Toutiao trend on state-owned stocks falling into the 1-yuan zone prompting SASAC action, the 2027 trade-in subsidy dropping phones and appliances, and JD.com's 'Nirvana plan' to save jobs in the AI era. Foreign coverage (SCMP) adds the US chip bill testing ties, physicist Xu Hongxing under investigation, and Taiwan arming its coastguard against maritime militia.",
+   "top_stories": [
+    {
+     "headline": "China strongly condemns US military strikes on Cuba at UN Security Council (Xinhua; SCMP)",
+     "sentiment": -1,
+     "why": "The US accused Cuba of hosting Chinese military and intelligence sites, which China called groundless, pulling Beijing into the crisis diplomatically."
+    },
+    {
+     "headline": "Several state-owned company shares fall into the 1-yuan zone; SASAC steps in (Baidu, Toutiao)",
+     "sentiment": -1,
+     "why": "Users are clicking on weak share prices of central SOEs and the regulator's pledge to stabilise the market."
+    },
+    {
+     "headline": "2027 trade-in subsidies continue but drop phones and home appliances; new NEV buyers get up to 13,000 yuan",
+     "sentiment": 0,
+     "why": "Official lens frames continued consumption support, while hot lists and Zhihu ask why digital products were removed."
+    },
+    {
+     "headline": "US chip export law poised to test China ties, with or without Trump's signature (SCMP)",
+     "sentiment": -1,
+     "why": "Analysts say Beijing's response will not soften if the law is enforced, while China's official media report Trump as refusing to sign it."
+    },
+    {
+     "headline": "JD.com launches 'Nirvana plan' to keep staff employed in the AI era (Baidu, Toutiao, Zhihu)",
+     "sentiment": 0,
+     "why": "Job security amid AI is a live domestic concern across all three hot lists."
+    }
+   ]
+  }
+ ],
+ "themes": [
+  {
+   "key": "war",
+   "intensity": 8,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "Through oil and LNG prices from the Gulf conflict, shipping and insurance costs, and market risk sentiment; Singapore's trade exposure (over 3x GDP) transmits disruption quickly, though no conflict is near Singapore.",
+   "evidence": "No new US strikes on Cuba since Monday, but Cuba cut ties, the UNSC took no action, and House Democrats target a Jan 5 war powers vote (AP, Politico); Zelensky warns of a massive pre-ceasefire Russian attack while a 1,400 POW swap is set for Dec 30-31; a report says Trump is considering renewing the Iran war (Times of Israel); Houthis say a Saudi airstrike killed 37 in Mocha (Reuters)."
+  },
+  {
+   "key": "regional_flashpoint",
+   "intensity": 7,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "A Taiwan Strait or South China Sea crisis would hit chip supply chains, shipping lanes through the region and Singapore-listed equities; for now it shows up only as market and sentiment risk.",
+   "evidence": "Lai says 'Taiwan is Taiwan' after Trump calls it part of China (Lianhe Zaobao); Taiwan's coastguard expands less-lethal weapons against Chinese maritime militia (SCMP); Chinese and Philippine media trade accusations over drills near Scarborough Shoal (CGTN, China Daily, Manila Times); Defense News says the South China Sea 'threatens to boil over'."
+  },
+  {
+   "key": "oil_energy",
+   "intensity": 8,
+   "proximity": 4,
+   "trend": "steady",
+   "how_it_reaches_sg": "About 95% of Singapore's electricity comes from imported gas, including LNG, so Hormuz attacks on tankers and Qatari LNG carriers feed into tariffs and fuel costs; jet fuel costs also hit regional airlines.",
+   "evidence": "Brent 86.92 (1d -3.6%, 5d -4.1%, z -1.2) as Reuters says oil dips despite Gulf tanker attacks; a seafarer killed in a drone attack and tankers hitting mines in Hormuz (Ship & Bunker, safety4sea, Asharq Al-Awsat); a fourth Nakilat LNG carrier hit this month (Ship & Bunker); Garuda's recovery tested as jet fuel costs surge (ST)."
+  },
+  {
+   "key": "food",
+   "intensity": 7,
+   "proximity": 3,
+   "trend": "rising",
+   "how_it_reaches_sg": "Singapore imports over 90% of its food, so El Nino crop damage in rice-growing Asia and higher grain prices pass through to grocery and hawker costs within months.",
+   "evidence": "Rough rice 20.05 (1d +3.3%, 5d +4.3%, z +2.4), back at a new high; Indonesia faces risks of rising food prices (The Star); the strongest El Nino since 1950 is hitting India's food prices (NDTV Profit) and PhilRice maps El Nino rice-risk areas; parts of South Sudan could face famine and WFP aid to Sudan shrinks."
+  },
+  {
+   "key": "environment",
+   "intensity": 7,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "El Nino raises the risk of drought and fires in Sumatra and Kalimantan, which bring haze to Singapore, and heat stress; current air quality is good.",
+   "evidence": "PSI 30-39 across regions; orangutans rescued from wildfire-affected areas in West Kalimantan (ANTARA); heat and haze build in upper Thailand (Nation Thailand); severe heatwaves and catastrophic fire danger in Australia; El Nino drought and deaths in South America (FT, Japan Today), with NASA data suggesting it is worse than thought (BGR)."
+  },
+  {
+   "key": "migration",
+   "intensity": 4,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "Through regional instability and sea routes in the Andaman Sea and Strait of Malacca, not mass arrivals, since Singapore is not party to the Refugee Convention.",
+   "evidence": "Over 120 migrants from Myanmar and Bangladesh found on a Thai island (The Irrawaddy) and UNHCR assessing Rohingya in Krabi (Khaosod); nearly 60,000 displaced in Myitkyina (The Star); over 5,700 died trying to reach Spain this year (Al Jazeera); Mexico may offer refuge to Cuban officials (ST)."
+  },
+  {
+   "key": "financial",
+   "intensity": 8,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "Higher global yields lift Singapore mortgage repayments and weigh on REITs, while the wave of breaches at banks, wealth platforms and Singapore Pools exposes residents' financial data and accounts to fraud.",
+   "evidence": "US 10-year yield 5.06% and Barron's flags a possible January Fed hike; ST warns of higher mortgage repayments in 2027; Singapore Pools (nearly 500,000 customers) and Endowus breached after Maybank (ST, Business Times), with Endowus reporting no unauthorised access to accounts; AI debt boom lifts default-insurance costs in Korea (Maeil); The Economist asks whether the market will crash in 2027."
+  },
+  {
+   "key": "pandemic",
+   "intensity": 8,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "As a regional air hub, Singapore is exposed to respiratory outbreaks in China and Hong Kong; Ebola in the DRC is a distant risk managed through border health screening.",
+   "evidence": "China's three MERS cases point to unobserved infections (Yahoo News Singapore); Hong Kong sees a rise in severe paediatric flu (HKFP); DRC Ebola passes 14,000 cases and 7,100 deaths (Contagion Live, CIDRAP, NBC); bird flu outbreaks in France and Portugal; US measles nearing 10,000 cases (AP)."
+  },
+  {
+   "key": "shipping",
+   "intensity": 8,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "As a top transshipment and bunkering port on the Strait of Malacca, Singapore feels Hormuz and Red Sea disruption through freight rates, insurance and diverted traffic, which then show up in import prices.",
+   "evidence": "VLCC freight rates stay elevated as Hormuz attacks keep the 2027 outlook above pre-conflict levels (iMarine); Houthis say Saudi airstrikes killed 26 in a Red Sea port city (China Daily HK); Ship & Bunker flags a potential new Cuba/US waterway choke point; a barge carrying 311 containers ran aground on a Malaysian beach (Marine Insight)."
+  }
+ ],
+ "markets": {
+  "mood": -1,
+  "mood_word": "cautious",
+  "summary": "Wall Street posted back-to-back losses as long-dated Treasury yields climbed and AI worries resurfaced: the S&P 500 fell 0.3%, the Nasdaq 0.6% and semiconductors 1.9% (5d -4.8%), with the US 10-year at 5.06%. Singapore bucked the trend on Tuesday, with the STI up 1.28% to 4,889.53 as all constituents gained (Lianhe Zaobao), but Bloomberg sees Asian stocks set to drop today. Gold fell 1.3% and Brent 3.6% while the VIX stays low at 15.6.",
+  "top_stories": [
+   {
+    "headline": "S&P 500 books back-to-back losses as long-dated Treasury yields climb",
+    "sentiment": -1,
+    "why": "Rising yields and AI worries weighed on growth stocks, with the Fed's minutes watched for clues on a January hike (CNBC, WSJ, Barron's)."
+   },
+   {
+    "headline": "Straits Times Index rises 1.28% to 4,889.53 as all constituents gain",
+    "sentiment": 1,
+    "why": "Singapore shares rallied with regional markets as investors shrugged off Cuba concerns (Business Times, Yahoo Finance Singapore)."
+   },
+   {
+    "headline": "Asian stocks set to drop as AI concerns resurface",
+    "sentiment": -1,
+    "why": "Bloomberg's wrap points to renewed pressure on Asian tech after the semiconductor index slid."
+   },
+   {
+    "headline": "Seatrium secures S$3b contract for Mexico's Amigo LNG project",
+    "sentiment": 1,
+    "why": "Its first large-capacity LNG newbuild is a sizeable order for an STI constituent (ST, BNN Bloomberg)."
+   },
+   {
+    "headline": "US goods trade deficit hits record on AI-led imports surge",
+    "sentiment": 0,
+    "why": "Imports rose 5.2% to a record US$373.6 billion, showing AI hardware demand that also supports Asian exporters."
+   }
+  ],
+  "sg_investor_note": "STI and local bank holdings gained this week, but higher global yields are a headwind for REITs and for 2027 mortgage repayments, and US tech and semiconductor exposure is the most volatile part of a typical portfolio right now. CPF and SSB balances don't move with these prices."
+ },
+ "bottom_line": "A Singaporean is closest to today's risks through personal data and money: breaches now span a bank, Singapore Pools, Endowus, hospitals and Action for AIDS, so scam calls using stolen details are the immediate threat. Energy and food costs remain the steady pressure, with more tanker attacks at Hormuz and rice at a new high, while the Cuba crisis reaches Singapore only through markets and diplomacy. Air quality is good.",
+ "watch_next": [
+  "Further US strikes on Cuba or the House war powers vote on Jan 5",
+  "Any renewal of the US-Iran war or more LNG carriers hit in Hormuz, which would push Singapore's energy proximity toward acute",
+  "Rice prices holding above recent highs as El Nino hits India, Indonesia and the Philippines",
+  "Hotspots or rising PSI from fires in Kalimantan or Sumatra",
+  "New Singapore breach disclosures or reports of fraud using the leaked data"
+ ]
+}
