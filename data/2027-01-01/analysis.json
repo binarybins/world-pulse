@@ -1,0 +1,218 @@
+{
+ "regions": [
+  {
+   "region": "singapore",
+   "mood": -2,
+   "mood_word": "breached",
+   "summary": "Singapore welcomed 2027 with fireworks in Marina Bay and the heartlands, but the cyberattack wave goes on. Cordlife, an external vendor of Income Insurance and MSIG, and Pick! Network are the latest breaches, and MAS and CSA say the Maybank attack, which moved $227,000 without authorisation, came from weak authentication. PM Wong says Singapore is 'mobilising all resources' against cyberthreats, banks pledge to cover losses, and New Year brings new rules for workers, drivers and car buyers (ST, CNA).",
+   "top_stories": [
+    {
+     "headline": "Maybank cyberbreach stemmed from weak authentication, say MAS and CSA; $227,000 moved without authorisation",
+     "sentiment": -2,
+     "why": "The regulators' finding confirms a real security gap at a retail bank, and Maybank is reimbursing customers while it tests its systems (ST, Reuters)."
+    },
+    {
+     "headline": "Cordlife, an Income Insurance and MSIG vendor, and Pick! Network hit by new cyberbreaches",
+     "sentiment": -2,
+     "why": "NRICs, addresses and phone numbers of 513 Cordlife clients were offered for sale by the same person behind the Action for AIDS leak, adding to the stock of data scammers can use (ST)."
+    },
+    {
+     "headline": "PM Wong: Singapore 'mobilising all resources' against cyberthreats; healthcare cyberdefences stepped up",
+     "sentiment": -1,
+     "why": "Internet-facing systems linked to core healthcare infrastructure may be temporarily disabled, a sign that the response could disrupt services (ST)."
+    },
+    {
+     "headline": "Singapore banks to compensate customers for losses from cyberattacks, says ABS",
+     "sentiment": 1,
+     "why": "The pledge limits direct losses for ordinary savers, though banks warn of more authentication checks, lower limits or suspended online services (ST)."
+    },
+    {
+     "headline": "New year, new rules: changes for workers, drivers and car buyers in 2027",
+     "sentiment": 0,
+     "why": "Tougher traffic laws, a coming COE overhaul and car tax changes, higher fees for foreign vehicle permits, and school bus fares pegged to diesel with a 19% fuel surcharge cap all start to bite this month (ST, FMT)."
+    }
+   ]
+  },
+  {
+   "region": "world",
+   "mood": -3,
+   "mood_word": "brinkmanship",
+   "summary": "The world welcomed 2027 under a renewed war threat: Trump is weighing fresh strikes on Iran, Iran says it is ready for renewed war, and Israel convened its security cabinet (Reuters, NYT, Axios, Bloomberg). Iranian state media say seven tankers caught fire after hitting mines in the Strait of Hormuz, and the Saudi-led coalition says the Houthis are laying mines in the southern Red Sea. The Russia-Ukraine New Year truce largely holds, with accusations of breaches and a 700-prisoner swap, while the US strike on Cuba and El Nino storms in California add to the strain.",
+   "top_stories": [
+    {
+     "headline": "Iran says it is ready for renewed war as Trump weighs resuming strikes",
+     "sentiment": -2,
+     "why": "A return to US-Iran fighting would hit the Gulf oil and LNG flows Asia relies on; Israel has also convened its security cabinet (Reuters, NYT, Bloomberg)."
+    },
+    {
+     "headline": "Seven tankers catch fire after hitting naval mines in Strait of Hormuz, Iranian state media say",
+     "sentiment": -2,
+     "why": "Mines in the main Gulf export lane are a sharp escalation from the drone attacks of recent days, though the count rests on Iranian sources (ST, Lianhe Zaobao, Anadolu)."
+    },
+    {
+     "headline": "Houthis deploy naval mines in the southern Red Sea, Saudi-led coalition says",
+     "sentiment": -2,
+     "why": "Two chokepoints now face mines, which raises freight and insurance risk on the Asia-Europe route (CNBC, Asharq Al-Awsat)."
+    },
+    {
+     "headline": "Russia-Ukraine New Year ceasefire appears to hold; sides swap 700 prisoners",
+     "sentiment": 1,
+     "why": "The truce is the one de-escalation in the feeds, even as each side accuses the other of breaches (BBC, Al Jazeera)."
+    },
+    {
+     "headline": "Trump signs law banning Chinese cars from the US until 2042 and puts a tariff on refined copper",
+     "sentiment": -1,
+     "why": "Year-end protectionism deepens the US-China split and sent oil and copper prices up (AP, SCMP, Reuters)."
+    }
+   ]
+  },
+  {
+   "region": "china",
+   "mood": -1,
+   "mood_word": "festive",
+   "summary": "The official lens (China News Service, Xinhua, CNR) centres on Xi's New Year address and holiday travel, with notes on Trump's Iran indecision and rising oil prices; Xi pointed to the 2027 party congress and a 'world-class military' (SCMP). Hot lists are mostly New Year galas and slogans from the address, plus phone price cuts after subsidies ended, the removal of Chen Jining as an NPC deputy, and a user who lost over 100,000 yuan to SMS-code fraud. Foreign coverage (SCMP, Al Jazeera, AP) focuses on the US car ban that Beijing condemned, new counter-espionage rules, the PLA's amphibious 'tank killer', and Taiwan's worry over Trump's remarks.",
+   "top_stories": [
+    {
+     "headline": "Xi's New Year address points to the 2027 party congress and a 'world-class military'",
+     "sentiment": 0,
+     "why": "It sets the political calendar for the year: the hot lists push its slogans and SCMP reads it as a congress-focused speech."
+    },
+    {
+     "headline": "Trump signs bill banning Chinese carmakers from the US until 2042; Beijing condemns it",
+     "sentiment": -1,
+     "why": "It locks in US-China decoupling in autos, and Toutiao users ask why the US is keeping Chinese cars out until 2042 (SCMP, AP, Toutiao)."
+    },
+    {
+     "headline": "Chen Jining and five others removed as NPC deputies",
+     "sentiment": -1,
+     "why": "The Shanghai party chief, once tipped for the Politburo Standing Committee, has fallen in the anti-corruption campaign ahead of the congress (DW, Toutiao, SCMP)."
+    },
+    {
+     "headline": "Phone makers cut prices after digital-product subsidies end under the 2027 'two new' policy",
+     "sentiment": 0,
+     "why": "Hot lists show consumers watching a subsidy cut that firms are cushioning with discounts (Baidu, Toutiao, Zhihu)."
+    },
+    {
+     "headline": "PLA shows missile-armed amphibious 'tank killer' in Taiwan landing video",
+     "sentiment": -1,
+     "why": "SCMP says it shows heavier firepower for a possible Strait assault, even though PLA activity around Taiwan fell in 2026."
+    }
+   ]
+  }
+ ],
+ "themes": [
+  {
+   "key": "war",
+   "intensity": 8,
+   "proximity": 3,
+   "trend": "rising",
+   "how_it_reaches_sg": "A resumed US-Iran war would hit Gulf oil and LNG that feeds Singapore's gas-fired power, and would push up freight and market volatility; the Ukraine and Cuba conflicts reach Singapore mainly through markets.",
+   "evidence": "Trump met his national security team to weigh new major strikes on Iran (Axios, NYT); Iran's foreign minister says the country is primed for more war in 2027 (Reuters, Washington Post); Israel convened its security cabinet (Bloomberg). The Russia-Ukraine New Year truce appears to hold despite accusations of breaches, and 700 prisoners were swapped (BBC, Al Jazeera). Cuba deployed armoured vehicles in Havana after a US strike on a naval shipyard (Al Jazeera)."
+  },
+  {
+   "key": "regional_flashpoint",
+   "intensity": 7,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "Tension in the Taiwan Strait or the South China Sea would threaten the sea lanes and chip supply chains that Singapore's trade depends on, but for now it shows up only in sentiment.",
+   "evidence": "PLA video shows a missile-armed amphibious 'tank killer' (SCMP); Taiwan's Lai accuses China of changing the status quo and urges the military to prepare (ANI, Bloomberg); Trump's Taiwan remarks stir concern (ST, SCMP); China nears completion of a military runway on a disputed reef and patrols around Scarborough Shoal (Newsweek, LinkedIn). SCMP notes PLA activity around Taiwan fell in 2026. The USS Boxer transited the Strait of Malacca (DVIDS)."
+  },
+  {
+   "key": "oil_energy",
+   "intensity": 9,
+   "proximity": 4,
+   "trend": "rising",
+   "how_it_reaches_sg": "About 95% of Singapore's electricity comes from imported gas, with LNG prices linked to oil, so Gulf disruption feeds into tariffs, which already rose for Q1 2027, and into pump and transport costs.",
+   "evidence": "Iranian state media say seven tankers caught fire after hitting mines in Hormuz, and the Iranian navy reports two more hit in the eastern strait (ST, Lianhe Zaobao, Anadolu); oil jumped about 6% on reports of new US strikes on Iran (ST, Guardian); Brent 90.26 (1d +3.7%), WTI 81.12; Petronet has no word from Qatar Energy on LNG supply from January (TradingView); European power prices end the year at their highest since the energy crisis (Bloomberg). Locally, MOE pegs school bus fares to diesel with a 19% surcharge cap, and ST expects volatile electricity bills in 2027."
+  },
+  {
+   "key": "food",
+   "intensity": 7,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "Singapore imports over 90% of its food, so El Nino crop losses, higher rice prices and diesel and freight costs pass through to grocery and hawker prices.",
+   "evidence": "Rough rice 20.00 (1d +2.9%, 5d +3.3%, z +2.3), near highs; Thai rice prices rise on supply worries while Indian prices ease from a 21-month high (BusinessLine); food prices could climb in 2027 due to super El Nino (Yahoo News Canada, FBC); Indian farmers ask permission to die after El Nino ruins crops (Guardian); the UN warns of famine in Somalia, South Sudan and Sudan. No Singapore-linked food headlines today."
+  },
+  {
+   "key": "environment",
+   "intensity": 7,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "The super El Nino shapes regional rainfall, crop yields and fire risk; haze from Sumatra and Kalimantan is the direct channel, and it is quiet in the wet season.",
+   "evidence": "PSI 31-37 across regions (good); thundery showers expected on most days in the first two weeks of January (ST). Globally, the super El Nino is at its peak (CGTN); storms batter California and cancel New Year events (NYT, Bloomberg); floods in Paraguay displace thousands (AFP); the Panama Canal caps transits due to drought (DW)."
+  },
+  {
+   "key": "migration",
+   "intensity": 4,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "Not a party to the Refugee Convention, Singapore feels migration crises through regional instability and sea routes, such as Rohingya boat movements in the Andaman Sea, not mass arrivals.",
+   "evidence": "At least 4,400 refugees and migrants dead or missing on sea routes in 2026 (UN News, Al Jazeera, Anadolu); the UN warns of growing trafficking risks to refugees (Jurist); Rohingya statelessness coverage (TRT, Phnom Penh Post); Chinese asylum seekers fear forced return from a Pacific island (AFP). No Singapore-specific migration story."
+  },
+  {
+   "key": "financial",
+   "intensity": 8,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "Higher US rates and a strong US dollar pass through to SGD interest rates, mortgages and REIT valuations; cyberattacks on banks are a direct risk to deposits and payments.",
+   "evidence": "The US 10-year yield is set to end the year at a 25-year peak (Bloomberg), now 5.20% (z +1.6); markets put an 87.3% chance on a 25bp Fed hike in January (East Money); a 'devastating' cyber attack may cause a recession in 2027, an investor says (Reuters); US debt-crisis warnings (TradingView, BigGo). In Singapore, MAS fined CIMB, CGSI and Raffles Family Office $5.5 million, and banks pledge to compensate cyberattack losses (ST)."
+  },
+  {
+   "key": "pandemic",
+   "intensity": 8,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "As a regional travel hub, Singapore imports seasonal flu and new variants quickly, and the overlap of winter and summer seasons in Hong Kong is close by.",
+   "evidence": "Hong Kong reports a severe child flu case as winter and summer seasons overlap (China Labour Bulletin); US flu reaches 12 million illnesses with COVID and RSV rising, high flu activity in two-thirds of states (Beinsure, ABC); a 'mystery virus' that tests negative for flu and COVID (Cleveland.com); measles surges in the US; bird flu outbreaks in the US, Luxembourg and Canada; Bangladesh dengue. No Singapore outbreak in today's feeds."
+  },
+  {
+   "key": "shipping",
+   "intensity": 9,
+   "proximity": 3,
+   "trend": "rising",
+   "how_it_reaches_sg": "As a top transshipment and bunkering port on the Strait of Malacca, Singapore feels Hormuz and Red Sea disruption through freight rates, insurance, bunker prices and rerouted ship calls.",
+   "evidence": "Mines now reported at two chokepoints: Iranian state media say seven tankers hit mines and caught fire in Hormuz (ST, Lianhe Zaobao), and the Saudi-led coalition says the Houthis are laying drifting mines in the southern Red Sea (CNBC, Asharq Al-Awsat, Modern Diplomacy). The Panama Canal caps transits due to drought (DW). The Strait of Malacca itself shows no disruption; the USS Boxer transited it (DVIDS)."
+  }
+ ],
+ "markets": {
+  "mood": -2,
+  "mood_word": "jittery",
+  "summary": "US stocks fell for a fourth straight day to end 2026, with the S&P 500 down 0.9%, the Nasdaq down 1.0% and semiconductors down 1.6% as oil jumped about 6% on reports of new strikes on Iran and copper tariffs hit sentiment; the indexes still posted single-digit gains for 2026. The US 10-year yield rose to 5.20%, a 25-year year-end peak, as markets price a January Fed hike; the VIX rose 5% to a still-moderate 17.7 and gold rose 1.6% but had its worst year since 2013. The STI fell 0.6% before the break and gained just 4.31% in 2026, while the Hang Seng rose 1.0%.",
+  "top_stories": [
+   {
+    "headline": "Oil up 6% after report that the US is weighing new Iran strikes",
+    "sentiment": -2,
+    "why": "Brent and WTI head for their biggest annual gains since 2021, and Brent ends at 90.26, which revives inflation and rate fears (ST, Guardian)."
+   },
+   {
+    "headline": "US stocks stumble to end 2026, down for a fourth straight day",
+    "sentiment": -1,
+    "why": "The Dow fell 0.88% as oil, yields and copper tariffs weighed; the FT calls it the worst year for US stocks since 2022 (Reuters, CNA, FT)."
+   },
+   {
+    "headline": "US benchmark yield set to end the year at a 25-year peak",
+    "sentiment": -1,
+    "why": "A 5.20% 10-year yield and an 87% chance of a January Fed hike put pressure on valuations and on interest-sensitive assets (Bloomberg, East Money)."
+   },
+   {
+    "headline": "Singapore stocks face choppy start to 2027 after STI's 4.31% gain in 2026",
+    "sentiment": -1,
+    "why": "The STI slipped 0.2% before the break on AI uncertainty; analysts expect better prospects only in the second half (ST, BT, Lianhe Zaobao)."
+   },
+   {
+    "headline": "Seatrium's market value soars nearly $500m on $3b LNG contract win",
+    "sentiment": 1,
+    "why": "A large order for a heavyweight STI stock, though shares reversed some gains on Thursday (ST, Lianhe Zaobao)."
+   }
+  ],
+  "sg_investor_note": "STI and REIT holders face higher-for-longer rates as US yields hit 5.2% and a January Fed hike is priced in, while US tech and chip exposure is under pressure from AI uncertainty and an oil-driven sell-off. CPF and SSB balances do not move with these prices."
+ },
+ "bottom_line": "A Singaporean is closest to today's risks through energy and data: renewed talk of US strikes on Iran and reports of mined tankers in Hormuz pushed Brent past $90, which feeds into electricity, transport and diesel-linked school bus fares, while cyber breaches at Maybank, Cordlife and insurance vendors keep personal data and savings exposed, though banks pledge to cover losses. Air is clean and food prices are elevated but steady; the wars reach Singapore through prices and markets, not on its doorstep.",
+ "watch_next": [
+  "Whether Trump orders fresh strikes on Iran, and any confirmed mine damage or closure in the Strait of Hormuz",
+  "Qatar Energy's LNG supply notices to Asian buyers for January, and whether EMA or SP Group flag further tariff pressure",
+  "The Fed's January 26-27 meeting: a hike would push SGD rates and REIT yields higher",
+  "Further cyberbreaches at Singapore banks or healthcare firms, or banks suspending online services",
+  "Houthi mine-laying in the Red Sea and any shipping insurers or carriers rerouting through Singapore"
+ ]
+}
