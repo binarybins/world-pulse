@@ -3,9 +3,9 @@ import json
 
 import anthropic
 
-from config import MODEL, THEMES
+from config import MODEL, STOCK_THEMES, TAKE_PROFIT, THEMES
 
-SYSTEM = """You write a daily sentiment and risk brief for a reader living in Singapore.
+SYSTEM = f"""You write a daily sentiment and risk brief for a reader living in Singapore.
 
 Inputs are today's headlines (Singapore, world, China), The Straits Times Singapore and
 business feeds (headline plus one-line summary), Google Trends searches, China's domestic
@@ -54,11 +54,35 @@ US 10-year yield, STI, Hang Seng, Jakarta), give the market mood (-5..+5), a sum
 finance and investment stories (what moved, and why, per the headlines), and sg_investor_note:
 1-2 sentences on what it means for an ordinary Singapore investor's exposures (STI and REITs,
 regional equities, US tech; CPF and SSB balances don't move with prices). Describe exposures;
-never give buy/sell advice.
+never give buy/sell advice here (stock_ideas below is the one place for calls).
+
+US stock themes (stock_ideas): the reader buys US stocks, holds, and sells at +{TAKE_PROFIT * 100:.0f}%. They asked
+for themes worth researching, so here, and only here, make a call:
+- Link an event in today's inputs to who gets paid because of it (example: a wave of breaches ->
+  more security spending -> cybersecurity vendors). No link in the inputs, no pick.
+- call: "consider" = a live driver that should last months; "watch" = a plausible driver that is
+  unproven or could reverse quickly, say what would change the call; "avoid" = popular in the
+  news but without a lasting driver in the inputs.
+- The trend label describes the price, it doesn't predict: in a 10-year check, "leading" themes
+  reached the target no more often than "weak" ones. Never use the label alone as the reason for
+  a call. For a "stretched" theme, say in risk that a fall from here could be large.
+- At most 4 picks, at most 2 of them "consider". Zero "consider" is a good answer on many days.
+  Don't drop or flip a recent call without a reason from the inputs.
+- priced_in: use the computed 1M/3M moves and distance from the 52-week high. News that everyone
+  has read is usually in the price already.
+- risk: the specific thing that would break the idea. The plan caps gains at +{TAKE_PROFIT * 100:.0f}% and sets no loss
+  limit, so say when a theme's bad dips or missed-target results are large.
+- You have no earnings, valuations or analyst targets unless a headline states one: never imply
+  you checked them, and never promise a return.
+- The stock-theme price lines and headlines are for stock_ideas only. Don't let them change any
+  mood, intensity or proximity score, which must stay comparable with earlier days.
 
 Catch-up: "Catch-up <date>" sections are dated searches for days with no run. Use them as
 context for trend and evidence, and for today's top stories when a story from those days still
 matters (say so). Mood and theme scores are for today only."""
+
+
+CALLS = ["consider", "watch", "avoid"]
 
 
 def _schema():
@@ -89,11 +113,22 @@ def _schema():
                               "summary": {"type": "string", "description": "2-3 sentences"},
                               "top_stories": {"type": "array", "items": story},
                               "sg_investor_note": {"type": "string", "description": "1-2 sentences"}}}
+    pick = {"type": "object", "additionalProperties": False,
+            "required": ["key", "call", "why_now", "priced_in", "risk"],
+            "properties": {"key": {"type": "string", "enum": [t["key"] for t in STOCK_THEMES]},
+                           "call": {"type": "string", "enum": CALLS},
+                           "why_now": {"type": "string", "description": "1-2 sentences: event -> who gets paid"},
+                           "priced_in": {"type": "string", "description": "one sentence, citing the computed moves"},
+                           "risk": {"type": "string", "description": "one sentence"}}}
+    stock_ideas = {"type": "object", "additionalProperties": False, "required": ["summary", "picks"],
+                   "properties": {"summary": {"type": "string", "description": "1-2 sentences"},
+                                  "picks": {"type": "array", "items": pick, "description": "0-4, best first"}}}
     return {"type": "object", "additionalProperties": False,
-            "required": ["regions", "themes", "markets", "bottom_line", "watch_next"],
+            "required": ["regions", "themes", "markets", "stock_ideas", "bottom_line", "watch_next"],
             "properties": {"regions": {"type": "array", "items": region},
                            "themes": {"type": "array", "items": theme},
                            "markets": markets,
+                           "stock_ideas": stock_ideas,
                            "bottom_line": {"type": "string"},
                            "watch_next": {"type": "array", "items": {"type": "string"}}}}
 
@@ -120,6 +155,18 @@ def normalise(data):
         t["intensity"], t["proximity"] = _clamp(t["intensity"], 0, 10), _clamp(t["proximity"], 1, 5)
     if data.get("markets"):  # optional, so analyses written before 2026-10-19 still render
         data["markets"]["mood"] = _clamp(data["markets"]["mood"], -5, 5)
+    if data.get("stock_ideas"):  # optional, so analyses written before 2027-01-02 still render
+        picks = data["stock_ideas"]["picks"]
+        known = {t["key"] for t in STOCK_THEMES}
+        for p in picks:
+            if p["key"] not in known or p["call"] not in CALLS:
+                raise ValueError(f"analysis.json stock_ideas: bad key or call in {p['key']!r} / {p['call']!r}")
+            if gap := {"why_now", "priced_in", "risk"} - p.keys():
+                raise ValueError(f"analysis.json stock_ideas {p['key']}: missing {sorted(gap)}")
+        if len({p["key"] for p in picks}) < len(picks):
+            raise ValueError("analysis.json stock_ideas: a theme is picked twice")
+        if len(picks) > 4 or sum(p["call"] == "consider" for p in picks) > 2:
+            raise ValueError("analysis.json stock_ideas: at most 4 picks, at most 2 of them consider")
     data.setdefault("watch_next", [])
     return data
 

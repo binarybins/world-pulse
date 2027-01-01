@@ -1,7 +1,7 @@
 # World Pulse
 
 Daily sentiment + collapse-risk brief for a reader in Singapore. Run it by hand once a day
-(or let the [daily Claude cloud routine](#daily-claude-cloud-routine) run it at 07:00 SGT).
+(or let the [daily Claude cloud routine](#daily-claude-cloud-routine) run it at 11:00 SGT).
 
 **Daily routine (no API key; the analyst step is done in a coding agent):**
 ```
@@ -81,6 +81,13 @@ reports can be read on GitHub.
   are 3 Google News searches (`MARKET_NEWS`: global, Asia, Singapore) plus S&P 500, Nasdaq,
   semiconductors, US 10-year yield, STI, Hang Seng and Jakarta (z-scored like the others).
   `mood_markets` goes into `history.jsonl`, so its control chart starts 20 days after 2026-10-19.
+- **US stock themes to research** (from 2027-01-02, `stock_ideas.py`): for a buy, hold, sell at
+  +15% plan (`TAKE_PROFIT`). 13 themes (`STOCK_THEMES`), each measured by one ETF. Computed: trend
+  against the S&P 500, distance from the 52-week high, and how often buying on any day of the past
+  10 years reached +15% within 12 months, how long it took, and what happened when it didn't.
+  Judged: up to 4 calls (consider / watch / avoid) linking the day's events to a theme. Every
+  "consider" is then tracked on the theme's ETF. The analyst sees headlines and prices only, no
+  company financials. `python stock_ideas.py` prints the computed tables on their own.
 - **My holdings** (from 2026-11-04): gold in SGD/oz (COMEX gold futures × USD/SGD), DBS,
   OCBC and UOB shares, USD/SGD and GBP/SGD (`HOLDINGS` in `config.py`). A table of latest
   price and 1d / 7d / 1M change. The FX rows are fixed deposits: a dotted line at the rate changed at, a dashed
@@ -121,6 +128,7 @@ repeat calls get 429, so this makes a single RSS request.
 | China, Hong Kong view | South China Morning Post public RSS, China section (`OUTLETS`) | from 2026-11-28; headline + one-line summary; counted as foreign coverage, labelled SCMP |
 | Middle East / Gulf view | Al Jazeera English public RSS, all-news feed (`OUTLETS`) | from 2026-11-28; headline + one-line summary; section feeds 404, so the all-news feed |
 | Searches | Google Trends daily RSS (SG MY ID US GB IN) | what people search for, not how they feel |
+| US stock themes | Yahoo Finance multi-symbol (spark) API, Google News searches over 7 days | unofficial; 20 symbols a call, 10 years of closes |
 | Indicators | Yahoo Finance chart API, data.gov.sg PSI | unofficial (Yahoo) / official (NEA) |
 | Analysis | Claude (`claude-opus-5-5`), one call | about 13k tokens in; roughly USD 0.10–0.30 a day |
 
@@ -145,7 +153,7 @@ routine skips any day that already has a history row.
   notification (tested, arrives on the phone), so Telegram (step 6) is optional.
 
 **Design**
-- **When:** daily at 07:00 SGT, cron `0 23 * * *` (UTC, previous day).
+- **When:** daily at 11:00 SGT, cron `0 3 * * *` (UTC). It was 07:00 SGT until 2027-01-01.
 - **Where:** a Claude Code cloud routine on the owner's personal Claude account (claude.ai/code/routines).
 - **Model:** `claude-opus-5-5`, the analyst behind the recent history, so scores stay comparable.
   Switching model (e.g. Sonnet to save plan usage) may cause a level shift in the control charts.

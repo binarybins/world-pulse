@@ -140,4 +140,52 @@ HOLDINGS = {
                "marker": {"value": 1.7203, "since": "2026-09-21", "rate_pa": 0.0385, "sgd_rate_pa": 0.0}},
 }
 
+# US stock themes (stock_ideas.py), added 2027-01-01. `etf` measures the theme's trend and its
+# +15% odds; `stocks` are large US-listed names in it. `query` looks for the investor angle, over
+# 7 days; the events behind a theme come from the rest of the brief.
+# Changing a theme's `etf` breaks its track record, so add a new key instead.
+TAKE_PROFIT = 0.15
+STOCK_BENCHMARK = "SPY"
+STOCK_THEMES = [
+    {"key": "cybersecurity", "label": "Cybersecurity", "etf": "CIBR",
+     "stocks": ["FTNT", "PANW", "CRWD", "ZS", "CHKP", "OKTA"],
+     "query": '"cybersecurity stocks" OR "Fortinet stock" OR "CrowdStrike stock" OR "Palo Alto Networks stock"'},
+    {"key": "ai_chips", "label": "AI chips", "etf": "SMH",
+     "stocks": ["NVDA", "AVGO", "AMD", "TSM", "MU"],
+     "query": '"chip stocks" OR "semiconductor stocks" OR "Nvidia stock"'},
+    {"key": "software", "label": "Software", "etf": "IGV",
+     "stocks": ["MSFT", "ORCL", "CRM", "NOW"],
+     "query": '"software stocks" OR "Microsoft stock" OR "Oracle stock"'},
+    {"key": "power_grid", "label": "Power grid & AI electricity", "etf": "GRID",
+     "stocks": ["GEV", "ETN", "VRT", "PWR", "CEG"],
+     "query": '"GE Vernova stock" OR "Vertiv stock" OR "utility stocks" OR "data center power" stocks'},
+    {"key": "uranium", "label": "Uranium & nuclear", "etf": "URA",
+     "stocks": ["CCJ", "CEG", "VST"],
+     "query": '"uranium stocks" OR "nuclear stocks" OR "Cameco stock"'},
+    {"key": "oil_gas", "label": "Oil & gas", "etf": "XLE",
+     "stocks": ["XOM", "CVX", "COP", "LNG"],
+     "query": '"oil stocks" OR "energy stocks" OR "Exxon stock" OR "Cheniere"'},
+    {"key": "tankers", "label": "Shipping & tankers", "etf": "BOAT",
+     "stocks": ["FRO", "STNG", "INSW"],
+     "query": '"tanker stocks" OR "shipping stocks" OR "tanker rates"'},
+    {"key": "defence", "label": "Defence", "etf": "ITA",
+     "stocks": ["LMT", "RTX", "NOC", "GD"],
+     "query": '"defense stocks" OR "defence stocks" OR "Lockheed Martin stock"'},
+    {"key": "gold_miners", "label": "Gold miners", "etf": "GDX",
+     "stocks": ["NEM", "AEM"],
+     "query": '"gold miners" stocks OR "gold mining stocks" OR "Newmont stock"'},
+    {"key": "copper", "label": "Copper miners", "etf": "COPX",
+     "stocks": ["FCX", "SCCO"],
+     "query": '"copper stocks" OR "copper price" OR "Freeport-McMoRan"'},
+    {"key": "agriculture", "label": "Agriculture & fertiliser", "etf": "MOO",
+     "stocks": ["DE", "NTR", "ADM"],
+     "query": '"fertilizer stocks" OR "agriculture stocks" OR "Deere stock" OR "Nutrien"'},
+    {"key": "healthcare", "label": "Healthcare & vaccines", "etf": "XLV",
+     "stocks": ["LLY", "MRNA", "PFE", "TMO"],
+     "query": '"healthcare stocks" OR "vaccine stocks" OR "Moderna stock" OR "Eli Lilly stock"'},
+    {"key": "banks", "label": "US banks & financials", "etf": "XLF",
+     "stocks": ["JPM", "BAC", "GS", "V"],
+     "query": '"bank stocks" OR "JPMorgan stock" OR "financial stocks"'},
+]
+
 MODEL = "claude-opus-5-5"

@@ -12,7 +12,9 @@ from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 import sources
-from config import (CATCHUP_DAYS_MAX, CATCHUP_QUERIES, HOLDINGS, INDICATORS, MARKET_NEWS, OUTLETS, STRAITS_TIMES, THEMES,
+import stock_ideas
+from config import (CATCHUP_DAYS_MAX, CATCHUP_QUERIES, HOLDINGS, INDICATORS, MARKET_NEWS, OUTLETS, STOCK_THEMES,
+                    STRAITS_TIMES, THEMES,
                     TOP_NEWS, TRENDS_GEOS,
                     news_search, news_search_between)
 from report import indicator_stats, render
@@ -67,6 +69,17 @@ def collect(missed=()):
         raw["indicators"][key] = grab(f"ind:{key}", sources.yahoo_daily, ind["symbol"])
     import holdings  # display only: not used in build_payload, so the analyst never sees it
     raw["holdings"] = {key: grab(f"holding:{key}", holdings.fetch, key, pause=0.5) for key in HOLDINGS}
+    symbols, prices = stock_ideas.all_symbols(), {}
+    for i in range(0, len(symbols), 20):  # the endpoint takes 20 symbols a call
+        batch = symbols[i:i + 20]
+        if (got := grab(f"stocks:prices{i // 20 + 1}", stock_ideas.fetch_prices, batch, pause=1)):
+            prices |= got
+            status += [(f"stock:{s}", "FAILED", "missing from Yahoo's response") for s in batch if s not in got]
+    raw["stock_ideas"] = grab("stocks:summary", stock_ideas.summarise, prices)
+    raw["stock_news"] = {}
+    for t in STOCK_THEMES:
+        got = grab(f"stocknews:{t['key']}", sources.google_news, news_search(t["query"], "7d"), 8, pause=1)
+        raw["stock_news"][t["key"]] = got[0] if got else []
     raw["psi"] = grab("nea:psi", sources.nea_psi)
     raw["catchup"] = {}
     for day in missed:
@@ -110,7 +123,7 @@ def save_history(row):
     HISTORY.write_text("".join(json.dumps(r) + "\n" for r in rows), encoding="utf-8")
 
 
-def build_payload(raw, stats, history):
+def build_payload(raw, stats, history, day):
     lines = []
 
     def heads(title, items, key="title"):
@@ -152,6 +165,8 @@ def build_payload(raw, stats, history):
     for day, groups in raw.get("catchup", {}).items():
         for name, items in groups.items():
             heads(f"Catch-up {day} (no run that day) - {name}", items)
+    if "stock_ideas" in raw:
+        lines += stock_ideas.payload_lines(raw["stock_ideas"], raw.get("stock_news"), day)
     if history:
         lines.append("\n## Your scores, last 7 days")
         for h in history[-7:]:
@@ -196,7 +211,7 @@ def main():
     analysis, usage = None, None
     if "--prompt-only" in args:
         prompt_path = out_dir / "prompt.md"
-        prompt_path.write_text(prompt_document(build_payload(raw, stats, history), analysis_path.relative_to(ROOT).as_posix(), day),
+        prompt_path.write_text(prompt_document(build_payload(raw, stats, history, day), analysis_path.relative_to(ROOT).as_posix(), day),
                                encoding="utf-8")
         failed = [s for s in status if s[1] != "ok"]
         print(f"Sources: {len(status) - len(failed)}/{len(status)} ok")
@@ -221,7 +236,7 @@ def main():
         print("Asking Claude ...")
         from analyse import analyse
         try:
-            analysis, usage = analyse(build_payload(raw, stats, history))
+            analysis, usage = analyse(build_payload(raw, stats, history, day))
             status.append(("claude", "ok", f"{usage['input_tokens']} in / {usage['output_tokens']} out"))
             analysis_path.write_text(json.dumps(analysis, ensure_ascii=False, indent=1), encoding="utf-8")
         except Exception as e:  # noqa: BLE001

@@ -2,6 +2,7 @@
 import statistics
 from datetime import datetime
 
+import stock_ideas
 from config import INDICATORS, THEMES
 
 MIN_BASELINE = 20  # days of history before control-chart flags are trusted
@@ -112,6 +113,9 @@ def render(now, raw, stats, analysis, usage, status, history):
             md.append(f"| {t['label']} | {'≥100' if n == 100 else n} |")
         md.append("")
 
+    if "stock_ideas" in raw:  # absent from raw.json written before 2027-01-02
+        md += stock_ideas.section(raw["stock_ideas"], analysis, f"{now:%Y-%m-%d}")
+
     for day, groups in raw.get("catchup", {}).items():
         md += [f"## Catch-up: {datetime.fromisoformat(day):%A %d %b} (no run that day)",
                "_Dated Google News searches, not judged. No scores were recorded for this day._", ""]
@@ -124,7 +128,7 @@ def render(now, raw, stats, analysis, usage, status, history):
     if any((raw.get("holdings") or {}).values()):
         import holdings
         md += ["## My holdings", "_Prices in SGD. Gold = COMEX gold futures × USD/SGD. "
-               "SGX is closed before 9:00, so morning runs show the last close for the banks._", ""]
+               "SGX opens at 9:00: runs after that show live bank prices, earlier runs the last close._", ""]
         md += holdings.table(raw["holdings"])
         if notes := holdings.fx_notes(raw["holdings"]):
             md += ["", "_Fixed deposits: breakeven = the rate at which principal + simple interest so far, "

@@ -1,7 +1,7 @@
 # Daily cloud routine
 
 Instructions for the Claude Code cloud routine that runs World Pulse every morning
-(07:00 Singapore time). The routine's own prompt says only: "Follow ROUTINE.md. Push to
+(11:00 Singapore time). The routine's own prompt says only: "Follow ROUTINE.md. Push to
 branch `<branch>`." The branch is `main` for the daily run and `routine-test` for tests.
 
 The machine is discarded after the run. Anything not pushed is lost.

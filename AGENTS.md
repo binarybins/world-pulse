@@ -29,6 +29,9 @@ what a good answer looks like.
 - r/collapse is a monthly lens only. It never feeds daily mood or proximity.
 - Reddit notes come from headline and outlet only. You haven't read the articles, so don't
   invent details.
+- `stock_ideas` is the only place for buy-type calls, and only on themes in `STOCK_THEMES`. The same
+  grounding rule applies: no earnings, valuations or prices from memory. Its inputs never move mood,
+  intensity or proximity. Its "consider" calls are tracked in the report, so don't edit old ones.
 - Never edit `raw.json`, `status.json`, `prompt.md` or `history.jsonl` by hand.
 - Don't commit or push. The user does that. **One exception:** the daily cloud routine, following
   `ROUTINE.md`, commits and pushes that day's `data/history.jsonl`, `data/<day>/analysis.json`,
