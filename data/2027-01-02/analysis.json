@@ -1,0 +1,251 @@
+{
+ "regions": [
+  {
+   "region": "singapore",
+   "mood": -2,
+   "mood_word": "uneasy",
+   "summary": "The renewed US-Israeli strikes on Iran lead Singapore's news (CNA), and ST reports Iran renewing threats to hit the global economy if struck again. At home, the cyberbreach wave keeps spreading: Action for AIDS, the Singapore Counselling Centre, Cordlife, Plaud and Toku all report stolen or exposed data, and the government says it may temporarily disable internet-facing healthcare systems. Lighter notes include 19 of 52 Singaporeans held in Guangxi being released, smooth New Year celebrations and retail investors putting a record-since-2020 $7.7b into local stocks.",
+   "top_stories": [
+    {
+     "headline": "US and Israel launch new airstrikes on Iran after a months-long lull",
+     "sentiment": -2,
+     "why": "A resumed Gulf war puts the oil, LNG and shipping that Singapore depends on back at risk."
+    },
+    {
+     "headline": "Singapore steps up healthcare cyberdefences; internet-facing systems may be disabled as breaches hit Action for AIDS, Cordlife and a counselling centre",
+     "sentiment": -2,
+     "why": "Sensitive health data, including HIV test results, is being sold online, and the response may disrupt services."
+    },
+    {
+     "headline": "PM Wong: Singapore 'mobilising all resources' against a surge in cyberattacks",
+     "sentiment": -1,
+     "why": "The government signals more sophisticated attacks are expected, but says digitalisation will continue."
+    },
+    {
+     "headline": "19 of 52 Singaporeans detained in Guangxi over pyramid selling released",
+     "sentiment": 1,
+     "why": "Families get partial relief, though the others remain held and those released must meet Chinese legal requirements before leaving."
+    },
+    {
+     "headline": "Retail investors pour $7.7b into Singapore stocks in 2026",
+     "sentiment": 1,
+     "why": "It is the most since 2020 and almost treble 2025, though analysts expect a choppy start to 2027."
+    }
+   ]
+  },
+  {
+   "region": "world",
+   "mood": -4,
+   "mood_word": "reignited",
+   "summary": "The US and Israel resumed major strikes on Iran, reigniting a war that had settled into a standoff (Reuters, Axios); Iran fired over 30 ballistic missiles at Israel, with explosions in Tel Aviv and Jerusalem (Al Jazeera), and US media report Israel tried to kill Iran's supreme leader. Strikes also hit PMF headquarters in Baghdad's Green Zone (Al Jazeera), and Democratic leaders vow binding legislation to end the war. Elsewhere, Russia-Ukraine's New Year ceasefire ended amid violation claims, Israeli strikes killed at least 18 in Gaza, UN peacekeepers began leaving Lebanon, and storms hit California and France.",
+   "top_stories": [
+    {
+     "headline": "US and Israel resume large-scale strikes on Iran; Iran fires missiles at Israel",
+     "sentiment": -2,
+     "why": "The war is back after months of lull, with retaliation already under way and Gulf states exposed."
+    },
+    {
+     "headline": "Reports say Israel tried to assassinate Iran's supreme leader; Trump says his fate is unknown",
+     "sentiment": -2,
+     "why": "A leadership decapitation attempt raises the risk of a wider, longer conflict (Axios, Fox via Al Jazeera, Chinese hot lists)."
+    },
+    {
+     "headline": "Democrats Jeffries and Schumer vow to end 'reckless' Iran war through binding legislation",
+     "sentiment": 0,
+     "why": "A clash with the new Democratic Congress could limit how long the campaign runs."
+    },
+    {
+     "headline": "Russia-Ukraine New Year ceasefire ends; Kyiv says Russian attacks killed six during the truce",
+     "sentiment": -1,
+     "why": "The US-brokered pause did not hold, and missile alerts are back across Ukraine."
+    },
+    {
+     "headline": "Explosions rock Baghdad's Green Zone after strikes on PMF headquarters",
+     "sentiment": -1,
+     "why": "The fighting is spreading to Iraq, widening the regional footprint (Al Jazeera)."
+    }
+   ]
+  },
+  {
+   "region": "china",
+   "mood": -2,
+   "mood_word": "watchful",
+   "summary": "Domestic hot lists on Baidu, Toutiao and Zhihu are dominated by the US-Israeli strikes on Iran: the 'mother of all bombs', the supreme leader's bunker being hit, Iran's missile salvo and whether the supreme leader is dead, alongside New Year galas and phone price cuts after subsidies ended. The official lens (Xinhua, CNR, CCTV) reports the strikes and Iran's appeal to neighbours, the embassy's safety warning to Chinese in Iran, and Brent jumping over 5%, around holiday spending and marriage records. Foreign coverage (SCMP, Reuters) focuses on Beijing vowing countermeasures to the US car ban, Xi's warning that corruption could topple the party, the Porcupine Act fast-tracking Taiwan arms sales, and Evergrande's main unit being declared bankrupt (ST).",
+   "top_stories": [
+    {
+     "headline": "US launches new round of large-scale strikes on Iran; Iran's supreme leader's bunker in Mashhad hit",
+     "sentiment": -2,
+     "why": "It tops all three domestic hot lists, and the Chinese embassy urged citizens in Iran to strengthen precautions (official lens)."
+    },
+    {
+     "headline": "China vows countermeasures over US law banning Chinese cars",
+     "sentiment": -1,
+     "why": "The car ban, a Nasa bill and chip curbs set to become law point to renewed trade friction despite the extended truce (Reuters, SCMP, CNA)."
+    },
+    {
+     "headline": "China court declares Evergrande's main property unit bankrupt",
+     "sentiment": -1,
+     "why": "The property debt crisis is deepening at its largest developer (ST, Economic Times)."
+    },
+    {
+     "headline": "Xi warns corruption could 'lead to the downfall of the party'",
+     "sentiment": 0,
+     "why": "The anti-graft drive will intensify ahead of the 2027 party congress (SCMP)."
+    },
+    {
+     "headline": "After national subsidies end, some phones drop in price by 1,000 yuan",
+     "sentiment": 1,
+     "why": "A consumer-price story trending on Baidu and Zhihu as the trade-in subsidy ends (domestic lens)."
+    }
+   ]
+  }
+ ],
+ "themes": [
+  {
+   "key": "war",
+   "intensity": 9,
+   "proximity": 3,
+   "trend": "rising",
+   "how_it_reaches_sg": "A resumed US-Iran war threatens Gulf oil and LNG that fuel Singapore's gas-fired power, and pushes up freight, insurance and market volatility; ST reports on families of seafarers killed at sea earlier in the war.",
+   "evidence": "US and Israel launch major strikes on Iran after a months-long lull (Reuters, Axios, CNA); Iran fires over 30 ballistic missiles at Israel, explosions in Tel Aviv and Jerusalem (Al Jazeera, Baidu); US media report an attempt on Iran's supreme leader; strikes on PMF headquarters in Baghdad (Al Jazeera); hot lists say operations are expected to last 3-7 days. The Russia-Ukraine New Year ceasefire ended with six killed (Guardian, BBC); at least 18 killed in Gaza (AP)."
+  },
+  {
+   "key": "regional_flashpoint",
+   "intensity": 7,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "Tension in the Taiwan Strait or South China Sea would threaten the sea lanes and chip supply chains Singapore's trade depends on; for now it shows up only in sentiment.",
+   "evidence": "The EU warns China's activities east of Taiwan put shipping safety at risk and opposes unilateral change (Reuters, ST); the US Porcupine Act fast-tracks Taiwan arms sales (SCMP); Lai calls for peace as Xi urges reunification (ST); the PLA's amphibious 'tank killer' video (SCMP). PLA activity around Taiwan fell in 2026 (SCMP)."
+  },
+  {
+   "key": "oil_energy",
+   "intensity": 9,
+   "proximity": 4,
+   "trend": "rising",
+   "how_it_reaches_sg": "About 95% of Singapore's electricity comes from imported gas with oil-linked LNG prices, so renewed Gulf fighting feeds into tariffs, which already rose for Q1 2027, and into pump and transport costs.",
+   "evidence": "Brent 90.33 on Dec 31 (1d +3.8%), before the strikes; Brent futures in opaque trading up over 5% (Phoenix) and Brent +7.1% (TradingNEWS); Tasnim says six tankers caught fire in Hormuz; Iran renews threats to hit the global economy (ST); Brent jumped after an attack on Iran's South Pars field (EnergyNow); Asia's refined fuels stay tight (EnergyNow); Thailand announces a THB400bn energy-crisis response."
+  },
+  {
+   "key": "food",
+   "intensity": 7,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "Singapore imports over 90% of its food, so El Nino crop losses, higher rice prices and fuel and freight costs pass through to grocery and hawker prices.",
+   "evidence": "Rough rice 19.53 (1d +0.5%, 5d +0.8%, z +1.7); Thai rice export prices rise to $552/t (BigMint); the strongest El Nino in decades is set to push up food and shipping prices in 2027 (CNBC); Indian wheat sowing at a 9-year low and farmers seek euthanasia after crop failure (AgroSpectrum, Tribune); famine warnings for South Sudan and Somalia."
+  },
+  {
+   "key": "environment",
+   "intensity": 7,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "The super El Nino shapes regional rainfall, crop yields and fire risk; haze from Sumatra and Kalimantan is the direct channel, and it is quiet in the wet season.",
+   "evidence": "PSI 23-25 across all regions (good); thundery showers expected most days in the first half of January (ST); dengue fell 8% to a seven-year low in 2026 despite El Nino (Lianhe Zaobao). Globally, the UN says El Nino peaks in January then stays strong (AFP); El Nino storms flood California (ST, Bloomberg); Storm Eric leaves 550,000 without power in France (Al Jazeera); 16.6C recorded on Antarctica (SCMP)."
+  },
+  {
+   "key": "migration",
+   "intensity": 4,
+   "proximity": 2,
+   "trend": "steady",
+   "how_it_reaches_sg": "Not a party to the Refugee Convention, Singapore feels migration crises through regional instability and sea routes such as trafficking in the Andaman Sea, not mass arrivals.",
+   "evidence": "240 people, including Bangladeshis, rescued off Thailand amid trafficking fears; migrant sea crossings fell in 2026 but deaths and missing rose (Maritime Executive); UK small-boat crossings at a six-year low (Al Jazeera); 300,000 refugees in Chad risk losing services (TRT Afrika). Nothing points to flows toward Singapore."
+  },
+  {
+   "key": "financial",
+   "intensity": 8,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "Higher US rates and a firm US dollar pass through to SGD interest rates, mortgages and REIT valuations; cyberattacks on banks are a direct risk to deposits and payments.",
+   "evidence": "US 10-year yield 5.20% (1d +2.8%, z +1.6); USD/SGD 1.30 (z +1.9); analysts flag US rate hikes and cyberattacks as tests for Singapore stocks (CNA); Evergrande's main unit declared bankrupt (ST); Australia recession fears grow (NYT); bank stocks fell into a bear market (Nasdaq, Barron's); Singapore's banking body pledges to cover cyberattack losses (ST)."
+  },
+  {
+   "key": "pandemic",
+   "intensity": 8,
+   "proximity": 3,
+   "trend": "steady",
+   "how_it_reaches_sg": "As a regional travel hub, Singapore imports new infections quickly; MERS in China is the nearest channel, and dengue at home is low.",
+   "evidence": "WHO Disease Outbreak News on MERS in China; the UN says the DRC Ebola outbreak is 'growing exponentially' (DW); US measles nears 10,000 cases (AP); bird flu culls in Kerala; Singapore dengue at a seven-year low (Lianhe Zaobao)."
+  },
+  {
+   "key": "shipping",
+   "intensity": 9,
+   "proximity": 3,
+   "trend": "rising",
+   "how_it_reaches_sg": "As a top transshipment and bunkering port on the Strait of Malacca, Singapore feels Hormuz and Red Sea disruption through freight rates, insurance, bunker prices and rerouted ship calls.",
+   "evidence": "Tasnim says six tankers caught fire in Hormuz; a new tanker attack off Oman (Ship & Bunker); 22 ships hit in week 53 (globaloilshock); the Saudi-led coalition clears 26 suspected Houthi mines in the Red Sea (Media Line, Arab News); Iran war anxiety sends container rates soaring (EnergyNow); tanker rates at record highs; Imam Khomeini airport halts all flights (Toutiao); JLL sees Singapore construction costs staying high on supply-chain risk."
+  }
+ ],
+ "markets": {
+  "mood": -3,
+  "mood_word": "braced",
+  "summary": "Markets have not traded since the strikes: the last closes showed the S&P 500 down 0.9%, the Nasdaq down 1.0% and semiconductors down 1.6% (5d -5.0%) on Dec 31, with the US 10-year at 5.20% and the VIX at 17.7. Headlines now brace for a rocky start (Barron's): Brent futures rose over 5% in opaque trading, the strikes wiped out bitcoin's New Year recovery, and KOSPI faces oil and currency pressure on its first trading day. The STI ended 2026 at 4,846.56 (1d -0.2%), and analysts expect a choppy start to 2027 for Singapore stocks.",
+  "top_stories": [
+   {
+    "headline": "The Iran war reignites; markets face a rocky start to 2027",
+    "sentiment": -2,
+    "why": "Oil up, risk assets down is the expected first reaction when markets reopen (Barron's, BeInCrypto)."
+   },
+   {
+    "headline": "US stocks stumble to end 2026, down for a fourth straight day",
+    "sentiment": -1,
+    "why": "The Dow fell 0.88% and chips 1.6% as oil jumped on reports of new Iran strikes (ST)."
+   },
+   {
+    "headline": "US chip curbs on China set to become law, risking renewed trade tensions",
+    "sentiment": -1,
+    "why": "They add to pressure on chip stocks already down sharply, with Nvidia down 27% in 2026 (CNA, Zhihu)."
+   },
+   {
+    "headline": "US rate hikes and cyberattacks could test Singapore's stock market in 2027",
+    "sentiment": -1,
+    "why": "With the 10-year at 5.20%, analysts see a choppy first half for the STI and REITs (CNA, ST)."
+   },
+   {
+    "headline": "Retail investors pour $7.7b into Singapore stocks in 2026",
+    "sentiment": 1,
+    "why": "Local demand for SGX stocks is the strongest since 2020 (ST)."
+   }
+  ],
+  "sg_investor_note": "A typical Singapore portfolio enters 2027 exposed to an oil shock and higher rates at once: REITs and the STI are sensitive to a 5.20% US 10-year, and US tech holders face a war-risk open after a fourth straight losing day. CPF and SSB balances don't move with prices."
+ },
+ "stock_ideas": {
+  "summary": "Today's inputs point to two lasting drivers, a cyberattack wave and a reignited Gulf war, but most of the war trades could reverse fast if the 3-7 day campaign ends. Only cybersecurity gets a 'consider', and it is already stretched.",
+  "picks": [
+   {
+    "key": "cybersecurity",
+    "call": "consider",
+    "why_now": "A surge of breaches in Singapore (Action for AIDS, Cordlife, Plaud, Toku) and the government 'mobilising all resources', plus the Gemini hack lifting the sector, point to months of higher security spending that flows to vendors such as Fortinet, Palo Alto and CrowdStrike.",
+    "priced_in": "Largely: CIBR is 1M +21%, 3M +18%, 6M +35%, only 1% below its 52-week high and 35% above its 200-day average (stretched).",
+    "risk": "After a run this steep, a fall from here could be large (bad dip -25%), and with no loss limit a rotation out of the 2026 'top AI trade' would leave the position under water for months."
+   },
+   {
+    "key": "tankers",
+    "call": "watch",
+    "why_now": "Renewed US-Israeli strikes, six tankers reported on fire in Hormuz and record tanker rates pay tanker owners such as Frontline and Scorpio through higher day rates and longer routes.",
+    "priced_in": "Partly: BOAT is 6M +27% but 3M -4% and 10% below its 52-week high, so part of the war premium has come out.",
+    "risk": "A quick end to the 3-7 day campaign or a peace deal would unwind rates fast (bad dip -32%); upgrade only if Hormuz disruption lasts weeks."
+   },
+   {
+    "key": "oil_gas",
+    "call": "watch",
+    "why_now": "Brent futures rose over 5% after the strikes, and Iran is threatening the global economy, which lifts producer and LNG exporter cash flows (XOM, COP, Cheniere).",
+    "priced_in": "Little of today's move: XLE is 1M -1%, 3M +0%, 10% below its 52-week high, after 6M +18%.",
+    "risk": "Oil spikes on war news have reversed before (Morgan Stanley cut forecasts after the earlier peace deal), and this theme's bad dip is -57%, the largest here."
+   },
+   {
+    "key": "defence",
+    "call": "watch",
+    "why_now": "Strikes on Iran and Cuba and the Porcupine Act fast-tracking Taiwan arms sales add demand for US primes such as Lockheed and RTX.",
+    "priced_in": "Some: ITA is 3M +6% and 13% below its 52-week high, while LMT is 3M +24%.",
+    "risk": "Defence stocks were lower a month after 4 of 7 past strikes (Trefis), and Democrats vowing to end the war could cap spending headlines."
+   }
+  ]
+ },
+ "bottom_line": "A Singaporean is now one step closer to the Gulf war: the US and Israel resumed strikes on Iran, Iran is firing back, and tankers are burning in Hormuz, so oil and LNG prices, and then electricity and transport costs, are the channel to watch when markets reopen. At home, the cyberbreach wave reaching health records is the most direct daily risk. Air is clean and food prices are elevated but steady.",
+ "watch_next": [
+  "Whether the strikes end within the 3-7 days flagged, or Iran hits Gulf oil, LNG or shipping in Hormuz",
+  "Brent and Asian LNG prices when markets reopen, and any EMA or SP Group tariff comment",
+  "Whether Singapore disables internet-facing healthcare systems, or more banks or clinics are breached",
+  "Shipping insurers and carriers rerouting around Hormuz and the mined Red Sea, and bunker prices in Singapore",
+  "Congress moving binding legislation to end the Iran war"
+ ]
+}
